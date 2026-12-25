@@ -44,6 +44,7 @@ function handleSelect(): void {
         <NuxtLink
           :to="`/kategori/${category.slug}`"
           class="flex items-center justify-between gap-2 px-4 py-2.5 text-[12px] font-medium uppercase tracking-wide text-white transition-colors hover:bg-[var(--color-brand-primary-dark)]"
+          :class="activeParentSlug === category.slug ? 'bg-[var(--color-brand-primary-dark)]' : ''"
           @click="handleSelect"
         >
           <span class="leading-snug">{{ category.name }}</span>
@@ -57,13 +58,13 @@ function handleSelect(): void {
 
         <div
           v-if="category.children.length > 0 && activeParentSlug === category.slug"
-          class="absolute left-full top-0 z-40 hidden min-w-[205px] border border-[var(--color-border-subtle)] bg-[#1c1c1c] py-1 shadow-xl sm:block"
+          class="absolute left-full top-0 z-40 hidden min-w-[205px] border border-black/15 bg-[var(--color-brand-primary)] py-1.5 text-white shadow-[0_8px_18px_rgba(0,0,0,0.35)] sm:block"
         >
           <NuxtLink
             v-for="child in category.children"
             :key="child.slug"
             :to="`/kategori/${child.slug}`"
-            class="block px-4 py-2 text-[11px] font-medium uppercase tracking-wide text-[var(--color-text-primary)] transition-colors hover:bg-[var(--color-brand-primary)] hover:text-white"
+            class="block px-4 py-2 text-[12px] font-medium tracking-wide text-white transition-colors hover:bg-[var(--color-brand-primary-dark)]"
             @click="handleSelect"
           >
             {{ child.name }}
