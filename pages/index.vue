@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { API_BASE_URL } from '~/composables/useApi'
+import { useFavoritesStore } from '~/stores/favorites'
 import type { ApiResponse, Banner, CategoryTreeNode, Product } from '~/types/catalog'
 
 useSeoMeta({
@@ -51,13 +52,17 @@ const kislikUrunleri = computed(() => kislikRes.value?.data ?? [])
 
 const apiOffline = computed(() => Boolean(categoriesError.value))
 const quickViewProduct = ref<Product | null>(null)
-const tempFavoriteIds = ref<number[]>([])
+const favoritesStore = useFavoritesStore()
 
 function toggleFavorite(productId: number): void {
-  if (tempFavoriteIds.value.includes(productId)) {
-    tempFavoriteIds.value = tempFavoriteIds.value.filter((id) => id !== productId)
-  } else {
-    tempFavoriteIds.value = [...tempFavoriteIds.value, productId]
+  const allProducts = [
+    ...formalar.value,
+    ...atkiUrunleri.value,
+    ...kislikUrunleri.value
+  ]
+  const found = allProducts.find((p) => p.id === productId)
+  if (found) {
+    favoritesStore.toggle(found)
   }
 }
 
@@ -83,7 +88,7 @@ function openQuickView(product: Product): void {
         title="FORMALAR"
         :products="formalar"
         :loading="formalarPending"
-        :favorite-ids="tempFavoriteIds"
+        :favorite-ids="favoritesStore.favoriteIds"
         @toggle-favorite="toggleFavorite"
         @quick-view="openQuickView"
       />
@@ -92,7 +97,7 @@ function openQuickView(product: Product): void {
         title="ATKI-BERE-ELDİVEN"
         :products="atkiUrunleri"
         :loading="atkiPending"
-        :favorite-ids="tempFavoriteIds"
+        :favorite-ids="favoritesStore.favoriteIds"
         @toggle-favorite="toggleFavorite"
         @quick-view="openQuickView"
       />
@@ -101,7 +106,7 @@ function openQuickView(product: Product): void {
         title="KIŞLIK YENİ ÜRÜNLER"
         :products="kislikUrunleri"
         :loading="kislikPending"
-        :favorite-ids="tempFavoriteIds"
+        :favorite-ids="favoritesStore.favoriteIds"
         @toggle-favorite="toggleFavorite"
         @quick-view="openQuickView"
       />

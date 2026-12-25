@@ -3,6 +3,7 @@ import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import type { LocationQueryValue } from 'vue-router'
 import type { FilterApplyPayload } from '~/components/organisms/FilterSidebar.vue'
 import { API_BASE_URL } from '~/composables/useApi'
+import { useFavoritesStore } from '~/stores/favorites'
 import { useUiStore } from '~/stores/ui'
 import type {
   ApiResponse,
@@ -82,6 +83,7 @@ function parseNonNegNumber(raw: string): string {
 const route = useRoute()
 const router = useRouter()
 const uiStore = useUiStore()
+const favoritesStore = useFavoritesStore()
 
 const slug = computed(() => {
   const raw = route.params.slug
@@ -110,7 +112,6 @@ const hasActiveFilters = computed(() =>
 )
 
 const viewMode = ref<'grid' | 'list'>('grid')
-const tempFavoriteIds = ref<number[]>([])
 
 const apiQuery = computed(() => ({
   page: currentPage.value,
@@ -270,10 +271,9 @@ function handlePageChange(page: number): void {
 }
 
 function toggleFavorite(productId: number): void {
-  if (tempFavoriteIds.value.includes(productId)) {
-    tempFavoriteIds.value = tempFavoriteIds.value.filter((id) => id !== productId)
-  } else {
-    tempFavoriteIds.value = [...tempFavoriteIds.value, productId]
+  const found = products.value.find((p) => p.id === productId)
+  if (found) {
+    favoritesStore.toggle(found)
   }
 }
 
@@ -366,7 +366,7 @@ onBeforeUnmount(() => {
           :sort="currentSort"
           :limit="currentLimit"
           :loading="pending"
-          :favorite-ids="tempFavoriteIds"
+          :favorite-ids="favoritesStore.favoriteIds"
           :has-active-filters="hasActiveFilters"
           @update:view-mode="viewMode = $event"
           @update:sort="handleSortChange"

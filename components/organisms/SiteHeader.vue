@@ -1,11 +1,15 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { API_BASE_URL } from '~/composables/useApi'
+import { useCartStore } from '~/stores/cart'
+import { useFavoritesStore } from '~/stores/favorites'
 import type { ApiResponse, CategoryTreeNode, SearchSuggestion } from '~/types/catalog'
 import { formatPrice } from '~/utils/format'
 
 const route = useRoute()
 const router = useRouter()
+const cartStore = useCartStore()
+const favoritesStore = useFavoritesStore()
 
 const { data: categoriesResponse } = await useFetch<ApiResponse<CategoryTreeNode[]>>(
   `${API_BASE_URL}/categories`,
@@ -81,6 +85,11 @@ watch(
     suggestionsOpen.value = false
   }
 )
+
+onMounted(() => {
+  cartStore.hydrate()
+  favoritesStore.hydrate()
+})
 
 onBeforeUnmount(() => {
   if (searchTimer) {
@@ -284,8 +293,8 @@ function toggleSafeShopping(): void {
 
         <div class="ml-auto flex h-full items-center gap-1">
           <NuxtLink
-            to="/hesabim/favoriler"
-            aria-label="Favorilerim"
+            to="/begendiklerim"
+            aria-label="Beğendiklerim"
             class="flex h-9 w-9 items-center justify-center rounded-sm text-white transition-colors hover:bg-[var(--color-brand-primary-dark)]"
           >
             <AtomsBaseIcon name="heart" :size="19" />
@@ -294,9 +303,15 @@ function toggleSafeShopping(): void {
           <NuxtLink
             to="/sepet"
             aria-label="Sepetim"
-            class="flex h-9 w-9 items-center justify-center rounded-sm text-white transition-colors hover:bg-[var(--color-brand-primary-dark)]"
+            class="relative flex h-9 w-9 items-center justify-center rounded-sm text-white transition-colors hover:bg-[var(--color-brand-primary-dark)]"
           >
             <AtomsBaseIcon name="cart" :size="19" />
+            <span
+              v-if="cartStore.totalItems > 0"
+              class="absolute right-0 top-0 flex h-[17px] min-w-[17px] items-center justify-center rounded-full bg-[#222222] px-1 text-[10px] font-bold leading-none text-white tabular-nums"
+            >
+              {{ cartStore.totalItems > 99 ? '99+' : cartStore.totalItems }}
+            </span>
           </NuxtLink>
 
           <div class="relative">
@@ -313,22 +328,36 @@ function toggleSafeShopping(): void {
 
             <div
               v-if="userMenuOpen"
-              class="absolute right-0 top-full z-50 mt-1 w-44 border border-[var(--color-border-subtle)] bg-[#1f1f1f] py-1 shadow-2xl"
+              class="absolute right-0 top-full z-50 mt-0.5 w-44 border border-[#2a2a2a] bg-[#1f1f1f] py-1.5 shadow-2xl"
             >
               <NuxtLink
                 to="/giris"
-                class="flex items-center gap-2.5 px-4 py-2 text-xs text-[#e5e5e5] transition-colors hover:bg-[#2a2a2a] hover:text-white"
+                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#e5e5e5] transition-colors hover:bg-[#2a2a2a] hover:text-white"
                 @click="userMenuOpen = false"
               >
-                <AtomsBaseIcon name="user" :size="15" class="text-[#cfcfcf]" />
+                <svg
+                  class="h-4 w-4 shrink-0 text-[#d4d4d4]"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z" />
+                </svg>
                 <span>Giriş Yap</span>
               </NuxtLink>
               <NuxtLink
                 to="/kayit"
-                class="flex items-center gap-2.5 px-4 py-2 text-xs text-[#e5e5e5] transition-colors hover:bg-[#2a2a2a] hover:text-white"
+                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#e5e5e5] transition-colors hover:bg-[#2a2a2a] hover:text-white"
                 @click="userMenuOpen = false"
               >
-                <AtomsBaseIcon name="plus" :size="15" class="text-[#cfcfcf]" />
+                <svg
+                  class="h-4 w-4 shrink-0 text-[#d4d4d4]"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M9.5 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-3.87 0-7 2.02-7 4.5V20h14v-1.5c0-2.48-3.13-4.5-7-4.5Zm9.5-4V7h-2v3h-3v2h3v3h2v-3h3v-2Z" />
+                </svg>
                 <span>Üye Ol</span>
               </NuxtLink>
             </div>
