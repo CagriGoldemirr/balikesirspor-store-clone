@@ -39,3 +39,18 @@ body {
   background-color: var(--color-surface-page);
   color: var(--color-text-primary);
 }
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  background-color: #1f1f1f;
+  color: #f3f3f3;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #1f1f1f inset;
+  -webkit-text-fill-color: #f3f3f3;
+  transition: background-color 5000s ease-in-out 0s;
+}
