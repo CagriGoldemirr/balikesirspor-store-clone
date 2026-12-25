@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-brand-primary: #d71920;
+  --color-brand-primary-dark: #a81016;
+  --color-brand-black: #111111;
+  --color-brand-dark: #222222;
+  --color-brand-gray: #6b7280;
+  --color-brand-border: #e5e7eb;
+  --color-brand-bg: #f8f8f8;
+  --color-brand-white: #ffffff;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--color-brand-black);
+  background-color: var(--color-brand-white);
+}
