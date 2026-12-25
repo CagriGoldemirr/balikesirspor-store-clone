@@ -26,7 +26,7 @@ const props = withDefaults(defineProps<Props>(), {
           class="block h-full min-h-[180px] w-full overflow-hidden border border-[var(--color-border-subtle)] bg-[#050505] sm:min-h-[260px] lg:h-[318px]"
         >
           <img
-            src="/images/banners/hero-stadium.svg"
+            src="/images/banners/site-kapak2-11796679517.jpg"
             alt="Balıkesirspor Store Resmi Taraftar Ürünleri"
             class="h-full w-full object-cover object-center"
           >
