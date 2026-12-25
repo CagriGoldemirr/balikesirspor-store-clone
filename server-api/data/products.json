@@ -1136,250 +1136,6 @@
     "createdAt": "2026-11-18"
   },
   {
-    "id": 57,
-    "sku": "BKS-CCK-001",
-    "slug": "bebek-cubuklu-body-seti-57",
-    "name": "Bebek Çubuklu Body Seti",
-    "shortDescription": "Balıkesirspor lisanslı Bebek Çubuklu Body Seti — yüksek kalite ve rahat kullanım.",
-    "description": "Bebek Çubuklu Body Seti, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "bebek-cocuk",
-    "parentCategorySlug": null,
-    "collectionSlug": "cocuk-akademi",
-    "price": 590,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/bebek-cocuk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-CCK-001-4-5-YAS",
-        "size": "4-5 Yaş",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-CCK-001-6-7-YAS",
-        "size": "6-7 Yaş",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-CCK-001-8-9-YAS",
-        "size": "8-9 Yaş",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-CCK-001-10-11-YAS",
-        "size": "10-11 Yaş",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-CCK-001-12-13-YAS",
-        "size": "12-13 Yaş",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-CCK-001-116",
-        "size": "116",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-001-128",
-        "size": "128",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-001-140",
-        "size": "140",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-001-152",
-        "size": "152",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-CCK-001-164",
-        "size": "164",
-        "stock": 4
-      }
-    ],
-    "rating": 4.4,
-    "reviewCount": 42,
-    "inStock": true,
-    "isNew": true,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "bebek-cocuk",
-      "cocuk-akademi"
-    ],
-    "createdAt": "2026-10-24"
-  },
-  {
-    "id": 58,
-    "sku": "BKS-CCK-002",
-    "slug": "minik-taraftar-zibin-takimi-58",
-    "name": "Minik Taraftar Zıbın Takımı",
-    "shortDescription": "Balıkesirspor lisanslı Minik Taraftar Zıbın Takımı — yüksek kalite ve rahat kullanım.",
-    "description": "Minik Taraftar Zıbın Takımı, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "bebek-cocuk",
-    "parentCategorySlug": null,
-    "collectionSlug": "cocuk-akademi",
-    "price": 650,
-    "discountPrice": 540,
-    "discountRate": 17,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/bebek-cocuk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-CCK-002-4-5-YAS",
-        "size": "4-5 Yaş",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-CCK-002-6-7-YAS",
-        "size": "6-7 Yaş",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-CCK-002-8-9-YAS",
-        "size": "8-9 Yaş",
-        "stock": 8
-      },
-      {
-        "sku": "BKS-CCK-002-10-11-YAS",
-        "size": "10-11 Yaş",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-CCK-002-12-13-YAS",
-        "size": "12-13 Yaş",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-CCK-002-116",
-        "size": "116",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-002-128",
-        "size": "128",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-002-140",
-        "size": "140",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-002-152",
-        "size": "152",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-CCK-002-164",
-        "size": "164",
-        "stock": 4
-      }
-    ],
-    "rating": 4.2,
-    "reviewCount": 11,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "bebek-cocuk",
-      "cocuk-akademi",
-      "indirim"
-    ],
-    "createdAt": "2026-10-23"
-  },
-  {
-    "id": 59,
-    "sku": "BKS-CCK-003",
-    "slug": "cocuk-kirmizi-esofman-takimi-59",
-    "name": "Çocuk Kırmızı Eşofman Takımı",
-    "shortDescription": "Balıkesirspor lisanslı Çocuk Kırmızı Eşofman Takımı — yüksek kalite ve rahat kullanım.",
-    "description": "Çocuk Kırmızı Eşofman Takımı, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "bebek-cocuk",
-    "parentCategorySlug": null,
-    "collectionSlug": "cocuk-akademi",
-    "price": 1190,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/bebek-cocuk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-CCK-003-4-5-YAS",
-        "size": "4-5 Yaş",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-CCK-003-6-7-YAS",
-        "size": "6-7 Yaş",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-003-8-9-YAS",
-        "size": "8-9 Yaş",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-CCK-003-10-11-YAS",
-        "size": "10-11 Yaş",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-CCK-003-12-13-YAS",
-        "size": "12-13 Yaş",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-CCK-003-116",
-        "size": "116",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-003-128",
-        "size": "128",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-003-140",
-        "size": "140",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-003-152",
-        "size": "152",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-CCK-003-164",
-        "size": "164",
-        "stock": 4
-      }
-    ],
-    "rating": 4.9,
-    "reviewCount": 22,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "bebek-cocuk",
-      "cocuk-akademi"
-    ],
-    "createdAt": "2026-10-22"
-  },
-  {
     "id": 60,
     "sku": "BKS-CCK-004",
     "slug": "cocuk-kapusonlu-sweatshirt-60",
@@ -1459,286 +1215,6 @@
       "cocuk-akademi"
     ],
     "createdAt": "2026-10-21"
-  },
-  {
-    "id": 61,
-    "sku": "BKS-CCK-005",
-    "slug": "cocuk-armali-tisort-beyaz-61",
-    "name": "Çocuk Armalı Tişört Beyaz",
-    "shortDescription": "Balıkesirspor lisanslı Çocuk Armalı Tişört Beyaz — yüksek kalite ve rahat kullanım.",
-    "description": "Çocuk Armalı Tişört Beyaz, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "bebek-cocuk",
-    "parentCategorySlug": null,
-    "collectionSlug": "cocuk-akademi",
-    "price": 450,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/bebek-cocuk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-CCK-005-4-5-YAS",
-        "size": "4-5 Yaş",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-CCK-005-6-7-YAS",
-        "size": "6-7 Yaş",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-CCK-005-8-9-YAS",
-        "size": "8-9 Yaş",
-        "stock": 17
-      },
-      {
-        "sku": "BKS-CCK-005-10-11-YAS",
-        "size": "10-11 Yaş",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-CCK-005-12-13-YAS",
-        "size": "12-13 Yaş",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-CCK-005-116",
-        "size": "116",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-005-128",
-        "size": "128",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-005-140",
-        "size": "140",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-005-152",
-        "size": "152",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-CCK-005-164",
-        "size": "164",
-        "stock": 4
-      }
-    ],
-    "rating": 4.5,
-    "reviewCount": 44,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "bebek-cocuk",
-      "cocuk-akademi"
-    ],
-    "createdAt": "2026-10-20"
-  },
-  {
-    "id": 62,
-    "sku": "BKS-CCK-006",
-    "slug": "cocuk-1966-baskili-tisort-kirmizi-62",
-    "name": "Çocuk 1966 Baskılı Tişört Kırmızı",
-    "shortDescription": "Balıkesirspor lisanslı Çocuk 1966 Baskılı Tişört Kırmızı — yüksek kalite ve rahat kullanım.",
-    "description": "Çocuk 1966 Baskılı Tişört Kırmızı, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "bebek-cocuk",
-    "parentCategorySlug": null,
-    "collectionSlug": "1966-nostalji",
-    "price": 480,
-    "discountPrice": 390,
-    "discountRate": 19,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/bebek-cocuk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-CCK-006-4-5-YAS",
-        "size": "4-5 Yaş",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-CCK-006-6-7-YAS",
-        "size": "6-7 Yaş",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-CCK-006-8-9-YAS",
-        "size": "8-9 Yaş",
-        "stock": 20
-      },
-      {
-        "sku": "BKS-CCK-006-10-11-YAS",
-        "size": "10-11 Yaş",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-CCK-006-12-13-YAS",
-        "size": "12-13 Yaş",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-CCK-006-116",
-        "size": "116",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-006-128",
-        "size": "128",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-006-140",
-        "size": "140",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-006-152",
-        "size": "152",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-CCK-006-164",
-        "size": "164",
-        "stock": 4
-      }
-    ],
-    "rating": 4.3,
-    "reviewCount": 13,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "bebek-cocuk",
-      "1966-nostalji",
-      "indirim"
-    ],
-    "createdAt": "2026-10-19"
-  },
-  {
-    "id": 63,
-    "sku": "BKS-CCK-007",
-    "slug": "cocuk-polar-ceket-siyah-63",
-    "name": "Çocuk Polar Ceket Siyah",
-    "shortDescription": "Balıkesirspor lisanslı Çocuk Polar Ceket Siyah — yüksek kalite ve rahat kullanım.",
-    "description": "Çocuk Polar Ceket Siyah, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "bebek-cocuk",
-    "parentCategorySlug": null,
-    "collectionSlug": "cocuk-akademi",
-    "price": 790,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/bebek-cocuk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-CCK-007-4-5-YAS",
-        "size": "4-5 Yaş",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-CCK-007-6-7-YAS",
-        "size": "6-7 Yaş",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-CCK-007-8-9-YAS",
-        "size": "8-9 Yaş",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-CCK-007-10-11-YAS",
-        "size": "10-11 Yaş",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-CCK-007-12-13-YAS",
-        "size": "12-13 Yaş",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-CCK-007-116",
-        "size": "116",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-007-128",
-        "size": "128",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-007-140",
-        "size": "140",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-CCK-007-152",
-        "size": "152",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-CCK-007-164",
-        "size": "164",
-        "stock": 4
-      }
-    ],
-    "rating": 4.1,
-    "reviewCount": 24,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "bebek-cocuk",
-      "cocuk-akademi"
-    ],
-    "createdAt": "2026-10-18"
-  },
-  {
-    "id": 64,
-    "sku": "BKS-CCK-008",
-    "slug": "cocuk-atki-bere-seti-64",
-    "name": "Çocuk Atkı Bere Seti",
-    "shortDescription": "Balıkesirspor lisanslı Çocuk Atkı Bere Seti — yüksek kalite ve rahat kullanım.",
-    "description": "Çocuk Atkı Bere Seti, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "bebek-cocuk",
-    "parentCategorySlug": null,
-    "collectionSlug": "taraftar-aksesuar",
-    "price": 390,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/bebek-cocuk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-CCK-008-STANDART",
-        "size": "Standart",
-        "stock": 16
-      }
-    ],
-    "rating": 4.8,
-    "reviewCount": 35,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "bebek-cocuk",
-      "taraftar-aksesuar"
-    ],
-    "createdAt": "2026-10-17"
   },
   {
     "id": 68,
@@ -2121,42 +1597,6 @@
       "taraftar-aksesuar"
     ],
     "createdAt": "2026-10-02"
-  },
-  {
-    "id": 80,
-    "sku": "BKS-ATK-008",
-    "slug": "cizgili-balikesirspor-polar-atki-80",
-    "name": "Çizgili Balıkesirspor Polar Atkı",
-    "shortDescription": "Balıkesirspor lisanslı Çizgili Balıkesirspor Polar Atkı — yüksek kalite ve rahat kullanım.",
-    "description": "Çizgili Balıkesirspor Polar Atkı, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "atki-bere-eldiven",
-    "parentCategorySlug": null,
-    "collectionSlug": "taraftar-aksesuar",
-    "price": 300,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/atki-bere-eldiven.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-ATK-008-STANDART",
-        "size": "Standart",
-        "stock": 10
-      }
-    ],
-    "rating": 4.3,
-    "reviewCount": 43,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "atki-bere-eldiven",
-      "taraftar-aksesuar"
-    ],
-    "createdAt": "2026-10-01"
   },
   {
     "id": 81,
@@ -2671,223 +2111,6 @@
     "createdAt": "2026-09-11"
   },
   {
-    "id": 101,
-    "sku": "BKS-KLM-001",
-    "slug": "metal-tukenmez-kalem-siyah-101",
-    "name": "Metal Tükenmez Kalem Siyah",
-    "shortDescription": "Balıkesirspor lisanslı Metal Tükenmez Kalem Siyah — yüksek kalite ve rahat kullanım.",
-    "description": "Metal Tükenmez Kalem Siyah, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kalemler",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "lisansli-hediyelik",
-    "price": 150,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kalemler.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLM-001-STANDART",
-        "size": "Standart",
-        "stock": 19
-      }
-    ],
-    "rating": 4.6,
-    "reviewCount": 22,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kalemler",
-      "lisansli-hediyelik"
-    ],
-    "createdAt": "2026-09-10"
-  },
-  {
-    "id": 102,
-    "sku": "BKS-KLM-002",
-    "slug": "kirmizi-kutulu-roller-kalem-102",
-    "name": "Kırmızı Kutulu Roller Kalem",
-    "shortDescription": "Balıkesirspor lisanslı Kırmızı Kutulu Roller Kalem — yüksek kalite ve rahat kullanım.",
-    "description": "Kırmızı Kutulu Roller Kalem, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kalemler",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "lisansli-hediyelik",
-    "price": 220,
-    "discountPrice": 185,
-    "discountRate": 16,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kalemler.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLM-002-STANDART",
-        "size": "Standart",
-        "stock": 0
-      }
-    ],
-    "rating": 4.4,
-    "reviewCount": 33,
-    "inStock": false,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kalemler",
-      "lisansli-hediyelik",
-      "indirim"
-    ],
-    "createdAt": "2026-09-09"
-  },
-  {
-    "id": 103,
-    "sku": "BKS-KLM-003",
-    "slug": "1966-imzali-ofis-kalem-seti-103",
-    "name": "1966 İmzalı Ofis Kalem Seti",
-    "shortDescription": "Balıkesirspor lisanslı 1966 İmzalı Ofis Kalem Seti — yüksek kalite ve rahat kullanım.",
-    "description": "1966 İmzalı Ofis Kalem Seti, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kalemler",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "1966-nostalji",
-    "price": 310,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kalemler.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLM-003-STANDART",
-        "size": "Standart",
-        "stock": 7
-      }
-    ],
-    "rating": 4.2,
-    "reviewCount": 44,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kalemler",
-      "1966-nostalji"
-    ],
-    "createdAt": "2026-09-08"
-  },
-  {
-    "id": 104,
-    "sku": "BKS-KLM-004",
-    "slug": "mat-dokulu-dokunmatik-uclu-kalem-104",
-    "name": "Mat Dokulu Dokunmatik Uçlu Kalem",
-    "shortDescription": "Balıkesirspor lisanslı Mat Dokulu Dokunmatik Uçlu Kalem — yüksek kalite ve rahat kullanım.",
-    "description": "Mat Dokulu Dokunmatik Uçlu Kalem, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kalemler",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "lisansli-hediyelik",
-    "price": 170,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kalemler.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLM-004-STANDART",
-        "size": "Standart",
-        "stock": 10
-      }
-    ],
-    "rating": 4.9,
-    "reviewCount": 13,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kalemler",
-      "lisansli-hediyelik"
-    ],
-    "createdAt": "2026-09-07"
-  },
-  {
-    "id": 105,
-    "sku": "BKS-KLM-005",
-    "slug": "ahsap-kutulu-ozel-seri-kalem-105",
-    "name": "Ahşap Kutulu Özel Seri Kalem",
-    "shortDescription": "Balıkesirspor lisanslı Ahşap Kutulu Özel Seri Kalem — yüksek kalite ve rahat kullanım.",
-    "description": "Ahşap Kutulu Özel Seri Kalem, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kalemler",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "lisansli-hediyelik",
-    "price": 340,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kalemler.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLM-005-STANDART",
-        "size": "Standart",
-        "stock": 13
-      }
-    ],
-    "rating": 4.7,
-    "reviewCount": 24,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kalemler",
-      "lisansli-hediyelik"
-    ],
-    "createdAt": "2026-09-06"
-  },
-  {
-    "id": 106,
-    "sku": "BKS-KLM-006",
-    "slug": "gunluk-okul-kalem-seti-3lu-106",
-    "name": "Günlük Okul Kalem Seti (3lü)",
-    "shortDescription": "Balıkesirspor lisanslı Günlük Okul Kalem Seti (3lü) — yüksek kalite ve rahat kullanım.",
-    "description": "Günlük Okul Kalem Seti (3lü), Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kalemler",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "cocuk-akademi",
-    "price": 130,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kalemler.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLM-006-STANDART",
-        "size": "Standart",
-        "stock": 16
-      }
-    ],
-    "rating": 4.5,
-    "reviewCount": 35,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kalemler",
-      "cocuk-akademi"
-    ],
-    "createdAt": "2026-09-05"
-  },
-  {
     "id": 110,
     "sku": "BKS-KUP-004",
     "slug": "siyah-mat-kulplu-kupa-bardak-110",
@@ -2994,5 +2217,310 @@
       "lisansli-hediyelik"
     ],
     "createdAt": "2026-08-28"
+  },
+  {
+    "id": 115,
+    "sku": "BKS-SWT-NEW",
+    "slug": "sweatshirt-115",
+    "name": "BALIKESİRSPOR 1966 SWEATSHIRT",
+    "shortDescription": "Balıkesirspor lisanslı BALIKESİRSPOR 1966 SWEATSHIRT — kışlık koleksiyon.",
+    "description": "BALIKESİRSPOR 1966 SWEATSHIRT, soğuk hava ve tribün kullanımı için hazırlanmış lisanslı Balıkesirspor ürünüdür.",
+    "categorySlug": "sweatshirt",
+    "parentCategorySlug": "kislik",
+    "collectionSlug": "balkes-kislik",
+    "price": 1150,
+    "discountPrice": null,
+    "discountRate": 0,
+    "currency": "TRY",
+    "images": [
+      "/images/products/sweatshirt-1966.jpeg"
+    ],
+    "variants": [
+      {
+        "sku": "BKS-SWT-NEW-S",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "BKS-SWT-NEW-M",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "BKS-SWT-NEW-L",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-SWT-NEW-XL",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "BKS-SWT-NEW-XXL",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-SWT-NEW-3XL",
+        "size": "3XL",
+        "stock": 5
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 12,
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "featuredGroups": [],
+    "tags": [
+      "kislik",
+      "sweatshirt"
+    ],
+    "createdAt": "2026-12-21"
+  },
+  {
+    "id": 116,
+    "sku": "BKS-KLJ-NEW",
+    "slug": "kolej-mont-116",
+    "name": "BALIKESİRSPOR KOLEJ MONT",
+    "shortDescription": "Balıkesirspor lisanslı BALIKESİRSPOR KOLEJ MONT — kışlık koleksiyon.",
+    "description": "BALIKESİRSPOR KOLEJ MONT, soğuk hava ve tribün kullanımı için hazırlanmış lisanslı Balıkesirspor ürünüdür.",
+    "categorySlug": "kolej-mont",
+    "parentCategorySlug": "kislik",
+    "collectionSlug": "balkes-kislik",
+    "price": 2450,
+    "discountPrice": null,
+    "discountRate": 0,
+    "currency": "TRY",
+    "images": [
+      "/images/products/kolej-mont.jpeg"
+    ],
+    "variants": [
+      {
+        "sku": "BKS-KLJ-NEW-S",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "BKS-KLJ-NEW-M",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "BKS-KLJ-NEW-L",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-KLJ-NEW-XL",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "BKS-KLJ-NEW-XXL",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-KLJ-NEW-3XL",
+        "size": "3XL",
+        "stock": 5
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 12,
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "featuredGroups": [],
+    "tags": [
+      "kislik",
+      "kolej-mont"
+    ],
+    "createdAt": "2026-12-21"
+  },
+  {
+    "id": 117,
+    "sku": "BKS-SFT-NEW",
+    "slug": "softshell-mont-117",
+    "name": "BALIKESİRSPOR SOFTSHELL MONT",
+    "shortDescription": "Balıkesirspor lisanslı BALIKESİRSPOR SOFTSHELL MONT — kışlık koleksiyon.",
+    "description": "BALIKESİRSPOR SOFTSHELL MONT, soğuk hava ve tribün kullanımı için hazırlanmış lisanslı Balıkesirspor ürünüdür.",
+    "categorySlug": "softshell-mont",
+    "parentCategorySlug": "kislik",
+    "collectionSlug": "balkes-kislik",
+    "price": 2150,
+    "discountPrice": null,
+    "discountRate": 0,
+    "currency": "TRY",
+    "images": [
+      "/images/products/softshell-mont.jpeg"
+    ],
+    "variants": [
+      {
+        "sku": "BKS-SFT-NEW-S",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "BKS-SFT-NEW-M",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "BKS-SFT-NEW-L",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-SFT-NEW-XL",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "BKS-SFT-NEW-XXL",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-SFT-NEW-3XL",
+        "size": "3XL",
+        "stock": 5
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 12,
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "featuredGroups": [],
+    "tags": [
+      "kislik",
+      "softshell-mont"
+    ],
+    "createdAt": "2026-12-21"
+  },
+  {
+    "id": 118,
+    "sku": "BKS-PLR-NEW",
+    "slug": "polar-118",
+    "name": "BALIKESİRSPOR POLAR",
+    "shortDescription": "Balıkesirspor lisanslı BALIKESİRSPOR POLAR — kışlık koleksiyon.",
+    "description": "BALIKESİRSPOR POLAR, soğuk hava ve tribün kullanımı için hazırlanmış lisanslı Balıkesirspor ürünüdür.",
+    "categorySlug": "polar",
+    "parentCategorySlug": "kislik",
+    "collectionSlug": "balkes-kislik",
+    "price": 1350,
+    "discountPrice": null,
+    "discountRate": 0,
+    "currency": "TRY",
+    "images": [
+      "/images/products/polar-kislik.jpeg"
+    ],
+    "variants": [
+      {
+        "sku": "BKS-PLR-NEW-S",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "BKS-PLR-NEW-M",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "BKS-PLR-NEW-L",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-PLR-NEW-XL",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "BKS-PLR-NEW-XXL",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-PLR-NEW-3XL",
+        "size": "3XL",
+        "stock": 5
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 12,
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "featuredGroups": [],
+    "tags": [
+      "kislik",
+      "polar"
+    ],
+    "createdAt": "2026-12-21"
+  },
+  {
+    "id": 119,
+    "sku": "BKS-YGM-NEW",
+    "slug": "yagmurluk-119",
+    "name": "BALIKESİRSPOR YAĞMURLUK",
+    "shortDescription": "Balıkesirspor lisanslı BALIKESİRSPOR YAĞMURLUK — kışlık koleksiyon.",
+    "description": "BALIKESİRSPOR YAĞMURLUK, soğuk hava ve tribün kullanımı için hazırlanmış lisanslı Balıkesirspor ürünüdür.",
+    "categorySlug": "yagmurluk",
+    "parentCategorySlug": "kislik",
+    "collectionSlug": "balkes-kislik",
+    "price": 1650,
+    "discountPrice": null,
+    "discountRate": 0,
+    "currency": "TRY",
+    "images": [
+      "/images/products/yagmurluk.jpeg"
+    ],
+    "variants": [
+      {
+        "sku": "BKS-YGM-NEW-S",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "BKS-YGM-NEW-M",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "BKS-YGM-NEW-L",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-YGM-NEW-XL",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "BKS-YGM-NEW-XXL",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-YGM-NEW-3XL",
+        "size": "3XL",
+        "stock": 5
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 12,
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "featuredGroups": [],
+    "tags": [
+      "kislik",
+      "yagmurluk"
+    ],
+    "createdAt": "2026-12-21"
   }
 ]
