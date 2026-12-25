@@ -37,7 +37,7 @@ onMounted(() => {
     </h1>
 
     <!-- İlk yüklemede hidrasyon uyarısı olmaması için -->
-    <div v-if="!favoritesStore.hydrated" class="h-14 w-full animate-pulse border border-[#2e2e2e] bg-[#1a1a1a]" />
+    <div v-if="!favoritesStore.hydrated" class="h-14 w-full animate-pulse border border-[var(--color-border-subtle)] bg-[#262626]" />
 
     <!-- Boş durum -->
     <div v-else-if="favoritesStore.items.length === 0" class="space-y-4">
@@ -71,7 +71,7 @@ onMounted(() => {
           <tr
             v-for="product in favoritesStore.items"
             :key="product.id"
-            class="transition-colors hover:bg-[#1b1b1b]"
+            class="transition-colors hover:bg-[#272727]"
           >
             <td class="px-4 py-3.5">
               <NuxtLink

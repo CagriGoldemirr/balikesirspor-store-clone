@@ -158,7 +158,7 @@ function toggleSafeShopping(): void {
 
         <div
           v-if="suggestionsOpen && searchQuery.trim().length >= 2"
-          class="absolute left-0 right-0 top-full z-50 mt-1 border border-[var(--color-border-subtle)] bg-[#1c1c1c] shadow-2xl"
+          class="absolute left-0 right-0 top-full z-50 mt-1 border border-[var(--color-border-subtle)] bg-[#262626] shadow-2xl"
           @mousedown.prevent
         >
           <p v-if="suggestionsLoading" class="px-4 py-3 text-xs text-[var(--color-text-secondary)]">
@@ -168,7 +168,7 @@ function toggleSafeShopping(): void {
             <li v-for="item in suggestions" :key="item.id">
               <NuxtLink
                 :to="`/urun/${item.slug}`"
-                class="flex items-center gap-3 px-3 py-2 transition-colors hover:bg-[#262626]"
+                class="flex items-center gap-3 px-3 py-2 transition-colors hover:bg-[#323232]"
                 @click="suggestionsOpen = false"
               >
                 <img
@@ -269,7 +269,7 @@ function toggleSafeShopping(): void {
 
             <div
               v-if="safeShoppingOpen"
-              class="absolute left-0 top-full z-50 min-w-[220px] border border-[var(--color-border-subtle)] bg-[#1c1c1c] py-1 shadow-xl"
+              class="absolute left-0 top-full z-50 min-w-[220px] border border-[var(--color-border-subtle)] bg-[#262626] py-1 shadow-xl"
             >
               <NuxtLink
                 v-for="link in safeShoppingLinks"
@@ -328,11 +328,11 @@ function toggleSafeShopping(): void {
 
             <div
               v-if="userMenuOpen"
-              class="absolute right-0 top-full z-50 mt-0.5 w-44 border border-[#2a2a2a] bg-[#1f1f1f] py-1.5 shadow-2xl"
+              class="absolute right-0 top-full z-50 mt-0.5 w-44 border border-[var(--color-border-subtle)] bg-[#262626] py-1.5 shadow-2xl"
             >
               <NuxtLink
                 to="/giris"
-                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#e5e5e5] transition-colors hover:bg-[#2a2a2a] hover:text-white"
+                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#e5e5e5] transition-colors hover:bg-[#323232] hover:text-white"
                 @click="userMenuOpen = false"
               >
                 <svg
@@ -347,7 +347,7 @@ function toggleSafeShopping(): void {
               </NuxtLink>
               <NuxtLink
                 to="/kayit"
-                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#e5e5e5] transition-colors hover:bg-[#2a2a2a] hover:text-white"
+                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#e5e5e5] transition-colors hover:bg-[#323232] hover:text-white"
                 @click="userMenuOpen = false"
               >
                 <svg

@@ -389,7 +389,7 @@ onBeforeUnmount(() => {
         aria-label="Filtre paneli"
         @click.self="uiStore.closeMobileFilter()"
       >
-        <div class="flex h-full w-[285px] max-w-[85vw] flex-col overflow-y-auto bg-[#141414] shadow-2xl">
+        <div class="flex h-full w-[285px] max-w-[85vw] flex-col overflow-y-auto bg-[var(--color-surface-page)] shadow-2xl">
           <div class="flex items-center justify-between border-b border-[var(--color-border-subtle)] px-4 py-3">
             <span class="text-sm font-semibold text-white">Filtre</span>
             <button

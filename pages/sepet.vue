@@ -54,7 +54,7 @@ function handleRemoveCoupon(): void {
       Sepetim
     </h1>
 
-    <div v-if="!cartStore.hydrated" class="h-14 w-full animate-pulse border border-[#2e2e2e] bg-[#1a1a1a]" />
+    <div v-if="!cartStore.hydrated" class="h-14 w-full animate-pulse border border-[var(--color-border-subtle)] bg-[#262626]" />
 
     <!-- Boş sepet -->
     <div v-else-if="cartStore.items.length === 0" class="space-y-4">
@@ -98,7 +98,7 @@ function handleRemoveCoupon(): void {
             <tr
               v-for="item in cartStore.items"
               :key="item.key"
-              class="transition-colors hover:bg-[#1b1b1b]"
+              class="transition-colors hover:bg-[#272727]"
             >
               <td class="px-4 py-3.5">
                 <NuxtLink
@@ -127,7 +127,7 @@ function handleRemoveCoupon(): void {
                 {{ formatPrice(item.discountPrice ?? item.price) }}
               </td>
               <td class="px-4 py-3.5 text-center">
-                <div class="inline-flex h-8 items-center border border-[#3a3a3a] bg-[#141414]">
+                <div class="inline-flex h-8 items-center border border-[#404040] bg-[var(--color-surface-page)]">
                   <button
                     type="button"
                     aria-label="Miktarı azalt"
@@ -177,7 +177,7 @@ function handleRemoveCoupon(): void {
               type="text"
               placeholder="İndirim Kuponu Kodu"
               aria-label="İndirim Kuponu Kodu"
-              class="h-9 w-[260px] max-w-full border border-[#333333] bg-[#161616] px-3 text-[12px] text-[#f3f3f3] placeholder-[#808080] focus:border-[var(--color-brand-primary)] focus:outline-none"
+              class="h-9 w-[260px] max-w-full border border-[#3d3d3d] bg-[var(--color-surface-input)] px-3 text-[12px] text-[#f3f3f3] placeholder-[#808080] focus:border-[var(--color-brand-primary)] focus:outline-none"
             >
             <button
               type="submit"

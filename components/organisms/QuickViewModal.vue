@@ -136,7 +136,7 @@ onBeforeUnmount(() => {
       aria-label="Ürün Detayı"
       @click.self="emit('close')"
     >
-      <div class="relative w-full max-w-[680px] border border-[var(--color-border-subtle)] bg-[#181818] shadow-2xl">
+      <div class="relative w-full max-w-[680px] border border-[var(--color-border-subtle)] bg-[#242424] shadow-2xl">
         <div class="flex items-center justify-between border-b border-[var(--color-border-subtle)] px-5 py-3">
           <h3 class="text-[14px] font-semibold text-white">Ürün Detayı</h3>
           <button
@@ -203,7 +203,7 @@ onBeforeUnmount(() => {
                     'min-w-[40px] border px-2.5 py-1 text-[11px] font-medium transition-colors',
                     selectedSize === variant.size
                       ? 'border-[var(--color-brand-primary)] bg-[var(--color-brand-primary)] text-white'
-                      : 'border-[#3a3a3a] bg-[#202020] text-[#d4d4d4] hover:border-[#666]',
+                      : 'border-[#444444] bg-[#2a2a2a] text-[#d4d4d4] hover:border-[#666]',
                     variant.stock <= 0 ? 'opacity-45' : ''
                   ]"
                   @click="selectedSize = variant.size; quantity = 1"
@@ -215,7 +215,7 @@ onBeforeUnmount(() => {
 
             <!-- Miktar + Aksiyonlar -->
             <div class="mt-5 flex items-center gap-2">
-              <div class="inline-flex h-9 items-center border border-[#3a3a3a] bg-[#141414]">
+              <div class="inline-flex h-9 items-center border border-[#3a3a3a] bg-[var(--color-surface-page)]">
                 <button
                   type="button"
                   aria-label="Adet azalt"
@@ -251,7 +251,7 @@ onBeforeUnmount(() => {
               <button
                 type="button"
                 :aria-label="isFavorite ? 'Beğenilerden çıkar' : 'Beğendiklerime ekle'"
-                class="flex h-9 w-9 shrink-0 items-center justify-center border border-[#3a3a3a] bg-[#202020] text-white transition-colors hover:border-[var(--color-brand-primary)]"
+                class="flex h-9 w-9 shrink-0 items-center justify-center border border-[#444444] bg-[#2a2a2a] text-white transition-colors hover:border-[var(--color-brand-primary)]"
                 @click="handleToggleFavorite"
               >
                 <AtomsBaseIcon

@@ -23,7 +23,7 @@ const props = withDefaults(defineProps<Props>(), {
       <div class="min-w-0 flex-1 sm:pt-3">
         <NuxtLink
           :to="props.banners[0]?.ctaLink || '/kategori/formalar'"
-          class="block h-full min-h-[180px] w-full overflow-hidden border border-[#222222] bg-[#050505] sm:min-h-[260px] lg:h-[318px]"
+          class="block h-full min-h-[180px] w-full overflow-hidden border border-[var(--color-border-subtle)] bg-[#050505] sm:min-h-[260px] lg:h-[318px]"
         >
           <img
             src="/images/banners/hero-stadium.svg"

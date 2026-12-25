@@ -57,13 +57,13 @@ function next(): void {
       <h2 class="shrink-0 text-[14px] font-semibold uppercase tracking-wide text-[#f0f0f0]">
         {{ props.title }}
       </h2>
-      <span class="h-px flex-1 bg-[#2a2a2a]" aria-hidden="true" />
+      <span class="h-px flex-1 bg-[var(--color-border-subtle)]" aria-hidden="true" />
       <div class="flex shrink-0 items-center gap-1">
         <button
           type="button"
           :disabled="!canSlide"
           aria-label="Önceki ürünler"
-          class="flex h-6 w-6 items-center justify-center rounded-[2px] border border-[#2f2f2f] bg-[#1a1a1a] text-[#cfcfcf] transition-colors hover:border-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+          class="flex h-6 w-6 items-center justify-center rounded-[2px] border border-[#3a3a3a] bg-[#262626] text-[#cfcfcf] transition-colors hover:border-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
           @click="prev"
         >
           <AtomsBaseIcon name="chevron-left" :size="13" />
@@ -72,7 +72,7 @@ function next(): void {
           type="button"
           :disabled="!canSlide"
           aria-label="Sonraki ürünler"
-          class="flex h-6 w-6 items-center justify-center rounded-[2px] border border-[#2f2f2f] bg-[#1a1a1a] text-[#cfcfcf] transition-colors hover:border-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+          class="flex h-6 w-6 items-center justify-center rounded-[2px] border border-[#3a3a3a] bg-[#262626] text-[#cfcfcf] transition-colors hover:border-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
           @click="next"
         >
           <AtomsBaseIcon name="chevron-right" :size="13" />

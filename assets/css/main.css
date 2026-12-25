@@ -7,16 +7,16 @@
   --color-brand-primary-dark: #9e0d14;
   --color-brand-primary-text: #ef2b33;
 
-  --color-surface-page: #141414;
-  --color-surface-header: #161616;
-  --color-surface-card: #161616;
-  --color-surface-input: #1f1f1f;
-  --color-surface-button-muted: #262626;
-  --color-border-subtle: #2e2e2e;
+  --color-surface-page: #202020;
+  --color-surface-header: #202020;
+  --color-surface-card: #202020;
+  --color-surface-input: #262626;
+  --color-surface-button-muted: #2e2e2e;
+  --color-border-subtle: #383838;
 
   --color-text-primary: #f3f3f3;
   --color-text-secondary: #a3a3a3;
-  --color-text-muted: #7a7a7a;
+  --color-text-muted: #8f8f8f;
 
   --color-alert-empty-bg: #4d4516;
   --color-alert-empty-border: #6e6320;
