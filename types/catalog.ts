@@ -5,6 +5,15 @@ export type ProductSize =
   | 'L'
   | 'XL'
   | 'XXL'
+  | '2XL'
+  | '3XL'
+  | '4XL'
+  | '5XL'
+  | '116'
+  | '128'
+  | '140'
+  | '152'
+  | '164'
   | '4-5 Yaş'
   | '6-7 Yaş'
   | '8-9 Yaş'
@@ -140,4 +149,24 @@ export interface SearchSuggestion {
   price: number
   discountPrice: number | null
   image: string
+}
+
+export interface CategoryDetailData {
+  category: Category
+  parent: Category | null
+  children: Category[]
+  products: Product[]
+  pagination: PaginationMeta
+}
+
+export interface CollectionDetailData {
+  collection: Collection
+  products: Product[]
+  pagination: PaginationMeta
+}
+
+export interface CampaignDetailData {
+  campaign: Campaign
+  products: Product[]
+  pagination: PaginationMeta
 }

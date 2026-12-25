@@ -41,6 +41,31 @@
         "sku": "BKS-FRM-001-12-13-YAS",
         "size": "12-13 Yaş",
         "stock": 9
+      },
+      {
+        "sku": "BKS-FRM-001-116",
+        "size": "116",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-001-128",
+        "size": "128",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-001-140",
+        "size": "140",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-001-152",
+        "size": "152",
+        "stock": 5
+      },
+      {
+        "sku": "BKS-FRM-001-164",
+        "size": "164",
+        "stock": 4
       }
     ],
     "rating": 4.8,
@@ -104,6 +129,26 @@
         "sku": "BKS-FRM-002-XXL",
         "size": "XXL",
         "stock": 17
+      },
+      {
+        "sku": "BKS-FRM-002-2XL",
+        "size": "2XL",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-FRM-002-3XL",
+        "size": "3XL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-002-4XL",
+        "size": "4XL",
+        "stock": 4
+      },
+      {
+        "sku": "BKS-FRM-002-5XL",
+        "size": "5XL",
+        "stock": 3
       }
     ],
     "rating": 4.6,
@@ -167,6 +212,26 @@
         "sku": "BKS-FRM-003-XXL",
         "size": "XXL",
         "stock": 20
+      },
+      {
+        "sku": "BKS-FRM-003-2XL",
+        "size": "2XL",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-FRM-003-3XL",
+        "size": "3XL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-003-4XL",
+        "size": "4XL",
+        "stock": 4
+      },
+      {
+        "sku": "BKS-FRM-003-5XL",
+        "size": "5XL",
+        "stock": 3
       }
     ],
     "rating": 4.4,
@@ -231,6 +296,26 @@
         "sku": "BKS-FRM-004-XXL",
         "size": "XXL",
         "stock": 5
+      },
+      {
+        "sku": "BKS-FRM-004-2XL",
+        "size": "2XL",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-FRM-004-3XL",
+        "size": "3XL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-004-4XL",
+        "size": "4XL",
+        "stock": 4
+      },
+      {
+        "sku": "BKS-FRM-004-5XL",
+        "size": "5XL",
+        "stock": 3
       }
     ],
     "rating": 4.2,
@@ -294,6 +379,26 @@
         "sku": "BKS-FRM-005-XXL",
         "size": "XXL",
         "stock": 8
+      },
+      {
+        "sku": "BKS-FRM-005-2XL",
+        "size": "2XL",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-FRM-005-3XL",
+        "size": "3XL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-005-4XL",
+        "size": "4XL",
+        "stock": 4
+      },
+      {
+        "sku": "BKS-FRM-005-5XL",
+        "size": "5XL",
+        "stock": 3
       }
     ],
     "rating": 4.9,
@@ -357,6 +462,26 @@
         "sku": "BKS-FRM-006-XXL",
         "size": "XXL",
         "stock": 11
+      },
+      {
+        "sku": "BKS-FRM-006-2XL",
+        "size": "2XL",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-FRM-006-3XL",
+        "size": "3XL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-006-4XL",
+        "size": "4XL",
+        "stock": 4
+      },
+      {
+        "sku": "BKS-FRM-006-5XL",
+        "size": "5XL",
+        "stock": 3
       }
     ],
     "rating": 4.7,
@@ -421,6 +546,26 @@
         "sku": "BKS-FRM-007-XXL",
         "size": "XXL",
         "stock": 14
+      },
+      {
+        "sku": "BKS-FRM-007-2XL",
+        "size": "2XL",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-FRM-007-3XL",
+        "size": "3XL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-007-4XL",
+        "size": "4XL",
+        "stock": 4
+      },
+      {
+        "sku": "BKS-FRM-007-5XL",
+        "size": "5XL",
+        "stock": 3
       }
     ],
     "rating": 4.5,
@@ -484,6 +629,26 @@
         "sku": "BKS-FRM-008-XXL",
         "size": "XXL",
         "stock": 17
+      },
+      {
+        "sku": "BKS-FRM-008-2XL",
+        "size": "2XL",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-FRM-008-3XL",
+        "size": "3XL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-008-4XL",
+        "size": "4XL",
+        "stock": 4
+      },
+      {
+        "sku": "BKS-FRM-008-5XL",
+        "size": "5XL",
+        "stock": 3
       }
     ],
     "rating": 4.3,
@@ -548,6 +713,26 @@
         "sku": "BKS-FRM-009-XXL",
         "size": "XXL",
         "stock": 20
+      },
+      {
+        "sku": "BKS-FRM-009-2XL",
+        "size": "2XL",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-FRM-009-3XL",
+        "size": "3XL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-009-4XL",
+        "size": "4XL",
+        "stock": 4
+      },
+      {
+        "sku": "BKS-FRM-009-5XL",
+        "size": "5XL",
+        "stock": 3
       }
     ],
     "rating": 4.1,
@@ -609,6 +794,26 @@
         "sku": "BKS-FRM-010-XXL",
         "size": "XXL",
         "stock": 5
+      },
+      {
+        "sku": "BKS-FRM-010-2XL",
+        "size": "2XL",
+        "stock": 8
+      },
+      {
+        "sku": "BKS-FRM-010-3XL",
+        "size": "3XL",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-FRM-010-4XL",
+        "size": "4XL",
+        "stock": 4
+      },
+      {
+        "sku": "BKS-FRM-010-5XL",
+        "size": "5XL",
+        "stock": 3
       }
     ],
     "rating": 4.8,
@@ -622,499 +827,6 @@
       "balkes-classic"
     ],
     "createdAt": "2026-12-10"
-  },
-  {
-    "id": 11,
-    "sku": "BKS-SWT-001",
-    "slug": "balkes-kapusonlu-sweatshirt-kirmizi-11",
-    "name": "Balkes Kapüşonlu Sweatshirt Kırmızı",
-    "shortDescription": "Balıkesirspor lisanslı Balkes Kapüşonlu Sweatshirt Kırmızı — yüksek kalite ve rahat kullanım.",
-    "description": "Balkes Kapüşonlu Sweatshirt Kırmızı, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "sweatshirt",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 1350,
-    "discountPrice": 1150,
-    "discountRate": 15,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/sweatshirt.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SWT-001-XS",
-        "size": "XS",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-SWT-001-S",
-        "size": "S",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-SWT-001-M",
-        "size": "M",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-SWT-001-L",
-        "size": "L",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-SWT-001-XL",
-        "size": "XL",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-SWT-001-XXL",
-        "size": "XXL",
-        "stock": 8
-      }
-    ],
-    "rating": 4.6,
-    "reviewCount": 40,
-    "inStock": true,
-    "isNew": true,
-    "isFeatured": true,
-    "featuredGroups": [
-      "kislik"
-    ],
-    "tags": [
-      "sweatshirt",
-      "balkes-kislik",
-      "indirim"
-    ],
-    "createdAt": "2026-12-09"
-  },
-  {
-    "id": 12,
-    "sku": "BKS-SWT-002",
-    "slug": "arma-nakisli-sweatshirt-siyah-12",
-    "name": "Arma Nakışlı Sweatshirt Siyah",
-    "shortDescription": "Balıkesirspor lisanslı Arma Nakışlı Sweatshirt Siyah — yüksek kalite ve rahat kullanım.",
-    "description": "Arma Nakışlı Sweatshirt Siyah, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "sweatshirt",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-classic",
-    "price": 1300,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/sweatshirt.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SWT-002-XS",
-        "size": "XS",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-SWT-002-S",
-        "size": "S",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-SWT-002-M",
-        "size": "M",
-        "stock": 14
-      },
-      {
-        "sku": "BKS-SWT-002-L",
-        "size": "L",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-SWT-002-XL",
-        "size": "XL",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-SWT-002-XXL",
-        "size": "XXL",
-        "stock": 11
-      }
-    ],
-    "rating": 4.4,
-    "reviewCount": 9,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "sweatshirt",
-      "balkes-classic"
-    ],
-    "createdAt": "2026-12-08"
-  },
-  {
-    "id": 13,
-    "sku": "BKS-SWT-003",
-    "slug": "1966-baskili-kapusonlu-sweatshirt-13",
-    "name": "1966 Baskılı Kapüşonlu Sweatshirt",
-    "shortDescription": "Balıkesirspor lisanslı 1966 Baskılı Kapüşonlu Sweatshirt — yüksek kalite ve rahat kullanım.",
-    "description": "1966 Baskılı Kapüşonlu Sweatshirt, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "sweatshirt",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "1966-nostalji",
-    "price": 1400,
-    "discountPrice": 1190,
-    "discountRate": 15,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/sweatshirt.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SWT-003-XS",
-        "size": "XS",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-SWT-003-S",
-        "size": "S",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-SWT-003-M",
-        "size": "M",
-        "stock": 17
-      },
-      {
-        "sku": "BKS-SWT-003-L",
-        "size": "L",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-SWT-003-XL",
-        "size": "XL",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-SWT-003-XXL",
-        "size": "XXL",
-        "stock": 14
-      }
-    ],
-    "rating": 4.2,
-    "reviewCount": 20,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "sweatshirt",
-      "1966-nostalji",
-      "indirim"
-    ],
-    "createdAt": "2026-12-07"
-  },
-  {
-    "id": 14,
-    "sku": "BKS-SWT-004",
-    "slug": "mysia-detayli-bisiklet-yaka-sweatshirt-14",
-    "name": "Mysia Detaylı Bisiklet Yaka Sweatshirt",
-    "shortDescription": "Balıkesirspor lisanslı Mysia Detaylı Bisiklet Yaka Sweatshirt — yüksek kalite ve rahat kullanım.",
-    "description": "Mysia Detaylı Bisiklet Yaka Sweatshirt, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "sweatshirt",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "mysia-serisi",
-    "price": 1280,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/sweatshirt.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SWT-004-XS",
-        "size": "XS",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-SWT-004-S",
-        "size": "S",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-SWT-004-M",
-        "size": "M",
-        "stock": 20
-      },
-      {
-        "sku": "BKS-SWT-004-L",
-        "size": "L",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-SWT-004-XL",
-        "size": "XL",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-SWT-004-XXL",
-        "size": "XXL",
-        "stock": 17
-      }
-    ],
-    "rating": 4.9,
-    "reviewCount": 31,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "sweatshirt",
-      "mysia-serisi"
-    ],
-    "createdAt": "2026-12-06"
-  },
-  {
-    "id": 15,
-    "sku": "BKS-SWT-005",
-    "slug": "assuwa-fermuarli-kapusonlu-sweatshirt-15",
-    "name": "Assuwa Fermuarlı Kapüşonlu Sweatshirt",
-    "shortDescription": "Balıkesirspor lisanslı Assuwa Fermuarlı Kapüşonlu Sweatshirt — yüksek kalite ve rahat kullanım.",
-    "description": "Assuwa Fermuarlı Kapüşonlu Sweatshirt, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "sweatshirt",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "assuwa-serisi",
-    "price": 1480,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/sweatshirt.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SWT-005-XS",
-        "size": "XS",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-SWT-005-S",
-        "size": "S",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-SWT-005-M",
-        "size": "M",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-SWT-005-L",
-        "size": "L",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-SWT-005-XL",
-        "size": "XL",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-SWT-005-XXL",
-        "size": "XXL",
-        "stock": 20
-      }
-    ],
-    "rating": 4.7,
-    "reviewCount": 42,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "sweatshirt",
-      "assuwa-serisi"
-    ],
-    "createdAt": "2026-12-05"
-  },
-  {
-    "id": 16,
-    "sku": "BKS-SWT-006",
-    "slug": "kirmizi-beyaz-seritli-sweatshirt-16",
-    "name": "Kırmızı-Beyaz Şeritli Sweatshirt",
-    "shortDescription": "Balıkesirspor lisanslı Kırmızı-Beyaz Şeritli Sweatshirt — yüksek kalite ve rahat kullanım.",
-    "description": "Kırmızı-Beyaz Şeritli Sweatshirt, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "sweatshirt",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 1290,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/sweatshirt.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SWT-006-XS",
-        "size": "XS",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-SWT-006-S",
-        "size": "S",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-SWT-006-M",
-        "size": "M",
-        "stock": 8
-      },
-      {
-        "sku": "BKS-SWT-006-L",
-        "size": "L",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-SWT-006-XL",
-        "size": "XL",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-SWT-006-XXL",
-        "size": "XXL",
-        "stock": 5
-      }
-    ],
-    "rating": 4.5,
-    "reviewCount": 11,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "sweatshirt",
-      "balkes-kislik"
-    ],
-    "createdAt": "2026-12-04"
-  },
-  {
-    "id": 17,
-    "sku": "BKS-SWT-007",
-    "slug": "minimal-logo-oversize-sweatshirt-17",
-    "name": "Minimal Logo Oversize Sweatshirt",
-    "shortDescription": "Balıkesirspor lisanslı Minimal Logo Oversize Sweatshirt — yüksek kalite ve rahat kullanım.",
-    "description": "Minimal Logo Oversize Sweatshirt, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "sweatshirt",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-classic",
-    "price": 1320,
-    "discountPrice": 1100,
-    "discountRate": 17,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/sweatshirt.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SWT-007-XS",
-        "size": "XS",
-        "stock": 0
-      },
-      {
-        "sku": "BKS-SWT-007-S",
-        "size": "S",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-SWT-007-M",
-        "size": "M",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-SWT-007-L",
-        "size": "L",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-SWT-007-XL",
-        "size": "XL",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-SWT-007-XXL",
-        "size": "XXL",
-        "stock": 8
-      }
-    ],
-    "rating": 4.3,
-    "reviewCount": 22,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "sweatshirt",
-      "balkes-classic",
-      "indirim"
-    ],
-    "createdAt": "2026-12-03"
-  },
-  {
-    "id": 18,
-    "sku": "BKS-SWT-008",
-    "slug": "tribun-ruhu-kanguru-cepli-sweatshirt-18",
-    "name": "Tribün Ruhu Kanguru Cepli Sweatshirt",
-    "shortDescription": "Balıkesirspor lisanslı Tribün Ruhu Kanguru Cepli Sweatshirt — yüksek kalite ve rahat kullanım.",
-    "description": "Tribün Ruhu Kanguru Cepli Sweatshirt, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "sweatshirt",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 1390,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/sweatshirt.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SWT-008-XS",
-        "size": "XS",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-SWT-008-S",
-        "size": "S",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-SWT-008-M",
-        "size": "M",
-        "stock": 14
-      },
-      {
-        "sku": "BKS-SWT-008-L",
-        "size": "L",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-SWT-008-XL",
-        "size": "XL",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-SWT-008-XXL",
-        "size": "XXL",
-        "stock": 11
-      }
-    ],
-    "rating": 4.1,
-    "reviewCount": 33,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "sweatshirt",
-      "balkes-kislik"
-    ],
-    "createdAt": "2026-12-02"
   },
   {
     "id": 19,
@@ -1163,6 +875,11 @@
         "sku": "BKS-SW-001-XXL",
         "size": "XXL",
         "stock": 14
+      },
+      {
+        "sku": "BKS-SW-001-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.8,
@@ -1226,6 +943,11 @@
         "sku": "BKS-SW-002-XXL",
         "size": "XXL",
         "stock": 17
+      },
+      {
+        "sku": "BKS-SW-002-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.6,
@@ -1289,6 +1011,11 @@
         "sku": "BKS-SW-003-XXL",
         "size": "XXL",
         "stock": 20
+      },
+      {
+        "sku": "BKS-SW-003-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.4,
@@ -1349,6 +1076,11 @@
       {
         "sku": "BKS-SW-004-XXL",
         "size": "XXL",
+        "stock": 5
+      },
+      {
+        "sku": "BKS-SW-004-3XL",
+        "size": "3XL",
         "stock": 5
       }
     ],
@@ -1412,6 +1144,11 @@
         "sku": "BKS-SW-005-XXL",
         "size": "XXL",
         "stock": 8
+      },
+      {
+        "sku": "BKS-SW-005-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.9,
@@ -1473,6 +1210,11 @@
         "sku": "BKS-SW-006-XXL",
         "size": "XXL",
         "stock": 11
+      },
+      {
+        "sku": "BKS-SW-006-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.7,
@@ -1535,6 +1277,11 @@
         "sku": "BKS-SW-007-XXL",
         "size": "XXL",
         "stock": 14
+      },
+      {
+        "sku": "BKS-SW-007-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.5,
@@ -1596,6 +1343,11 @@
         "sku": "BKS-SW-008-XXL",
         "size": "XXL",
         "stock": 17
+      },
+      {
+        "sku": "BKS-SW-008-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.3,
@@ -1657,6 +1409,11 @@
         "sku": "BKS-HLF-001-XXL",
         "size": "XXL",
         "stock": 20
+      },
+      {
+        "sku": "BKS-HLF-001-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.1,
@@ -1719,6 +1476,11 @@
       {
         "sku": "BKS-HLF-002-XXL",
         "size": "XXL",
+        "stock": 5
+      },
+      {
+        "sku": "BKS-HLF-002-3XL",
+        "size": "3XL",
         "stock": 5
       }
     ],
@@ -1783,6 +1545,11 @@
         "sku": "BKS-HLF-003-XXL",
         "size": "XXL",
         "stock": 8
+      },
+      {
+        "sku": "BKS-HLF-003-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.6,
@@ -1845,6 +1612,11 @@
         "sku": "BKS-HLF-004-XXL",
         "size": "XXL",
         "stock": 11
+      },
+      {
+        "sku": "BKS-HLF-004-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.4,
@@ -1906,6 +1678,11 @@
         "sku": "BKS-HLF-005-XXL",
         "size": "XXL",
         "stock": 14
+      },
+      {
+        "sku": "BKS-HLF-005-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.2,
@@ -1967,6 +1744,11 @@
         "sku": "BKS-HLF-006-XXL",
         "size": "XXL",
         "stock": 17
+      },
+      {
+        "sku": "BKS-HLF-006-3XL",
+        "size": "3XL",
+        "stock": 5
       }
     ],
     "rating": 4.9,
@@ -1981,1484 +1763,6 @@
       "indirim"
     ],
     "createdAt": "2026-11-18"
-  },
-  {
-    "id": 33,
-    "sku": "BKS-KLJ-001",
-    "slug": "kirmizi-beyaz-klasik-kolej-mont-33",
-    "name": "Kırmızı-Beyaz Klasik Kolej Mont",
-    "shortDescription": "Balıkesirspor lisanslı Kırmızı-Beyaz Klasik Kolej Mont — yüksek kalite ve rahat kullanım.",
-    "description": "Kırmızı-Beyaz Klasik Kolej Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kolej-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 2450,
-    "discountPrice": 2080,
-    "discountRate": 15,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kolej-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLJ-001-XS",
-        "size": "XS",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-KLJ-001-S",
-        "size": "S",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-KLJ-001-M",
-        "size": "M",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-KLJ-001-L",
-        "size": "L",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-KLJ-001-XL",
-        "size": "XL",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-KLJ-001-XXL",
-        "size": "XXL",
-        "stock": 20
-      }
-    ],
-    "rating": 4.7,
-    "reviewCount": 30,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": true,
-    "featuredGroups": [
-      "kislik"
-    ],
-    "tags": [
-      "kolej-mont",
-      "balkes-kislik",
-      "indirim"
-    ],
-    "createdAt": "2026-11-17"
-  },
-  {
-    "id": 34,
-    "sku": "BKS-KLJ-002",
-    "slug": "1966-deri-kollu-kolej-mont-34",
-    "name": "1966 Deri Kollu Kolej Mont",
-    "shortDescription": "Balıkesirspor lisanslı 1966 Deri Kollu Kolej Mont — yüksek kalite ve rahat kullanım.",
-    "description": "1966 Deri Kollu Kolej Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kolej-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "1966-nostalji",
-    "price": 2850,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kolej-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLJ-002-XS",
-        "size": "XS",
-        "stock": 0
-      },
-      {
-        "sku": "BKS-KLJ-002-S",
-        "size": "S",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-KLJ-002-M",
-        "size": "M",
-        "stock": 8
-      },
-      {
-        "sku": "BKS-KLJ-002-L",
-        "size": "L",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-KLJ-002-XL",
-        "size": "XL",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-KLJ-002-XXL",
-        "size": "XXL",
-        "stock": 5
-      }
-    ],
-    "rating": 4.5,
-    "reviewCount": 41,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kolej-mont",
-      "1966-nostalji"
-    ],
-    "createdAt": "2026-11-16"
-  },
-  {
-    "id": 35,
-    "sku": "BKS-KLJ-003",
-    "slug": "siyah-kirmizi-armali-kolej-mont-35",
-    "name": "Siyah-Kırmızı Armalı Kolej Mont",
-    "shortDescription": "Balıkesirspor lisanslı Siyah-Kırmızı Armalı Kolej Mont — yüksek kalite ve rahat kullanım.",
-    "description": "Siyah-Kırmızı Armalı Kolej Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kolej-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-classic",
-    "price": 2490,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kolej-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLJ-003-XS",
-        "size": "XS",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-KLJ-003-S",
-        "size": "S",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-KLJ-003-M",
-        "size": "M",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-KLJ-003-L",
-        "size": "L",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-KLJ-003-XL",
-        "size": "XL",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-KLJ-003-XXL",
-        "size": "XXL",
-        "stock": 8
-      }
-    ],
-    "rating": 4.3,
-    "reviewCount": 10,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kolej-mont",
-      "balkes-classic"
-    ],
-    "createdAt": "2026-11-15"
-  },
-  {
-    "id": 36,
-    "sku": "BKS-KLJ-004",
-    "slug": "balkes-varsity-kolej-mont-36",
-    "name": "Balkes Varsity Kolej Mont",
-    "shortDescription": "Balıkesirspor lisanslı Balkes Varsity Kolej Mont — yüksek kalite ve rahat kullanım.",
-    "description": "Balkes Varsity Kolej Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kolej-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 2550,
-    "discountPrice": 2190,
-    "discountRate": 14,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kolej-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLJ-004-XS",
-        "size": "XS",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-KLJ-004-S",
-        "size": "S",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-KLJ-004-M",
-        "size": "M",
-        "stock": 14
-      },
-      {
-        "sku": "BKS-KLJ-004-L",
-        "size": "L",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-KLJ-004-XL",
-        "size": "XL",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-KLJ-004-XXL",
-        "size": "XXL",
-        "stock": 11
-      }
-    ],
-    "rating": 4.1,
-    "reviewCount": 21,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kolej-mont",
-      "balkes-kislik",
-      "indirim"
-    ],
-    "createdAt": "2026-11-14"
-  },
-  {
-    "id": 37,
-    "sku": "BKS-KLJ-005",
-    "slug": "mysia-ozel-baskili-kolej-mont-37",
-    "name": "Mysia Özel Baskılı Kolej Mont",
-    "shortDescription": "Balıkesirspor lisanslı Mysia Özel Baskılı Kolej Mont — yüksek kalite ve rahat kullanım.",
-    "description": "Mysia Özel Baskılı Kolej Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kolej-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "mysia-serisi",
-    "price": 2690,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kolej-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLJ-005-XS",
-        "size": "XS",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-KLJ-005-S",
-        "size": "S",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-KLJ-005-M",
-        "size": "M",
-        "stock": 17
-      },
-      {
-        "sku": "BKS-KLJ-005-L",
-        "size": "L",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-KLJ-005-XL",
-        "size": "XL",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-KLJ-005-XXL",
-        "size": "XXL",
-        "stock": 14
-      }
-    ],
-    "rating": 4.8,
-    "reviewCount": 32,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kolej-mont",
-      "mysia-serisi"
-    ],
-    "createdAt": "2026-11-13"
-  },
-  {
-    "id": 38,
-    "sku": "BKS-KLJ-006",
-    "slug": "assuwa-premium-kolej-mont-38",
-    "name": "Assuwa Premium Kolej Mont",
-    "shortDescription": "Balıkesirspor lisanslı Assuwa Premium Kolej Mont — yüksek kalite ve rahat kullanım.",
-    "description": "Assuwa Premium Kolej Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kolej-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "assuwa-serisi",
-    "price": 2790,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kolej-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KLJ-006-XS",
-        "size": "XS",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-KLJ-006-S",
-        "size": "S",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-KLJ-006-M",
-        "size": "M",
-        "stock": 20
-      },
-      {
-        "sku": "BKS-KLJ-006-L",
-        "size": "L",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-KLJ-006-XL",
-        "size": "XL",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-KLJ-006-XXL",
-        "size": "XXL",
-        "stock": 17
-      }
-    ],
-    "rating": 4.6,
-    "reviewCount": 43,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kolej-mont",
-      "assuwa-serisi"
-    ],
-    "createdAt": "2026-11-12"
-  },
-  {
-    "id": 39,
-    "sku": "BKS-SFT-001",
-    "slug": "siyah-softshell-taraftar-mont-39",
-    "name": "Siyah Softshell Taraftar Mont",
-    "shortDescription": "Balıkesirspor lisanslı Siyah Softshell Taraftar Mont — yüksek kalite ve rahat kullanım.",
-    "description": "Siyah Softshell Taraftar Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "softshell-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 2290,
-    "discountPrice": 1945,
-    "discountRate": 15,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/softshell-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SFT-001-XS",
-        "size": "XS",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-SFT-001-S",
-        "size": "S",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-SFT-001-M",
-        "size": "M",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-SFT-001-L",
-        "size": "L",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-SFT-001-XL",
-        "size": "XL",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-SFT-001-XXL",
-        "size": "XXL",
-        "stock": 20
-      }
-    ],
-    "rating": 4.4,
-    "reviewCount": 12,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": true,
-    "featuredGroups": [
-      "kislik"
-    ],
-    "tags": [
-      "softshell-mont",
-      "balkes-kislik",
-      "indirim"
-    ],
-    "createdAt": "2026-11-11"
-  },
-  {
-    "id": 40,
-    "sku": "BKS-SFT-002",
-    "slug": "kirmizi-fermuarli-softshell-mont-40",
-    "name": "Kırmızı Fermuarlı Softshell Mont",
-    "shortDescription": "Balıkesirspor lisanslı Kırmızı Fermuarlı Softshell Mont — yüksek kalite ve rahat kullanım.",
-    "description": "Kırmızı Fermuarlı Softshell Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "softshell-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 2350,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/softshell-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SFT-002-XS",
-        "size": "XS",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-SFT-002-S",
-        "size": "S",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-SFT-002-M",
-        "size": "M",
-        "stock": 8
-      },
-      {
-        "sku": "BKS-SFT-002-L",
-        "size": "L",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-SFT-002-XL",
-        "size": "XL",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-SFT-002-XXL",
-        "size": "XXL",
-        "stock": 5
-      }
-    ],
-    "rating": 4.2,
-    "reviewCount": 23,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "softshell-mont",
-      "balkes-kislik"
-    ],
-    "createdAt": "2026-11-10"
-  },
-  {
-    "id": 41,
-    "sku": "BKS-SFT-003",
-    "slug": "kapusonlu-teknik-softshell-mont-41",
-    "name": "Kapüşonlu Teknik Softshell Mont",
-    "shortDescription": "Balıkesirspor lisanslı Kapüşonlu Teknik Softshell Mont — yüksek kalite ve rahat kullanım.",
-    "description": "Kapüşonlu Teknik Softshell Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "softshell-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "mysia-serisi",
-    "price": 2490,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/softshell-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SFT-003-XS",
-        "size": "XS",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-SFT-003-S",
-        "size": "S",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-SFT-003-M",
-        "size": "M",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-SFT-003-L",
-        "size": "L",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-SFT-003-XL",
-        "size": "XL",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-SFT-003-XXL",
-        "size": "XXL",
-        "stock": 8
-      }
-    ],
-    "rating": 4.9,
-    "reviewCount": 34,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "softshell-mont",
-      "mysia-serisi"
-    ],
-    "createdAt": "2026-11-09"
-  },
-  {
-    "id": 42,
-    "sku": "BKS-SFT-004",
-    "slug": "assuwa-ruzgar-gecirmez-softshell-42",
-    "name": "Assuwa Rüzgar Geçirmez Softshell",
-    "shortDescription": "Balıkesirspor lisanslı Assuwa Rüzgar Geçirmez Softshell — yüksek kalite ve rahat kullanım.",
-    "description": "Assuwa Rüzgar Geçirmez Softshell, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "softshell-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "assuwa-serisi",
-    "price": 2550,
-    "discountPrice": 2150,
-    "discountRate": 16,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/softshell-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SFT-004-XS",
-        "size": "XS",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-SFT-004-S",
-        "size": "S",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-SFT-004-M",
-        "size": "M",
-        "stock": 14
-      },
-      {
-        "sku": "BKS-SFT-004-L",
-        "size": "L",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-SFT-004-XL",
-        "size": "XL",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-SFT-004-XXL",
-        "size": "XXL",
-        "stock": 11
-      }
-    ],
-    "rating": 4.7,
-    "reviewCount": 3,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "softshell-mont",
-      "assuwa-serisi",
-      "indirim"
-    ],
-    "createdAt": "2026-11-08"
-  },
-  {
-    "id": 43,
-    "sku": "BKS-SFT-005",
-    "slug": "antrasit-armali-softshell-mont-43",
-    "name": "Antrasit Armalı Softshell Mont",
-    "shortDescription": "Balıkesirspor lisanslı Antrasit Armalı Softshell Mont — yüksek kalite ve rahat kullanım.",
-    "description": "Antrasit Armalı Softshell Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "softshell-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-classic",
-    "price": 2250,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/softshell-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SFT-005-XS",
-        "size": "XS",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-SFT-005-S",
-        "size": "S",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-SFT-005-M",
-        "size": "M",
-        "stock": 17
-      },
-      {
-        "sku": "BKS-SFT-005-L",
-        "size": "L",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-SFT-005-XL",
-        "size": "XL",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-SFT-005-XXL",
-        "size": "XXL",
-        "stock": 14
-      }
-    ],
-    "rating": 4.5,
-    "reviewCount": 14,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "softshell-mont",
-      "balkes-classic"
-    ],
-    "createdAt": "2026-11-07"
-  },
-  {
-    "id": 44,
-    "sku": "BKS-SFT-006",
-    "slug": "kamp-serisi-softshell-mont-44",
-    "name": "Kamp Serisi Softshell Mont",
-    "shortDescription": "Balıkesirspor lisanslı Kamp Serisi Softshell Mont — yüksek kalite ve rahat kullanım.",
-    "description": "Kamp Serisi Softshell Mont, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "softshell-mont",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 2390,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/softshell-mont.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-SFT-006-XS",
-        "size": "XS",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-SFT-006-S",
-        "size": "S",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-SFT-006-M",
-        "size": "M",
-        "stock": 20
-      },
-      {
-        "sku": "BKS-SFT-006-L",
-        "size": "L",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-SFT-006-XL",
-        "size": "XL",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-SFT-006-XXL",
-        "size": "XXL",
-        "stock": 17
-      }
-    ],
-    "rating": 4.3,
-    "reviewCount": 25,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "softshell-mont",
-      "balkes-kislik"
-    ],
-    "createdAt": "2026-11-06"
-  },
-  {
-    "id": 45,
-    "sku": "BKS-PLR-001",
-    "slug": "tam-fermuarli-kirmizi-polar-45",
-    "name": "Tam Fermuarlı Kırmızı Polar",
-    "shortDescription": "Balıkesirspor lisanslı Tam Fermuarlı Kırmızı Polar — yüksek kalite ve rahat kullanım.",
-    "description": "Tam Fermuarlı Kırmızı Polar, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "polar",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 980,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/polar.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-PLR-001-XS",
-        "size": "XS",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-PLR-001-S",
-        "size": "S",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-PLR-001-M",
-        "size": "M",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-PLR-001-L",
-        "size": "L",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-PLR-001-XL",
-        "size": "XL",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-PLR-001-XXL",
-        "size": "XXL",
-        "stock": 20
-      }
-    ],
-    "rating": 4.1,
-    "reviewCount": 36,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": true,
-    "featuredGroups": [
-      "kislik"
-    ],
-    "tags": [
-      "polar",
-      "balkes-kislik"
-    ],
-    "createdAt": "2026-11-05"
-  },
-  {
-    "id": 46,
-    "sku": "BKS-PLR-002",
-    "slug": "siyah-dik-yaka-nakisli-polar-46",
-    "name": "Siyah Dik Yaka Nakışlı Polar",
-    "shortDescription": "Balıkesirspor lisanslı Siyah Dik Yaka Nakışlı Polar — yüksek kalite ve rahat kullanım.",
-    "description": "Siyah Dik Yaka Nakışlı Polar, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "polar",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-classic",
-    "price": 950,
-    "discountPrice": 790,
-    "discountRate": 17,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/polar.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-PLR-002-XS",
-        "size": "XS",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-PLR-002-S",
-        "size": "S",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-PLR-002-M",
-        "size": "M",
-        "stock": 8
-      },
-      {
-        "sku": "BKS-PLR-002-L",
-        "size": "L",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-PLR-002-XL",
-        "size": "XL",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-PLR-002-XXL",
-        "size": "XXL",
-        "stock": 5
-      }
-    ],
-    "rating": 4.8,
-    "reviewCount": 5,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "polar",
-      "balkes-classic",
-      "indirim"
-    ],
-    "createdAt": "2026-11-04"
-  },
-  {
-    "id": 47,
-    "sku": "BKS-PLR-003",
-    "slug": "1966-serit-detayli-polar-47",
-    "name": "1966 Şerit Detaylı Polar",
-    "shortDescription": "Balıkesirspor lisanslı 1966 Şerit Detaylı Polar — yüksek kalite ve rahat kullanım.",
-    "description": "1966 Şerit Detaylı Polar, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "polar",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "1966-nostalji",
-    "price": 1050,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/polar.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-PLR-003-XS",
-        "size": "XS",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-PLR-003-S",
-        "size": "S",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-PLR-003-M",
-        "size": "M",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-PLR-003-L",
-        "size": "L",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-PLR-003-XL",
-        "size": "XL",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-PLR-003-XXL",
-        "size": "XXL",
-        "stock": 8
-      }
-    ],
-    "rating": 4.6,
-    "reviewCount": 16,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "polar",
-      "1966-nostalji"
-    ],
-    "createdAt": "2026-11-03"
-  },
-  {
-    "id": 48,
-    "sku": "BKS-PLR-004",
-    "slug": "yarim-fermuarli-polar-antrasit-48",
-    "name": "Yarım Fermuarlı Polar Antrasit",
-    "shortDescription": "Balıkesirspor lisanslı Yarım Fermuarlı Polar Antrasit — yüksek kalite ve rahat kullanım.",
-    "description": "Yarım Fermuarlı Polar Antrasit, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "polar",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 920,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/polar.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-PLR-004-XS",
-        "size": "XS",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-PLR-004-S",
-        "size": "S",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-PLR-004-M",
-        "size": "M",
-        "stock": 14
-      },
-      {
-        "sku": "BKS-PLR-004-L",
-        "size": "L",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-PLR-004-XL",
-        "size": "XL",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-PLR-004-XXL",
-        "size": "XXL",
-        "stock": 11
-      }
-    ],
-    "rating": 4.4,
-    "reviewCount": 27,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "polar",
-      "balkes-kislik"
-    ],
-    "createdAt": "2026-11-02"
-  },
-  {
-    "id": 49,
-    "sku": "BKS-PLR-005",
-    "slug": "mysia-outdoor-polar-ceket-49",
-    "name": "Mysia Outdoor Polar Ceket",
-    "shortDescription": "Balıkesirspor lisanslı Mysia Outdoor Polar Ceket — yüksek kalite ve rahat kullanım.",
-    "description": "Mysia Outdoor Polar Ceket, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "polar",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "mysia-serisi",
-    "price": 1120,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/polar.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-PLR-005-XS",
-        "size": "XS",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-PLR-005-S",
-        "size": "S",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-PLR-005-M",
-        "size": "M",
-        "stock": 17
-      },
-      {
-        "sku": "BKS-PLR-005-L",
-        "size": "L",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-PLR-005-XL",
-        "size": "XL",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-PLR-005-XXL",
-        "size": "XXL",
-        "stock": 14
-      }
-    ],
-    "rating": 4.2,
-    "reviewCount": 38,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "polar",
-      "mysia-serisi"
-    ],
-    "createdAt": "2026-11-01"
-  },
-  {
-    "id": 50,
-    "sku": "BKS-PLR-006",
-    "slug": "assuwa-kalin-dokulu-polar-50",
-    "name": "Assuwa Kalın Dokulu Polar",
-    "shortDescription": "Balıkesirspor lisanslı Assuwa Kalın Dokulu Polar — yüksek kalite ve rahat kullanım.",
-    "description": "Assuwa Kalın Dokulu Polar, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "polar",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "assuwa-serisi",
-    "price": 1150,
-    "discountPrice": 975,
-    "discountRate": 15,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/polar.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-PLR-006-XS",
-        "size": "XS",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-PLR-006-S",
-        "size": "S",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-PLR-006-M",
-        "size": "M",
-        "stock": 20
-      },
-      {
-        "sku": "BKS-PLR-006-L",
-        "size": "L",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-PLR-006-XL",
-        "size": "XL",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-PLR-006-XXL",
-        "size": "XXL",
-        "stock": 17
-      }
-    ],
-    "rating": 4.9,
-    "reviewCount": 7,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "polar",
-      "assuwa-serisi",
-      "indirim"
-    ],
-    "createdAt": "2026-10-31"
-  },
-  {
-    "id": 51,
-    "sku": "BKS-YGM-001",
-    "slug": "mac-gunu-hafif-yagmurluk-kirmizi-51",
-    "name": "Maç Günü Hafif Yağmurluk Kırmızı",
-    "shortDescription": "Balıkesirspor lisanslı Maç Günü Hafif Yağmurluk Kırmızı — yüksek kalite ve rahat kullanım.",
-    "description": "Maç Günü Hafif Yağmurluk Kırmızı, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "yagmurluk",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 1190,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/yagmurluk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-YGM-001-XS",
-        "size": "XS",
-        "stock": 0
-      },
-      {
-        "sku": "BKS-YGM-001-S",
-        "size": "S",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-YGM-001-M",
-        "size": "M",
-        "stock": 5
-      },
-      {
-        "sku": "BKS-YGM-001-L",
-        "size": "L",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-YGM-001-XL",
-        "size": "XL",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-YGM-001-XXL",
-        "size": "XXL",
-        "stock": 20
-      }
-    ],
-    "rating": 4.7,
-    "reviewCount": 18,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "yagmurluk",
-      "balkes-kislik"
-    ],
-    "createdAt": "2026-10-30"
-  },
-  {
-    "id": 52,
-    "sku": "BKS-YGM-002",
-    "slug": "su-itici-siyah-yagmurluk-52",
-    "name": "Su İtici Siyah Yağmurluk",
-    "shortDescription": "Balıkesirspor lisanslı Su İtici Siyah Yağmurluk — yüksek kalite ve rahat kullanım.",
-    "description": "Su İtici Siyah Yağmurluk, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "yagmurluk",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-classic",
-    "price": 1250,
-    "discountPrice": 1050,
-    "discountRate": 16,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/yagmurluk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-YGM-002-XS",
-        "size": "XS",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-YGM-002-S",
-        "size": "S",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-YGM-002-M",
-        "size": "M",
-        "stock": 8
-      },
-      {
-        "sku": "BKS-YGM-002-L",
-        "size": "L",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-YGM-002-XL",
-        "size": "XL",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-YGM-002-XXL",
-        "size": "XXL",
-        "stock": 5
-      }
-    ],
-    "rating": 4.5,
-    "reviewCount": 29,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "yagmurluk",
-      "balkes-classic",
-      "indirim"
-    ],
-    "createdAt": "2026-10-29"
-  },
-  {
-    "id": 53,
-    "sku": "BKS-YGM-003",
-    "slug": "ruzgarlik-kesim-kamp-yagmurlugu-53",
-    "name": "Rüzgarlık Kesim Kamp Yağmurluğu",
-    "shortDescription": "Balıkesirspor lisanslı Rüzgarlık Kesim Kamp Yağmurluğu — yüksek kalite ve rahat kullanım.",
-    "description": "Rüzgarlık Kesim Kamp Yağmurluğu, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "yagmurluk",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "mysia-serisi",
-    "price": 1390,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/yagmurluk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-YGM-003-XS",
-        "size": "XS",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-YGM-003-S",
-        "size": "S",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-YGM-003-M",
-        "size": "M",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-YGM-003-L",
-        "size": "L",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-YGM-003-XL",
-        "size": "XL",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-YGM-003-XXL",
-        "size": "XXL",
-        "stock": 8
-      }
-    ],
-    "rating": 4.3,
-    "reviewCount": 40,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "yagmurluk",
-      "mysia-serisi"
-    ],
-    "createdAt": "2026-10-28"
-  },
-  {
-    "id": 54,
-    "sku": "BKS-YGM-004",
-    "slug": "assuwa-fermuarli-yagmurluk-54",
-    "name": "Assuwa Fermuarlı Yağmurluk",
-    "shortDescription": "Balıkesirspor lisanslı Assuwa Fermuarlı Yağmurluk — yüksek kalite ve rahat kullanım.",
-    "description": "Assuwa Fermuarlı Yağmurluk, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "yagmurluk",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "assuwa-serisi",
-    "price": 1420,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/yagmurluk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-YGM-004-XS",
-        "size": "XS",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-YGM-004-S",
-        "size": "S",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-YGM-004-M",
-        "size": "M",
-        "stock": 14
-      },
-      {
-        "sku": "BKS-YGM-004-L",
-        "size": "L",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-YGM-004-XL",
-        "size": "XL",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-YGM-004-XXL",
-        "size": "XXL",
-        "stock": 11
-      }
-    ],
-    "rating": 4.1,
-    "reviewCount": 9,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "yagmurluk",
-      "assuwa-serisi"
-    ],
-    "createdAt": "2026-10-27"
-  },
-  {
-    "id": 55,
-    "sku": "BKS-YGM-005",
-    "slug": "katlanabilir-cepli-yagmurluk-55",
-    "name": "Katlanabilir Cepli Yağmurluk",
-    "shortDescription": "Balıkesirspor lisanslı Katlanabilir Cepli Yağmurluk — yüksek kalite ve rahat kullanım.",
-    "description": "Katlanabilir Cepli Yağmurluk, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "yagmurluk",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 1090,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/yagmurluk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-YGM-005-XS",
-        "size": "XS",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-YGM-005-S",
-        "size": "S",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-YGM-005-M",
-        "size": "M",
-        "stock": 17
-      },
-      {
-        "sku": "BKS-YGM-005-L",
-        "size": "L",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-YGM-005-XL",
-        "size": "XL",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-YGM-005-XXL",
-        "size": "XXL",
-        "stock": 14
-      }
-    ],
-    "rating": 4.8,
-    "reviewCount": 20,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "yagmurluk",
-      "balkes-kislik"
-    ],
-    "createdAt": "2026-10-26"
-  },
-  {
-    "id": 56,
-    "sku": "BKS-YGM-006",
-    "slug": "reflektor-seritli-tribun-yagmurlugu-56",
-    "name": "Reflektör Şeritli Tribün Yağmurluğu",
-    "shortDescription": "Balıkesirspor lisanslı Reflektör Şeritli Tribün Yağmurluğu — yüksek kalite ve rahat kullanım.",
-    "description": "Reflektör Şeritli Tribün Yağmurluğu, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "yagmurluk",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 1350,
-    "discountPrice": 1140,
-    "discountRate": 16,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/yagmurluk.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-YGM-006-XS",
-        "size": "XS",
-        "stock": 10
-      },
-      {
-        "sku": "BKS-YGM-006-S",
-        "size": "S",
-        "stock": 15
-      },
-      {
-        "sku": "BKS-YGM-006-M",
-        "size": "M",
-        "stock": 20
-      },
-      {
-        "sku": "BKS-YGM-006-L",
-        "size": "L",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-YGM-006-XL",
-        "size": "XL",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-YGM-006-XXL",
-        "size": "XXL",
-        "stock": 17
-      }
-    ],
-    "rating": 4.6,
-    "reviewCount": 31,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "yagmurluk",
-      "balkes-kislik",
-      "indirim"
-    ],
-    "createdAt": "2026-10-25"
   },
   {
     "id": 57,
@@ -3502,6 +1806,31 @@
         "sku": "BKS-CCK-001-12-13-YAS",
         "size": "12-13 Yaş",
         "stock": 15
+      },
+      {
+        "sku": "BKS-CCK-001-116",
+        "size": "116",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-001-128",
+        "size": "128",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-001-140",
+        "size": "140",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-001-152",
+        "size": "152",
+        "stock": 5
+      },
+      {
+        "sku": "BKS-CCK-001-164",
+        "size": "164",
+        "stock": 4
       }
     ],
     "rating": 4.4,
@@ -3558,6 +1887,31 @@
         "sku": "BKS-CCK-002-12-13-YAS",
         "size": "12-13 Yaş",
         "stock": 18
+      },
+      {
+        "sku": "BKS-CCK-002-116",
+        "size": "116",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-002-128",
+        "size": "128",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-002-140",
+        "size": "140",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-002-152",
+        "size": "152",
+        "stock": 5
+      },
+      {
+        "sku": "BKS-CCK-002-164",
+        "size": "164",
+        "stock": 4
       }
     ],
     "rating": 4.2,
@@ -3615,6 +1969,31 @@
         "sku": "BKS-CCK-003-12-13-YAS",
         "size": "12-13 Yaş",
         "stock": 21
+      },
+      {
+        "sku": "BKS-CCK-003-116",
+        "size": "116",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-003-128",
+        "size": "128",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-003-140",
+        "size": "140",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-003-152",
+        "size": "152",
+        "stock": 5
+      },
+      {
+        "sku": "BKS-CCK-003-164",
+        "size": "164",
+        "stock": 4
       }
     ],
     "rating": 4.9,
@@ -3671,6 +2050,31 @@
         "sku": "BKS-CCK-004-12-13-YAS",
         "size": "12-13 Yaş",
         "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-004-116",
+        "size": "116",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-004-128",
+        "size": "128",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-004-140",
+        "size": "140",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-004-152",
+        "size": "152",
+        "stock": 5
+      },
+      {
+        "sku": "BKS-CCK-004-164",
+        "size": "164",
+        "stock": 4
       }
     ],
     "rating": 4.7,
@@ -3727,6 +2131,31 @@
         "sku": "BKS-CCK-005-12-13-YAS",
         "size": "12-13 Yaş",
         "stock": 9
+      },
+      {
+        "sku": "BKS-CCK-005-116",
+        "size": "116",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-005-128",
+        "size": "128",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-005-140",
+        "size": "140",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-005-152",
+        "size": "152",
+        "stock": 5
+      },
+      {
+        "sku": "BKS-CCK-005-164",
+        "size": "164",
+        "stock": 4
       }
     ],
     "rating": 4.5,
@@ -3783,6 +2212,31 @@
         "sku": "BKS-CCK-006-12-13-YAS",
         "size": "12-13 Yaş",
         "stock": 12
+      },
+      {
+        "sku": "BKS-CCK-006-116",
+        "size": "116",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-006-128",
+        "size": "128",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-006-140",
+        "size": "140",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-006-152",
+        "size": "152",
+        "stock": 5
+      },
+      {
+        "sku": "BKS-CCK-006-164",
+        "size": "164",
+        "stock": 4
       }
     ],
     "rating": 4.3,
@@ -3840,6 +2294,31 @@
         "sku": "BKS-CCK-007-12-13-YAS",
         "size": "12-13 Yaş",
         "stock": 15
+      },
+      {
+        "sku": "BKS-CCK-007-116",
+        "size": "116",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-007-128",
+        "size": "128",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-007-140",
+        "size": "140",
+        "stock": 6
+      },
+      {
+        "sku": "BKS-CCK-007-152",
+        "size": "152",
+        "stock": 5
+      },
+      {
+        "sku": "BKS-CCK-007-164",
+        "size": "164",
+        "stock": 4
       }
     ],
     "rating": 4.1,

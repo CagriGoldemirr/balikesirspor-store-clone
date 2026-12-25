@@ -2,7 +2,7 @@
   {
     "id": 1,
     "slug": "formalar",
-    "name": "Formalar",
+    "name": "FORMALAR",
     "description": "Lisanslı Balıkesirspor maç, nostalji ve çocuk formaları.",
     "parentSlug": null,
     "image": "/images/placeholders/formalar.svg",
@@ -11,7 +11,7 @@
   {
     "id": 2,
     "slug": "kislik",
-    "name": "Kışlık",
+    "name": "KIŞLIK",
     "description": "Sweatshirt, mont, polar ve yağmurluk koleksiyonları.",
     "parentSlug": null,
     "image": "/images/placeholders/kislik.svg",
@@ -20,7 +20,7 @@
   {
     "id": 3,
     "slug": "sweatshirt",
-    "name": "Sweatshirt",
+    "name": "SWEATSHİRT",
     "description": "Kışlık kapüşonlu ve bisiklet yaka sweatshirt modelleri.",
     "parentSlug": "kislik",
     "image": "/images/placeholders/sweatshirt.svg",
@@ -29,7 +29,7 @@
   {
     "id": 4,
     "slug": "sweat",
-    "name": "Sweat",
+    "name": "SWEAT",
     "description": "Günlük ve tribün uyumlu lisanslı sweat modelleri.",
     "parentSlug": "kislik",
     "image": "/images/placeholders/sweat.svg",
@@ -38,7 +38,7 @@
   {
     "id": 5,
     "slug": "halfzip",
-    "name": "Halfzip",
+    "name": "HALFZİP",
     "description": "Yarım fermuarlı sıcak tutan taraftar üstleri.",
     "parentSlug": "kislik",
     "image": "/images/placeholders/halfzip.svg",
@@ -47,7 +47,7 @@
   {
     "id": 6,
     "slug": "kolej-mont",
-    "name": "Kolej Mont",
+    "name": "KOLEJ MONT",
     "description": "Kırmızı-beyaz klasik kesim kolej montları.",
     "parentSlug": "kislik",
     "image": "/images/placeholders/kolej-mont.svg",
@@ -56,7 +56,7 @@
   {
     "id": 7,
     "slug": "softshell-mont",
-    "name": "Softshell Mont",
+    "name": "SOFTSHELL MONT",
     "description": "Rüzgara ve soğuğa dayanıklı softshell montlar.",
     "parentSlug": "kislik",
     "image": "/images/placeholders/softshell-mont.svg",
@@ -65,7 +65,7 @@
   {
     "id": 8,
     "slug": "polar",
-    "name": "Polar",
+    "name": "POLAR",
     "description": "Yumuşak dokulu fermuarlı ve dik yaka polarlar.",
     "parentSlug": "kislik",
     "image": "/images/placeholders/polar.svg",
@@ -74,7 +74,7 @@
   {
     "id": 9,
     "slug": "yagmurluk",
-    "name": "Yağmurluk",
+    "name": "YAĞMURLUK",
     "description": "Maç günleri için su itici hafif yağmurluklar.",
     "parentSlug": "kislik",
     "image": "/images/placeholders/yagmurluk.svg",
@@ -83,7 +83,7 @@
   {
     "id": 10,
     "slug": "bebek-cocuk",
-    "name": "Bebek - Çocuk Ürünleri",
+    "name": "BEBEK - ÇOCUK ÜRÜNLERİ",
     "description": "Minik taraftarlar için lisanslı giyim ve setler.",
     "parentSlug": null,
     "image": "/images/placeholders/bebek-cocuk.svg",
@@ -92,7 +92,7 @@
   {
     "id": 11,
     "slug": "tisort",
-    "name": "Tişört",
+    "name": "TİŞÖRT",
     "description": "Pamuklu günlük ve tribün tişört modelleri.",
     "parentSlug": null,
     "image": "/images/placeholders/tisort.svg",
@@ -101,7 +101,7 @@
   {
     "id": 12,
     "slug": "atki-bere-eldiven",
-    "name": "Atkı - Bere - Eldiven - Boyunluk",
+    "name": "ATKI - BERE - ELDİVEN - BOYUNLUK",
     "description": "Tribünlerin vazgeçilmez kışlık taraftar aksesuarları.",
     "parentSlug": null,
     "image": "/images/placeholders/atki-bere-eldiven.svg",
@@ -110,7 +110,7 @@
   {
     "id": 13,
     "slug": "promosyon-hediyelik",
-    "name": "Promosyon - Hediyelik",
+    "name": "PROMOSYON-HEDİYELİK",
     "description": "Balıkesirspor lisanslı hediyelik ve hatıra ürünleri.",
     "parentSlug": null,
     "image": "/images/placeholders/promosyon-hediyelik.svg",
@@ -155,7 +155,7 @@
   {
     "id": 18,
     "slug": "kupa-bardak",
-    "name": "Kupa Bardak",
+    "name": "KUPA BARDAK",
     "description": "Porselen, seramik ve termos kupa çeşitleri.",
     "parentSlug": null,
     "image": "/images/placeholders/kupa-bardak.svg",
