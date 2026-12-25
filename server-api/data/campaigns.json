@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "slug": "kislik-yeni-sezon-firsatlari",
+    "title": "Kışlık Yeni Sezon Fırsatları",
+    "subtitle": "Seçili sweat, halfzip ve montlarda %20’ye varan indirim",
+    "description": "Soğuk maç akşamlarında hem sıcak kal hem de takımının renklerini taşı. Balkes Kışlık koleksiyonundaki seçili ürünlerde sezon indirimi başladı.",
+    "discountLabel": "%20’ye Varan İndirim",
+    "bannerImage": "/images/placeholders/campaign-1.svg",
+    "targetCollectionSlug": "balkes-kislik",
+    "targetCategorySlug": null,
+    "minDiscountRate": 10,
+    "startDate": "2026-12-01",
+    "endDate": "2027-02-28",
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "slug": "1966-nostalji-ozel",
+    "title": "1966 Nostalji Özel Kampanyası",
+    "subtitle": "Çubuklu nostalji forması ve retro seride özel fiyatlar",
+    "description": "1966’dan bugüne uzanan kırmızı-beyaz mirası kutlayan nostalji serisinde sınırlı süre indirim fırsatı.",
+    "discountLabel": "%20 İndirim",
+    "bannerImage": "/images/placeholders/campaign-2.svg",
+    "targetCollectionSlug": "1966-nostalji",
+    "targetCategorySlug": null,
+    "minDiscountRate": null,
+    "startDate": "2026-11-15",
+    "endDate": "2027-01-31",
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "slug": "tribun-atki-bere-seti",
+    "title": "Tribün Atkı & Bere Günleri",
+    "subtitle": "Maç günü aksesuarlarında sepette avantaj",
+    "description": "60. Yıl şal atkı, polar atkılar, siyah bere ve eldivenlerde avantajlı fiyatlar seni bekliyor.",
+    "discountLabel": "Seçili Aksesuarlarda İndirim",
+    "bannerImage": "/images/placeholders/campaign-3.svg",
+    "targetCollectionSlug": null,
+    "targetCategorySlug": "atki-bere-eldiven",
+    "minDiscountRate": null,
+    "startDate": "2026-12-10",
+    "endDate": "2027-03-01",
+    "isActive": true
+  },
+  {
+    "id": 4,
+    "slug": "lisansli-hediyelik-firsatlari",
+    "title": "Lisanslı Hediyelik Fırsatları",
+    "subtitle": "Kupa, anahtarlık ve kalem setlerinde özel fiyatlar",
+    "description": "Sevdiklerine Balıkesirspor lisanslı anlamlı hediyeler vermek için seçili promosyon ve kupa ürünlerini keşfet.",
+    "discountLabel": "%15 İndirim",
+    "bannerImage": "/images/placeholders/campaign-4.svg",
+    "targetCollectionSlug": "lisansli-hediyelik",
+    "targetCategorySlug": null,
+    "minDiscountRate": null,
+    "startDate": "2026-12-01",
+    "endDate": "2027-02-15",
+    "isActive": true
+  }
+]

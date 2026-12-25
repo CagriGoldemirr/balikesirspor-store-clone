@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "slug": "formalar",
+    "name": "Formalar",
+    "description": "Lisanslı Balıkesirspor maç, nostalji ve çocuk formaları.",
+    "parentSlug": null,
+    "image": "/images/placeholders/formalar.svg",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "slug": "kislik",
+    "name": "Kışlık",
+    "description": "Sweatshirt, mont, polar ve yağmurluk koleksiyonları.",
+    "parentSlug": null,
+    "image": "/images/placeholders/kislik.svg",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "slug": "sweatshirt",
+    "name": "Sweatshirt",
+    "description": "Kışlık kapüşonlu ve bisiklet yaka sweatshirt modelleri.",
+    "parentSlug": "kislik",
+    "image": "/images/placeholders/sweatshirt.svg",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "slug": "sweat",
+    "name": "Sweat",
+    "description": "Günlük ve tribün uyumlu lisanslı sweat modelleri.",
+    "parentSlug": "kislik",
+    "image": "/images/placeholders/sweat.svg",
+    "order": 4
+  },
+  {
+    "id": 5,
+    "slug": "halfzip",
+    "name": "Halfzip",
+    "description": "Yarım fermuarlı sıcak tutan taraftar üstleri.",
+    "parentSlug": "kislik",
+    "image": "/images/placeholders/halfzip.svg",
+    "order": 5
+  },
+  {
+    "id": 6,
+    "slug": "kolej-mont",
+    "name": "Kolej Mont",
+    "description": "Kırmızı-beyaz klasik kesim kolej montları.",
+    "parentSlug": "kislik",
+    "image": "/images/placeholders/kolej-mont.svg",
+    "order": 6
+  },
+  {
+    "id": 7,
+    "slug": "softshell-mont",
+    "name": "Softshell Mont",
+    "description": "Rüzgara ve soğuğa dayanıklı softshell montlar.",
+    "parentSlug": "kislik",
+    "image": "/images/placeholders/softshell-mont.svg",
+    "order": 7
+  },
+  {
+    "id": 8,
+    "slug": "polar",
+    "name": "Polar",
+    "description": "Yumuşak dokulu fermuarlı ve dik yaka polarlar.",
+    "parentSlug": "kislik",
+    "image": "/images/placeholders/polar.svg",
+    "order": 8
+  },
+  {
+    "id": 9,
+    "slug": "yagmurluk",
+    "name": "Yağmurluk",
+    "description": "Maç günleri için su itici hafif yağmurluklar.",
+    "parentSlug": "kislik",
+    "image": "/images/placeholders/yagmurluk.svg",
+    "order": 9
+  },
+  {
+    "id": 10,
+    "slug": "bebek-cocuk",
+    "name": "Bebek - Çocuk Ürünleri",
+    "description": "Minik taraftarlar için lisanslı giyim ve setler.",
+    "parentSlug": null,
+    "image": "/images/placeholders/bebek-cocuk.svg",
+    "order": 10
+  },
+  {
+    "id": 11,
+    "slug": "tisort",
+    "name": "Tişört",
+    "description": "Pamuklu günlük ve tribün tişört modelleri.",
+    "parentSlug": null,
+    "image": "/images/placeholders/tisort.svg",
+    "order": 11
+  },
+  {
+    "id": 12,
+    "slug": "atki-bere-eldiven",
+    "name": "Atkı - Bere - Eldiven - Boyunluk",
+    "description": "Tribünlerin vazgeçilmez kışlık taraftar aksesuarları.",
+    "parentSlug": null,
+    "image": "/images/placeholders/atki-bere-eldiven.svg",
+    "order": 12
+  },
+  {
+    "id": 13,
+    "slug": "promosyon-hediyelik",
+    "name": "Promosyon - Hediyelik",
+    "description": "Balıkesirspor lisanslı hediyelik ve hatıra ürünleri.",
+    "parentSlug": null,
+    "image": "/images/placeholders/promosyon-hediyelik.svg",
+    "order": 13
+  },
+  {
+    "id": 14,
+    "slug": "anahtarliklar",
+    "name": "Anahtarlıklar",
+    "description": "Metal, deri ve arma detaylı anahtarlık çeşitleri.",
+    "parentSlug": "promosyon-hediyelik",
+    "image": "/images/placeholders/anahtarliklar.svg",
+    "order": 14
+  },
+  {
+    "id": 15,
+    "slug": "hediyelik",
+    "name": "Hediyelik",
+    "description": "Taraftar hediye kutuları ve koleksiyon parçaları.",
+    "parentSlug": "promosyon-hediyelik",
+    "image": "/images/placeholders/hediyelik.svg",
+    "order": 15
+  },
+  {
+    "id": 16,
+    "slug": "cakmaklar",
+    "name": "Çakmaklar",
+    "description": "Özel baskılı metal ve koleksiyon çakmaklar.",
+    "parentSlug": "promosyon-hediyelik",
+    "image": "/images/placeholders/cakmaklar.svg",
+    "order": 16
+  },
+  {
+    "id": 17,
+    "slug": "kalemler",
+    "name": "Kalemler",
+    "description": "Ofis ve okul için lisanslı kalem setleri.",
+    "parentSlug": "promosyon-hediyelik",
+    "image": "/images/placeholders/kalemler.svg",
+    "order": 17
+  },
+  {
+    "id": 18,
+    "slug": "kupa-bardak",
+    "name": "Kupa Bardak",
+    "description": "Porselen, seramik ve termos kupa çeşitleri.",
+    "parentSlug": null,
+    "image": "/images/placeholders/kupa-bardak.svg",
+    "order": 18
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "slug": "1966-nostalji",
+    "name": "1966 Nostalji",
+    "description": "Kulübün kuruluş yılından ilham alan retro ve hatıra tasarımlar.",
+    "image": "/images/placeholders/formalar.svg",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "slug": "mysia-serisi",
+    "name": "Mysia Serisi",
+    "description": "Balıkesir tarihini modern çizgilerle buluşturan özel maç ve giyim serisi.",
+    "image": "/images/placeholders/formalar.svg",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "slug": "assuwa-serisi",
+    "name": "Assuwa Serisi",
+    "description": "Dinamik desenleri ve yüksek konforlu kumaşlarıyla Assuwa koleksiyonu.",
+    "image": "/images/placeholders/formalar.svg",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "slug": "balkes-kislik",
+    "name": "Balkes Kışlık",
+    "description": "Soğuk tribün günleri için tasarlanmış kalın ve sıcak dış giyim serisi.",
+    "image": "/images/placeholders/sweatshirt.svg",
+    "order": 4
+  },
+  {
+    "id": 5,
+    "slug": "balkes-classic",
+    "name": "Balkes Classic",
+    "description": "Her gün giyilebilen sade, zamansız kırmızı-beyaz-siyah ürünler.",
+    "image": "/images/placeholders/tisort.svg",
+    "order": 5
+  },
+  {
+    "id": 6,
+    "slug": "cocuk-akademi",
+    "name": "Çocuk Akademi",
+    "description": "Geleceğin taraftarları için çocuk ve bebek özel koleksiyonu.",
+    "image": "/images/placeholders/bebek-cocuk.svg",
+    "order": 6
+  },
+  {
+    "id": 7,
+    "slug": "taraftar-aksesuar",
+    "name": "Taraftar Aksesuar",
+    "description": "Atkı, bere, boyunluk ve eldivenlerden oluşan maç günü tamamlayıcıları.",
+    "image": "/images/placeholders/atki-bere-eldiven.svg",
+    "order": 7
+  },
+  {
+    "id": 8,
+    "slug": "lisansli-hediyelik",
+    "name": "Lisanslı Hediyelik",
+    "description": "Kupa, anahtarlık, kalem ve özel hediyelik koleksiyon parçaları.",
+    "image": "/images/placeholders/hediyelik.svg",
+    "order": 8
+  }
+]
