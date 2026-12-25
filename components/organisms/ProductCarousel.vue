@@ -29,25 +29,52 @@ watch(
   }
 )
 
-const canSlide = computed(() => props.products.length > VISIBLE_COUNT)
-const maxStart = computed(() => Math.max(0, props.products.length - VISIBLE_COUNT))
+const total = computed(() => props.products.length)
+const canSlide = computed(() => total.value > 1)
 
-const visibleProducts = computed(() =>
-  props.products.slice(startIndex.value, startIndex.value + VISIBLE_COUNT)
-)
+// Elimizdeki ürün sayısından fazla kart üretmiyoruz; boşluğu placeholder ile tamamlamıyoruz.
+const displayCount = computed(() => Math.min(VISIBLE_COUNT, total.value))
+
+const visibleProducts = computed(() => {
+  const list = props.products
+  const len = list.length
+  const count = displayCount.value
+  if (len === 0 || count === 0) {
+    return []
+  }
+
+  const base = ((startIndex.value % len) + len) % len
+
+  return Array.from({ length: count }, (_, idx) => {
+    const product = list[(base + idx) % len]!
+    return {
+      key: `${product.id}-${base}-${idx}`,
+      product
+    }
+  })
+})
+
+const gridColsClass = computed(() => {
+  if (displayCount.value === 1) return 'grid-cols-1 max-w-xs'
+  if (displayCount.value === 2) return 'grid-cols-2 max-w-2xl'
+  if (displayCount.value === 3) return 'grid-cols-2 sm:grid-cols-3 max-w-5xl'
+  return 'grid-cols-2 sm:grid-cols-3.5 md:grid-cols-4'
+})
 
 function prev(): void {
-  if (!canSlide.value) {
+  const len = total.value
+  if (!canSlide.value || len === 0) {
     return
   }
-  startIndex.value = startIndex.value <= 0 ? maxStart.value : startIndex.value - 1
+  startIndex.value = (startIndex.value - 1 + len) % len
 }
 
 function next(): void {
-  if (!canSlide.value) {
+  const len = total.value
+  if (!canSlide.value || len === 0) {
     return
   }
-  startIndex.value = startIndex.value >= maxStart.value ? 0 : startIndex.value + 1
+  startIndex.value = (startIndex.value + 1) % len
 }
 </script>
 
@@ -94,13 +121,14 @@ function next(): void {
 
     <div
       v-else-if="visibleProducts.length > 0"
-      class="grid grid-cols-2 gap-3 sm:gap-3.5 md:grid-cols-4"
+      class="grid gap-3 sm:gap-3.5"
+      :class="gridColsClass"
     >
       <MoleculesProductCard
-        v-for="product in visibleProducts"
-        :key="product.id"
-        :product="product"
-        :is-favorite="props.favoriteIds.includes(product.id)"
+        v-for="item in visibleProducts"
+        :key="item.key"
+        :product="item.product"
+        :is-favorite="props.favoriteIds.includes(item.product.id)"
         @toggle-favorite="emit('toggle-favorite', $event)"
         @quick-view="emit('quick-view', $event)"
       />

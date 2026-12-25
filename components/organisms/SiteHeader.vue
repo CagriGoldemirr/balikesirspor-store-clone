@@ -1,4 +1,11 @@
 <script setup lang="ts">
+const { showNavBar: showScrollNavBar } = useScrollNav()
+watch(showScrollNavBar, (visible) => {
+  if (visible) return
+  if (typeof isCategoryMenuOpen !== 'undefined') isCategoryMenuOpen.value = false
+  if (typeof isSafeShoppingMenuOpen !== 'undefined') isSafeShoppingMenuOpen.value = false
+  if (typeof userMenuOpen !== 'undefined') userMenuOpen.value = false
+})
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { API_BASE_URL } from '~/composables/useApi'
 import { useCartStore } from '~/stores/cart'
@@ -141,7 +148,7 @@ function toggleSafeShopping(): void {
           class="flex h-full w-[64px] items-center justify-center bg-white p-1"
         >
           <img
-            src="/images/logo-bs.svg"
+            src="/images/brand/logo.png"
             alt="Balıkesirspor Store"
             class="h-full w-full object-contain"
           >
@@ -206,7 +213,7 @@ function toggleSafeShopping(): void {
     </div>
 
     <!-- Kırmızı navigasyon barı -->
-    <div class="w-full bg-[var(--color-brand-primary)]">
+    <div class="sticky top-0 z-40 w-full bg-[var(--color-brand-primary)] transition-transform duration-150 ease-out will-change-transform" :style="{ transform: showScrollNavBar ? 'translateY(0)' : 'translateY(-100%)' }">
       <div class="site-container relative flex h-11 items-center">
         <!-- Kategoriler başlığı: Ana sayfada sürekli açık ve sabit, alt sayfalarda açılır-kapanır -->
         <div class="relative h-full shrink-0 sm:w-[195px] md:w-[210px] lg:w-[220px]">
