@@ -1003,139 +1003,6 @@
     "createdAt": "2026-11-22"
   },
   {
-    "id": 29,
-    "sku": "BKS-HLF-003",
-    "slug": "siyah-teknik-halfzip-ust-29",
-    "name": "Siyah Teknik Halfzip Üst",
-    "shortDescription": "Balıkesirspor lisanslı Siyah Teknik Halfzip Üst — yüksek kalite ve rahat kullanım.",
-    "description": "Siyah Teknik Halfzip Üst, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "halfzip",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-kislik",
-    "price": 1350,
-    "discountPrice": 1150,
-    "discountRate": 15,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/halfzip.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-HLF-003-XS",
-        "size": "XS",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-HLF-003-S",
-        "size": "S",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-HLF-003-M",
-        "size": "M",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-HLF-003-L",
-        "size": "L",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-HLF-003-XL",
-        "size": "XL",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-HLF-003-XXL",
-        "size": "XXL",
-        "stock": 8
-      },
-      {
-        "sku": "BKS-HLF-003-3XL",
-        "size": "3XL",
-        "stock": 5
-      }
-    ],
-    "rating": 4.6,
-    "reviewCount": 28,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "halfzip",
-      "balkes-kislik",
-      "indirim"
-    ],
-    "createdAt": "2026-11-21"
-  },
-  {
-    "id": 30,
-    "sku": "BKS-HLF-004",
-    "slug": "kirmizi-dik-yaka-halfzip-30",
-    "name": "Kırmızı Dik Yaka Halfzip",
-    "shortDescription": "Balıkesirspor lisanslı Kırmızı Dik Yaka Halfzip — yüksek kalite ve rahat kullanım.",
-    "description": "Kırmızı Dik Yaka Halfzip, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "halfzip",
-    "parentCategorySlug": "kislik",
-    "collectionSlug": "balkes-classic",
-    "price": 1300,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/halfzip.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-HLF-004-XS",
-        "size": "XS",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-HLF-004-S",
-        "size": "S",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-HLF-004-M",
-        "size": "M",
-        "stock": 14
-      },
-      {
-        "sku": "BKS-HLF-004-L",
-        "size": "L",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-HLF-004-XL",
-        "size": "XL",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-HLF-004-XXL",
-        "size": "XXL",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-HLF-004-3XL",
-        "size": "3XL",
-        "stock": 5
-      }
-    ],
-    "rating": 4.4,
-    "reviewCount": 39,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "halfzip",
-      "balkes-classic"
-    ],
-    "createdAt": "2026-11-20"
-  },
-  {
     "id": 31,
     "sku": "BKS-HLF-005",
     "slug": "mysia-performans-halfzip-31",
@@ -1874,190 +1741,6 @@
     "createdAt": "2026-10-17"
   },
   {
-    "id": 65,
-    "sku": "BKS-TSR-001",
-    "slug": "klasik-armali-pamuklu-tisort-kirmizi-65",
-    "name": "Klasik Armalı Pamuklu Tişört Kırmızı",
-    "shortDescription": "Balıkesirspor lisanslı Klasik Armalı Pamuklu Tişört Kırmızı — yüksek kalite ve rahat kullanım.",
-    "description": "Klasik Armalı Pamuklu Tişört Kırmızı, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "tisort",
-    "parentCategorySlug": null,
-    "collectionSlug": "balkes-classic",
-    "price": 550,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/tisort.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-TSR-001-XS",
-        "size": "XS",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-TSR-001-S",
-        "size": "S",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-TSR-001-M",
-        "size": "M",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-TSR-001-L",
-        "size": "L",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-TSR-001-XL",
-        "size": "XL",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-TSR-001-XXL",
-        "size": "XXL",
-        "stock": 8
-      }
-    ],
-    "rating": 4.6,
-    "reviewCount": 4,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "tisort",
-      "balkes-classic"
-    ],
-    "createdAt": "2026-10-16"
-  },
-  {
-    "id": 66,
-    "sku": "BKS-TSR-002",
-    "slug": "klasik-armali-pamuklu-tisort-beyaz-66",
-    "name": "Klasik Armalı Pamuklu Tişört Beyaz",
-    "shortDescription": "Balıkesirspor lisanslı Klasik Armalı Pamuklu Tişört Beyaz — yüksek kalite ve rahat kullanım.",
-    "description": "Klasik Armalı Pamuklu Tişört Beyaz, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "tisort",
-    "parentCategorySlug": null,
-    "collectionSlug": "balkes-classic",
-    "price": 550,
-    "discountPrice": 460,
-    "discountRate": 16,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/tisort.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-TSR-002-XS",
-        "size": "XS",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-TSR-002-S",
-        "size": "S",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-TSR-002-M",
-        "size": "M",
-        "stock": 14
-      },
-      {
-        "sku": "BKS-TSR-002-L",
-        "size": "L",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-TSR-002-XL",
-        "size": "XL",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-TSR-002-XXL",
-        "size": "XXL",
-        "stock": 11
-      }
-    ],
-    "rating": 4.4,
-    "reviewCount": 15,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "tisort",
-      "balkes-classic",
-      "indirim"
-    ],
-    "createdAt": "2026-10-15"
-  },
-  {
-    "id": 67,
-    "sku": "BKS-TSR-003",
-    "slug": "1966-kurulus-baskili-tisort-siyah-67",
-    "name": "1966 Kuruluş Baskılı Tişört Siyah",
-    "shortDescription": "Balıkesirspor lisanslı 1966 Kuruluş Baskılı Tişört Siyah — yüksek kalite ve rahat kullanım.",
-    "description": "1966 Kuruluş Baskılı Tişört Siyah, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "tisort",
-    "parentCategorySlug": null,
-    "collectionSlug": "1966-nostalji",
-    "price": 590,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/tisort.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-TSR-003-XS",
-        "size": "XS",
-        "stock": 7
-      },
-      {
-        "sku": "BKS-TSR-003-S",
-        "size": "S",
-        "stock": 12
-      },
-      {
-        "sku": "BKS-TSR-003-M",
-        "size": "M",
-        "stock": 17
-      },
-      {
-        "sku": "BKS-TSR-003-L",
-        "size": "L",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-TSR-003-XL",
-        "size": "XL",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-TSR-003-XXL",
-        "size": "XXL",
-        "stock": 14
-      }
-    ],
-    "rating": 4.2,
-    "reviewCount": 26,
-    "inStock": true,
-    "isNew": true,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "tisort",
-      "1966-nostalji"
-    ],
-    "createdAt": "2026-10-14"
-  },
-  {
     "id": 68,
     "sku": "BKS-TSR-004",
     "slug": "mysia-polo-yaka-tisort-68",
@@ -2179,189 +1862,6 @@
       "indirim"
     ],
     "createdAt": "2026-10-12"
-  },
-  {
-    "id": 70,
-    "sku": "BKS-TSR-006",
-    "slug": "balkes-oversize-gunluk-tisort-70",
-    "name": "Balkes Oversize Günlük Tişört",
-    "shortDescription": "Balıkesirspor lisanslı Balkes Oversize Günlük Tişört — yüksek kalite ve rahat kullanım.",
-    "description": "Balkes Oversize Günlük Tişört, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "tisort",
-    "parentCategorySlug": null,
-    "collectionSlug": "balkes-classic",
-    "price": 620,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/tisort.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-TSR-006-XS",
-        "size": "XS",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-TSR-006-S",
-        "size": "S",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-TSR-006-M",
-        "size": "M",
-        "stock": 8
-      },
-      {
-        "sku": "BKS-TSR-006-L",
-        "size": "L",
-        "stock": 13
-      },
-      {
-        "sku": "BKS-TSR-006-XL",
-        "size": "XL",
-        "stock": 18
-      },
-      {
-        "sku": "BKS-TSR-006-XXL",
-        "size": "XXL",
-        "stock": 5
-      }
-    ],
-    "rating": 4.5,
-    "reviewCount": 17,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "tisort",
-      "balkes-classic"
-    ],
-    "createdAt": "2026-10-11"
-  },
-  {
-    "id": 71,
-    "sku": "BKS-TSR-007",
-    "slug": "tribun-tipografi-tisort-kirmizi-71",
-    "name": "Tribün Tipografi Tişört Kırmızı",
-    "shortDescription": "Balıkesirspor lisanslı Tribün Tipografi Tişört Kırmızı — yüksek kalite ve rahat kullanım.",
-    "description": "Tribün Tipografi Tişört Kırmızı, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "tisort",
-    "parentCategorySlug": null,
-    "collectionSlug": "balkes-classic",
-    "price": 560,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/tisort.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-TSR-007-XS",
-        "size": "XS",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-TSR-007-S",
-        "size": "S",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-TSR-007-M",
-        "size": "M",
-        "stock": 11
-      },
-      {
-        "sku": "BKS-TSR-007-L",
-        "size": "L",
-        "stock": 16
-      },
-      {
-        "sku": "BKS-TSR-007-XL",
-        "size": "XL",
-        "stock": 21
-      },
-      {
-        "sku": "BKS-TSR-007-XXL",
-        "size": "XXL",
-        "stock": 8
-      }
-    ],
-    "rating": 4.3,
-    "reviewCount": 28,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "tisort",
-      "balkes-classic"
-    ],
-    "createdAt": "2026-10-10"
-  },
-  {
-    "id": 72,
-    "sku": "BKS-TSR-008",
-    "slug": "10-numara-sehir-tisortu-beyaz-72",
-    "name": "10 Numara Şehir Tişörtü Beyaz",
-    "shortDescription": "Balıkesirspor lisanslı 10 Numara Şehir Tişörtü Beyaz — yüksek kalite ve rahat kullanım.",
-    "description": "10 Numara Şehir Tişörtü Beyaz, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "tisort",
-    "parentCategorySlug": null,
-    "collectionSlug": "1966-nostalji",
-    "price": 580,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/tisort.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-TSR-008-XS",
-        "size": "XS",
-        "stock": 4
-      },
-      {
-        "sku": "BKS-TSR-008-S",
-        "size": "S",
-        "stock": 9
-      },
-      {
-        "sku": "BKS-TSR-008-M",
-        "size": "M",
-        "stock": 14
-      },
-      {
-        "sku": "BKS-TSR-008-L",
-        "size": "L",
-        "stock": 19
-      },
-      {
-        "sku": "BKS-TSR-008-XL",
-        "size": "XL",
-        "stock": 6
-      },
-      {
-        "sku": "BKS-TSR-008-XXL",
-        "size": "XXL",
-        "stock": 11
-      }
-    ],
-    "rating": 4.1,
-    "reviewCount": 39,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "tisort",
-      "1966-nostalji"
-    ],
-    "createdAt": "2026-10-09"
   },
   {
     "id": 73,
@@ -2750,7 +2250,7 @@
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/anahtarliklar.svg"
+      "/images/products/anahtarlik-1.jpg"
     ],
     "variants": [
       {
@@ -2786,7 +2286,7 @@
     "discountRate": 16,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/anahtarliklar.svg"
+      "/images/products/anahtarlik-2.jpg"
     ],
     "variants": [
       {
@@ -2823,7 +2323,7 @@
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/anahtarliklar.svg"
+      "/images/products/anahtarlik-3.jpg"
     ],
     "variants": [
       {
@@ -2859,7 +2359,7 @@
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/anahtarliklar.svg"
+      "/images/products/anahtarlik-1.jpg"
     ],
     "variants": [
       {
@@ -2895,7 +2395,7 @@
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/anahtarliklar.svg"
+      "/images/products/anahtarlik-2.jpg"
     ],
     "variants": [
       {
@@ -2931,7 +2431,7 @@
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/anahtarliklar.svg"
+      "/images/products/anahtarlik-3.jpg"
     ],
     "variants": [
       {
@@ -2953,224 +2453,6 @@
     "createdAt": "2026-09-23"
   },
   {
-    "id": 89,
-    "sku": "BKS-HDY-001",
-    "slug": "taraftar-ozel-hediye-kutusu-89",
-    "name": "Taraftar Özel Hediye Kutusu",
-    "shortDescription": "Balıkesirspor lisanslı Taraftar Özel Hediye Kutusu — yüksek kalite ve rahat kullanım.",
-    "description": "Taraftar Özel Hediye Kutusu, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "hediyelik",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "lisansli-hediyelik",
-    "price": 650,
-    "discountPrice": 550,
-    "discountRate": 15,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/hediyelik.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-HDY-001-STANDART",
-        "size": "Standart",
-        "stock": 19
-      }
-    ],
-    "rating": 4.3,
-    "reviewCount": 16,
-    "inStock": true,
-    "isNew": true,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "hediyelik",
-      "lisansli-hediyelik",
-      "indirim"
-    ],
-    "createdAt": "2026-09-22"
-  },
-  {
-    "id": 90,
-    "sku": "BKS-HDY-002",
-    "slug": "1966-masaustu-bayrak-seti-90",
-    "name": "1966 Masaüstü Bayrak Seti",
-    "shortDescription": "Balıkesirspor lisanslı 1966 Masaüstü Bayrak Seti — yüksek kalite ve rahat kullanım.",
-    "description": "1966 Masaüstü Bayrak Seti, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "hediyelik",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "1966-nostalji",
-    "price": 320,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/hediyelik.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-HDY-002-STANDART",
-        "size": "Standart",
-        "stock": 4
-      }
-    ],
-    "rating": 4.1,
-    "reviewCount": 27,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "hediyelik",
-      "1966-nostalji"
-    ],
-    "createdAt": "2026-09-21"
-  },
-  {
-    "id": 91,
-    "sku": "BKS-HDY-003",
-    "slug": "araba-dikiz-aynasi-arma-susu-91",
-    "name": "Araba Dikiz Aynası Arma Süsü",
-    "shortDescription": "Balıkesirspor lisanslı Araba Dikiz Aynası Arma Süsü — yüksek kalite ve rahat kullanım.",
-    "description": "Araba Dikiz Aynası Arma Süsü, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "hediyelik",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "taraftar-aksesuar",
-    "price": 190,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/hediyelik.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-HDY-003-STANDART",
-        "size": "Standart",
-        "stock": 7
-      }
-    ],
-    "rating": 4.8,
-    "reviewCount": 38,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "hediyelik",
-      "taraftar-aksesuar"
-    ],
-    "createdAt": "2026-09-20"
-  },
-  {
-    "id": 92,
-    "sku": "BKS-HDY-004",
-    "slug": "lisansli-rozet-seti-3lu-92",
-    "name": "Lisanslı Rozet Seti (3lü)",
-    "shortDescription": "Balıkesirspor lisanslı Lisanslı Rozet Seti (3lü) — yüksek kalite ve rahat kullanım.",
-    "description": "Lisanslı Rozet Seti (3lü), Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "hediyelik",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "lisansli-hediyelik",
-    "price": 210,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/hediyelik.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-HDY-004-STANDART",
-        "size": "Standart",
-        "stock": 10
-      }
-    ],
-    "rating": 4.6,
-    "reviewCount": 7,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "hediyelik",
-      "lisansli-hediyelik"
-    ],
-    "createdAt": "2026-09-19"
-  },
-  {
-    "id": 93,
-    "sku": "BKS-HDY-005",
-    "slug": "kirmizi-beyaz-duvar-flamasi-93",
-    "name": "Kırmızı-Beyaz Duvar Flaması",
-    "shortDescription": "Balıkesirspor lisanslı Kırmızı-Beyaz Duvar Flaması — yüksek kalite ve rahat kullanım.",
-    "description": "Kırmızı-Beyaz Duvar Flaması, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "hediyelik",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "lisansli-hediyelik",
-    "price": 280,
-    "discountPrice": 235,
-    "discountRate": 16,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/hediyelik.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-HDY-005-STANDART",
-        "size": "Standart",
-        "stock": 13
-      }
-    ],
-    "rating": 4.4,
-    "reviewCount": 18,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "hediyelik",
-      "lisansli-hediyelik",
-      "indirim"
-    ],
-    "createdAt": "2026-09-18"
-  },
-  {
-    "id": 94,
-    "sku": "BKS-HDY-006",
-    "slug": "koleksiyon-cerceveli-mini-forma-94",
-    "name": "Koleksiyon Çerçeveli Mini Forma",
-    "shortDescription": "Balıkesirspor lisanslı Koleksiyon Çerçeveli Mini Forma — yüksek kalite ve rahat kullanım.",
-    "description": "Koleksiyon Çerçeveli Mini Forma, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "hediyelik",
-    "parentCategorySlug": "promosyon-hediyelik",
-    "collectionSlug": "mysia-serisi",
-    "price": 420,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/hediyelik.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-HDY-006-STANDART",
-        "size": "Standart",
-        "stock": 16
-      }
-    ],
-    "rating": 4.2,
-    "reviewCount": 29,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "hediyelik",
-      "mysia-serisi"
-    ],
-    "createdAt": "2026-09-17"
-  },
-  {
     "id": 95,
     "sku": "BKS-CKM-001",
     "slug": "mat-siyah-lazer-islemeli-cakmak-95",
@@ -3180,12 +2462,12 @@
     "categorySlug": "cakmaklar",
     "parentCategorySlug": "promosyon-hediyelik",
     "collectionSlug": "lisansli-hediyelik",
-    "price": 260,
+    "price": 300,
     "discountPrice": null,
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/cakmaklar.svg"
+      "/images/products/cakmak-1.jpg"
     ],
     "variants": [
       {
@@ -3216,12 +2498,12 @@
     "categorySlug": "cakmaklar",
     "parentCategorySlug": "promosyon-hediyelik",
     "collectionSlug": "lisansli-hediyelik",
-    "price": 250,
-    "discountPrice": 210,
-    "discountRate": 16,
+    "price": 300,
+    "discountPrice": null,
+    "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/cakmaklar.svg"
+      "/images/products/cakmak-3.jpg"
     ],
     "variants": [
       {
@@ -3253,12 +2535,12 @@
     "categorySlug": "cakmaklar",
     "parentCategorySlug": "promosyon-hediyelik",
     "collectionSlug": "1966-nostalji",
-    "price": 290,
+    "price": 300,
     "discountPrice": null,
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/cakmaklar.svg"
+      "/images/products/cakmak-2.jpg"
     ],
     "variants": [
       {
@@ -3289,12 +2571,12 @@
     "categorySlug": "cakmaklar",
     "parentCategorySlug": "promosyon-hediyelik",
     "collectionSlug": "lisansli-hediyelik",
-    "price": 240,
+    "price": 300,
     "discountPrice": null,
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/cakmaklar.svg"
+      "/images/products/cakmak-3.jpg"
     ],
     "variants": [
       {
@@ -3325,12 +2607,12 @@
     "categorySlug": "cakmaklar",
     "parentCategorySlug": "promosyon-hediyelik",
     "collectionSlug": "lisansli-hediyelik",
-    "price": 350,
-    "discountPrice": 295,
-    "discountRate": 16,
+    "price": 300,
+    "discountPrice": null,
+    "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/cakmaklar.svg"
+      "/images/products/cakmak-1.jpg"
     ],
     "variants": [
       {
@@ -3362,12 +2644,12 @@
     "categorySlug": "cakmaklar",
     "parentCategorySlug": "promosyon-hediyelik",
     "collectionSlug": "assuwa-serisi",
-    "price": 270,
+    "price": 300,
     "discountPrice": null,
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/cakmaklar.svg"
+      "/images/products/cakmak-3.jpg"
     ],
     "variants": [
       {
@@ -3606,119 +2888,10 @@
     "createdAt": "2026-09-05"
   },
   {
-    "id": 107,
-    "sku": "BKS-KUP-001",
-    "slug": "klasik-armali-porselen-kupa-107",
-    "name": "Klasik Armalı Porselen Kupa",
-    "shortDescription": "Balıkesirspor lisanslı Klasik Armalı Porselen Kupa — yüksek kalite ve rahat kullanım.",
-    "description": "Klasik Armalı Porselen Kupa, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kupa-bardak",
-    "parentCategorySlug": null,
-    "collectionSlug": "lisansli-hediyelik",
-    "price": 240,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kupa-bardak.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KUP-001-STANDART",
-        "size": "Standart",
-        "stock": 19
-      }
-    ],
-    "rating": 4.3,
-    "reviewCount": 4,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kupa-bardak",
-      "lisansli-hediyelik"
-    ],
-    "createdAt": "2026-09-04"
-  },
-  {
-    "id": 108,
-    "sku": "BKS-KUP-002",
-    "slug": "1966-cubuklu-seramik-kupa-108",
-    "name": "1966 Çubuklu Seramik Kupa",
-    "shortDescription": "Balıkesirspor lisanslı 1966 Çubuklu Seramik Kupa — yüksek kalite ve rahat kullanım.",
-    "description": "1966 Çubuklu Seramik Kupa, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kupa-bardak",
-    "parentCategorySlug": null,
-    "collectionSlug": "1966-nostalji",
-    "price": 260,
-    "discountPrice": 220,
-    "discountRate": 15,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kupa-bardak.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KUP-002-STANDART",
-        "size": "Standart",
-        "stock": 4
-      }
-    ],
-    "rating": 4.1,
-    "reviewCount": 15,
-    "inStock": true,
-    "isNew": true,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kupa-bardak",
-      "1966-nostalji",
-      "indirim"
-    ],
-    "createdAt": "2026-09-03"
-  },
-  {
-    "id": 109,
-    "sku": "BKS-KUP-003",
-    "slug": "sihirli-isi-duyarli-taraftar-kupa-109",
-    "name": "Sihirli Isı Duyarlı Taraftar Kupa",
-    "shortDescription": "Balıkesirspor lisanslı Sihirli Isı Duyarlı Taraftar Kupa — yüksek kalite ve rahat kullanım.",
-    "description": "Sihirli Isı Duyarlı Taraftar Kupa, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kupa-bardak",
-    "parentCategorySlug": null,
-    "collectionSlug": "lisansli-hediyelik",
-    "price": 320,
-    "discountPrice": null,
-    "discountRate": 0,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kupa-bardak.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KUP-003-STANDART",
-        "size": "Standart",
-        "stock": 7
-      }
-    ],
-    "rating": 4.8,
-    "reviewCount": 26,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kupa-bardak",
-      "lisansli-hediyelik"
-    ],
-    "createdAt": "2026-09-02"
-  },
-  {
     "id": 110,
     "sku": "BKS-KUP-004",
     "slug": "siyah-mat-kulplu-kupa-bardak-110",
-    "name": "Siyah Mat Kulplu Kupa Bardak",
+    "name": "KUPA BARDAK",
     "shortDescription": "Balıkesirspor lisanslı Siyah Mat Kulplu Kupa Bardak — yüksek kalite ve rahat kullanım.",
     "description": "Siyah Mat Kulplu Kupa Bardak, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
     "categorySlug": "kupa-bardak",
@@ -3729,7 +2902,7 @@
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/kupa-bardak.svg"
+      "/images/products/kupa-bardak.jpg"
     ],
     "variants": [
       {
@@ -3751,76 +2924,75 @@
     "createdAt": "2026-09-01"
   },
   {
-    "id": 111,
-    "sku": "BKS-KUP-005",
-    "slug": "celik-seyahat-termos-kupa-111",
-    "name": "Çelik Seyahat Termos Kupa",
-    "shortDescription": "Balıkesirspor lisanslı Çelik Seyahat Termos Kupa — yüksek kalite ve rahat kullanım.",
-    "description": "Çelik Seyahat Termos Kupa, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kupa-bardak",
-    "parentCategorySlug": null,
+    "id": 113,
+    "sku": "BKS-HDY-PARA",
+    "slug": "para-tabagi-113",
+    "name": "PARA TABAĞI",
+    "shortDescription": "Balıkesirspor lisanslı PARA TABAĞI.",
+    "description": "PARA TABAĞI, taraftarlar için hazırlanmış lisanslı hediyelik üründür.",
+    "categorySlug": "hediyelik",
+    "parentCategorySlug": "promosyon-hediyelik",
     "collectionSlug": "lisansli-hediyelik",
-    "price": 540,
-    "discountPrice": 460,
-    "discountRate": 15,
-    "currency": "TRY",
-    "images": [
-      "/images/placeholders/kupa-bardak.svg"
-    ],
-    "variants": [
-      {
-        "sku": "BKS-KUP-005-STANDART",
-        "size": "Standart",
-        "stock": 13
-      }
-    ],
-    "rating": 4.4,
-    "reviewCount": 6,
-    "inStock": true,
-    "isNew": false,
-    "isFeatured": false,
-    "featuredGroups": [],
-    "tags": [
-      "kupa-bardak",
-      "lisansli-hediyelik",
-      "indirim"
-    ],
-    "createdAt": "2026-08-31"
-  },
-  {
-    "id": 112,
-    "sku": "BKS-KUP-006",
-    "slug": "kirmizi-beyaz-seritli-espresso-kupa-112",
-    "name": "Kırmızı-Beyaz Şeritli Espresso Kupa",
-    "shortDescription": "Balıkesirspor lisanslı Kırmızı-Beyaz Şeritli Espresso Kupa — yüksek kalite ve rahat kullanım.",
-    "description": "Kırmızı-Beyaz Şeritli Espresso Kupa, Balıkesirspor taraftarları için özel olarak hazırlanmış lisanslı bir üründür. Günlük kullanımda ve maç günlerinde kulüp renklerini gururla taşımanız için özenli işçilik ve dayanıklı malzeme ile üretilmiştir.",
-    "categorySlug": "kupa-bardak",
-    "parentCategorySlug": null,
-    "collectionSlug": "lisansli-hediyelik",
-    "price": 210,
+    "price": 100,
     "discountPrice": null,
     "discountRate": 0,
     "currency": "TRY",
     "images": [
-      "/images/placeholders/kupa-bardak.svg"
+      "/images/products/para-tabagi.jpg"
     ],
     "variants": [
       {
-        "sku": "BKS-KUP-006-STANDART",
+        "sku": "BKS-HDY-PARA-STD",
         "size": "Standart",
-        "stock": 16
+        "stock": 30
       }
     ],
-    "rating": 4.2,
-    "reviewCount": 17,
+    "rating": 4.8,
+    "reviewCount": 10,
     "inStock": true,
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false,
     "featuredGroups": [],
     "tags": [
-      "kupa-bardak",
+      "hediyelik",
       "lisansli-hediyelik"
     ],
-    "createdAt": "2026-08-30"
+    "createdAt": "2026-08-29"
+  },
+  {
+    "id": 114,
+    "sku": "BKS-HDY-ACACAK",
+    "slug": "acacak-114",
+    "name": "AÇACAK",
+    "shortDescription": "Balıkesirspor lisanslı AÇACAK.",
+    "description": "AÇACAK, taraftarlar için hazırlanmış lisanslı hediyelik üründür.",
+    "categorySlug": "hediyelik",
+    "parentCategorySlug": "promosyon-hediyelik",
+    "collectionSlug": "lisansli-hediyelik",
+    "price": 50,
+    "discountPrice": null,
+    "discountRate": 0,
+    "currency": "TRY",
+    "images": [
+      "/images/products/acacak.jpg"
+    ],
+    "variants": [
+      {
+        "sku": "BKS-HDY-ACACAK-STD",
+        "size": "Standart",
+        "stock": 30
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 10,
+    "inStock": true,
+    "isNew": true,
+    "isFeatured": false,
+    "featuredGroups": [],
+    "tags": [
+      "hediyelik",
+      "lisansli-hediyelik"
+    ],
+    "createdAt": "2026-08-28"
   }
 ]
