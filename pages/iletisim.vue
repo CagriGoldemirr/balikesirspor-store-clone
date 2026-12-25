@@ -10,7 +10,7 @@ useSeoMeta({
     <!-- Breadcrumb -->
     <nav aria-label="Breadcrumb" class="mb-2 flex items-center gap-2 text-[12px] text-[#b5b5b5]">
       <NuxtLink to="/" class="flex items-center hover:text-white transition-colors" aria-label="Ana Sayfa">
-        <AtomsBaseIcon name="home" :size="14" />
+        <span>Ana Sayfa</span>
       </NuxtLink>
       <span class="text-[#7a7a7a]">›</span>
       <span class="text-[#d4d4d4]">İletişim</span>

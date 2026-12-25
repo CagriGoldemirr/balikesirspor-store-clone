@@ -1,4 +1,4 @@
-import type { ProductSize } from '~/types/catalog'
+import type { ProductSize } from './catalog'
 
 export interface CartEntry {
   key: string

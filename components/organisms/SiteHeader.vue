@@ -2,8 +2,6 @@
 const { showNavBar: showScrollNavBar } = useScrollNav()
 watch(showScrollNavBar, (visible) => {
   if (visible) return
-  if (typeof isCategoryMenuOpen !== 'undefined') isCategoryMenuOpen.value = false
-  if (typeof isSafeShoppingMenuOpen !== 'undefined') isSafeShoppingMenuOpen.value = false
   if (typeof userMenuOpen !== 'undefined') userMenuOpen.value = false
 })
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
