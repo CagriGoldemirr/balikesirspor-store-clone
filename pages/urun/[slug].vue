@@ -169,7 +169,7 @@ function handleRelatedToggleFavorite(productId: number): void {
         <div class="space-y-3 md:col-span-6">
           <div class="relative aspect-square overflow-hidden border border-[var(--color-border-subtle)] bg-white p-4">
             <img
-              :src="product.images?.[selectedImageIndex] || product.images?.[0] || '/images/logo-bs.svg'"
+              :src="product.images?.[selectedImageIndex] || product.images?.[0] || '/images/brand/logo.png'"
               :alt="product.name"
               class="h-full w-full object-contain"
             >
