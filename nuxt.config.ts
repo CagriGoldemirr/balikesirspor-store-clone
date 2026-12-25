@@ -35,6 +35,8 @@ export default defineNuxtConfig({
 
     // SSG (statik HTML / prerender): nadiren değişen kurumsal ve yasal sayfalar
     '/hakkimizda': { prerender: true },
+    '/sss': { prerender: true },
+    '/guvenli-alisveris': { prerender: true },
     '/iletisim': { prerender: true },
     '/gizlilik-politikasi': { prerender: true },
     '/aydinlatma-metni': { prerender: true },
