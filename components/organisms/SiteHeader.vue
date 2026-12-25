@@ -34,12 +34,12 @@ const userMenuOpen = ref(false)
 let searchTimer: ReturnType<typeof setTimeout> | null = null
 
 const safeShoppingLinks = [
-  { label: 'Güvenli Alışveriş', to: '/guvenli-alisveris' },
-  { label: 'Satış Sözleşmesi', to: '/satis-sozlesmesi' },
-  { label: 'Teslimat ve İade', to: '/teslimat-ve-iade' },
   { label: 'Aydınlatma Metni', to: '/aydinlatma-metni' },
-  { label: 'Gizlilik ve Çerez Politikası', to: '/gizlilik-politikasi' }
-]
+  { label: 'Gizlilik ve Çerez Politikası', to: '/gizlilik-politikasi' },
+  { label: 'Rıza Metni', to: '/riza-metni' },
+  { label: 'Satış Sözleşmesi', to: '/satis-sozlesmesi' },
+  { label: 'Teslimat ve İade', to: '/teslimat-ve-iade' }
+].sort((a, b) => a.label.localeCompare(b.label, 'tr-TR'))
 
 async function fetchSuggestions(query: string): Promise<void> {
   if (query.length < 2) {
