@@ -1,6 +1,9 @@
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 import { API_BASE_URL } from '~/composables/useApi'
+import { useReviews } from '~/composables/useReviews'
+import { useToast } from '~/composables/useToast'
+import { useAuthStore } from '~/stores/auth'
 import { useCartStore } from '~/stores/cart'
 import { useFavoritesStore } from '~/stores/favorites'
 import { useUiStore } from '~/stores/ui'
@@ -11,6 +14,9 @@ const route = useRoute()
 const cartStore = useCartStore()
 const favoritesStore = useFavoritesStore()
 const uiStore = useUiStore()
+const authStore = useAuthStore()
+const toast = useToast()
+const { reviews, loadProductReviews, addReview } = useReviews()
 
 const slug = computed(() => String(route.params.slug ?? ''))
 
@@ -28,6 +34,17 @@ const selectedImageIndex = ref(0)
 const selectedSize = ref<ProductSize | 'Standart'>('Standart')
 const quantity = ref(1)
 const addedFeedback = ref('')
+
+// Yorum state
+const reviewTitle = ref('')
+const reviewRating = ref(5)
+const reviewComment = ref('')
+const reviewError = ref('')
+const reviewSubmitting = ref(false)
+
+onMounted(() => {
+  authStore.hydrate()
+})
 
 const availableSizes = computed<(ProductSize | 'Standart')[]>(() => {
   const variants = product.value?.variants ?? []
@@ -62,6 +79,9 @@ watch(
       selectedSize.value = inStockVariant?.size ?? 'Standart'
     } else {
       selectedSize.value = 'Standart'
+    }
+    if (p && import.meta.client) {
+      void loadProductReviews(p.id)
     }
   },
   { immediate: true }
@@ -122,6 +142,42 @@ function handleRelatedToggleFavorite(productId: number): void {
   if (!target) return
   favoritesStore.hydrate()
   favoritesStore.toggle(target)
+}
+
+async function handleSubmitReview(): Promise<void> {
+  reviewError.value = ''
+  const p = product.value
+  if (!p) return
+  if (!authStore.isAuthenticated) {
+    reviewError.value = 'Yorum yazmak için lütfen önce giriş yapın.'
+    return
+  }
+  const comment = reviewComment.value.trim()
+  if (comment.length < 10) {
+    reviewError.value = 'Yorumunuz en az 10 karakter olmalıdır.'
+    return
+  }
+  reviewSubmitting.value = true
+  try {
+    const ok = await addReview({
+      productId: p.id,
+      rating: reviewRating.value,
+      title: reviewTitle.value.trim() || 'Taraftar Değerlendirmesi',
+      comment
+    })
+    if (!ok) {
+      reviewError.value = 'Yorum eklenemedi.'
+      return
+    }
+    reviewTitle.value = ''
+    reviewRating.value = 5
+    reviewComment.value = ''
+    toast.success('Yorumunuz eklendi.')
+  } catch (err) {
+    reviewError.value = err instanceof Error ? err.message : 'Yorum eklenemedi.'
+  } finally {
+    reviewSubmitting.value = false
+  }
 }
 </script>
 
@@ -291,6 +347,66 @@ function handleRelatedToggleFavorite(productId: number): void {
           </p>
         </div>
       </div>
+
+      <!-- Ürün Yorumları (useReviews) -->
+      <section class="space-y-6 border border-[var(--color-border-subtle)] bg-[#161616] p-6">
+        <h2 class="text-base font-bold uppercase tracking-wide text-white">
+          Ürün Yorumları ({{ reviews.length }})
+        </h2>
+
+        <form class="space-y-3 border-b border-[var(--color-border-subtle)] pb-5" @submit.prevent="handleSubmitReview">
+          <div class="grid gap-3 sm:grid-cols-2">
+            <input
+              v-model="reviewTitle"
+              type="text"
+              placeholder="Yorum Başlığı (opsiyonel)"
+              class="h-9 border border-[#3a3a3a] bg-[#1f1f1f] px-3 text-xs text-white placeholder-[#8f8f8f] focus:border-[var(--color-brand-primary)] focus:outline-none"
+            >
+            <select
+              v-model.number="reviewRating"
+              class="h-9 border border-[#3a3a3a] bg-[#1f1f1f] px-3 text-xs text-white focus:border-[var(--color-brand-primary)] focus:outline-none"
+            >
+              <option :value="5">5 Yıldız — Çok İyi</option>
+              <option :value="4">4 Yıldız — İyi</option>
+              <option :value="3">3 Yıldız — Orta</option>
+              <option :value="2">2 Yıldız — Geliştirilebilir</option>
+              <option :value="1">1 Yıldız — Kötü</option>
+            </select>
+          </div>
+          <textarea
+            v-model="reviewComment"
+            rows="3"
+            placeholder="Ürün hakkındaki düşüncelerinizi yazın..."
+            class="w-full border border-[#3a3a3a] bg-[#1f1f1f] p-3 text-xs text-white placeholder-[#8f8f8f] focus:border-[var(--color-brand-primary)] focus:outline-none"
+          />
+          <p v-if="!authStore.isAuthenticated" class="text-xs text-[#bdbdbd]">
+            Yorum göndermek için <NuxtLink to="/giris" class="text-[var(--color-brand-primary-text)] underline">giriş yapın</NuxtLink>.
+          </p>
+          <p v-if="reviewError" class="text-xs text-[#f87171]" role="alert">{{ reviewError }}</p>
+          <button
+            type="submit"
+            :disabled="reviewSubmitting || !authStore.isAuthenticated"
+            class="h-9 bg-[var(--color-brand-primary)] px-5 text-xs font-semibold text-white transition-colors hover:bg-[var(--color-brand-primary-dark)] disabled:opacity-50"
+          >
+            {{ reviewSubmitting ? 'Gönderiliyor...' : 'Yorumu Gönder' }}
+          </button>
+        </form>
+
+        <ul v-if="reviews.length > 0" class="divide-y divide-[var(--color-border-subtle)]">
+          <li v-for="rev in reviews" :key="rev.id" class="py-3.5 first:pt-0">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-sm font-semibold text-white">{{ rev.userName }}</span>
+              <span class="text-[11px] text-[#9e9e9e]">{{ rev.createdAt.slice(0, 10) }}</span>
+            </div>
+            <p class="mt-0.5 text-xs text-[#f59e0b]">
+              {{ '★'.repeat(rev.rating) }}{{ '☆'.repeat(5 - rev.rating) }}
+            </p>
+            <p v-if="rev.title" class="mt-1 text-xs font-semibold text-[#e5e5e5]">{{ rev.title }}</p>
+            <p class="mt-1 text-xs leading-relaxed text-[#cfcfcf]">{{ rev.comment }}</p>
+          </li>
+        </ul>
+        <p v-else class="text-xs text-[#9e9e9e]">Bu ürün için henüz yorum yapılmamış.</p>
+      </section>
 
       <!-- Benzer Ürünler -->
       <OrganismsProductCarousel
