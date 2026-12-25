@@ -11,18 +11,20 @@ useSeoMeta({
   description: 'Balıkesirspor Store hesabınıza giriş yapın.'
 })
 
+const route = useRoute()
 const authStore = useAuthStore()
 
 const email = ref('')
 const password = ref('')
 const errorMessage = ref('')
 const successMessage = ref('')
+const submitting = ref(false)
 
 onMounted(() => {
   authStore.hydrate()
 })
 
-function handleSubmit(): void {
+async function handleSubmit(): Promise<void> {
   errorMessage.value = ''
   successMessage.value = ''
 
@@ -36,14 +38,29 @@ function handleSubmit(): void {
     return
   }
 
-  const result = authStore.login(trimmedEmail, password.value)
-  if (!result.ok) {
-    errorMessage.value = result.message
-    return
-  }
+  submitting.value = true
+  try {
+    const result = await authStore.login(trimmedEmail, password.value)
+    if (!result.ok) {
+      errorMessage.value = result.message
+      return
+    }
 
-  password.value = ''
-  successMessage.value = result.message
+    password.value = ''
+    successMessage.value = result.message
+
+    const rawRedirect = route.query.redirect
+    if (typeof rawRedirect === 'string' && rawRedirect.startsWith('/') && !rawRedirect.startsWith('//')) {
+      await navigateTo(rawRedirect)
+    }
+  } finally {
+    submitting.value = false
+  }
+}
+
+async function handleLogout(): Promise<void> {
+  await authStore.logout()
+  successMessage.value = ''
 }
 </script>
 
@@ -59,34 +76,38 @@ function handleSubmit(): void {
       <span class="text-[#cfcfcf]">Üye Girişi</span>
     </nav>
 
-    <div class="w-full max-w-[440px] border border-[#333333] bg-[var(--color-surface-card)] px-6 py-7 sm:px-8 sm:py-8">
+    <div class="w-full max-w-[490px] border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] px-6 py-7 sm:px-8 sm:py-8">
       <h1 class="mb-6 text-[24px] font-medium text-[#d8d8d8]">
         Üye Girişi
       </h1>
 
-      <!-- Aktif demo oturum bilgisi -->
       <div v-if="authStore.isAuthenticated && authStore.user" class="space-y-4">
         <div class="border border-[#5f8d38] bg-[#4f772d] px-4 py-3 text-[13px] text-[#eef6e3]">
           <strong class="font-semibold">{{ authStore.user.fullName }}</strong> ({{ authStore.user.email }}) olarak giriş yaptınız.
         </div>
         <div class="flex flex-wrap items-center gap-3">
           <NuxtLink
-            to="/"
+            to="/hesabim"
             class="inline-flex items-center justify-center rounded-[2px] bg-[var(--color-brand-primary)] px-5 py-2.5 text-[13px] font-medium text-white transition-colors hover:bg-[var(--color-brand-primary-dark)]"
+          >
+            Hesabıma Git
+          </NuxtLink>
+          <NuxtLink
+            to="/"
+            class="inline-flex items-center justify-center rounded-[2px] border border-[#4a4a4a] bg-[var(--color-surface-button-muted)] px-5 py-2.5 text-[13px] text-[#e5e5e5] transition-colors hover:border-[#6a6a6a] hover:text-white"
           >
             Alışverişe Dön
           </NuxtLink>
           <button
             type="button"
             class="inline-flex items-center justify-center rounded-[2px] border border-[#4a4a4a] bg-[var(--color-surface-button-muted)] px-5 py-2.5 text-[13px] text-[#e5e5e5] transition-colors hover:border-[#6a6a6a] hover:text-white"
-            @click="authStore.logout(); successMessage = ''"
+            @click="handleLogout"
           >
             Çıkış Yap
           </button>
         </div>
       </div>
 
-      <!-- Giriş formu -->
       <form v-else class="space-y-5" novalidate @submit.prevent="handleSubmit">
         <div>
           <label for="login-email" class="mb-1.5 block text-[13px] text-[#cfcfcf]">
@@ -97,7 +118,7 @@ function handleSubmit(): void {
             v-model="email"
             type="email"
             autocomplete="email"
-            class="h-10 w-full border border-[#3a3a3a] bg-[#1f1f1f] px-3 text-[13px] text-[#f3f3f3] focus:border-[#6a6a6a] focus:outline-none"
+            class="h-10 w-full border border-[#3e3e3e] bg-black/20 px-3 text-[13px] text-[#f3f3f3] focus:border-[#6a6a6a] focus:outline-none"
           >
         </div>
 
@@ -110,7 +131,7 @@ function handleSubmit(): void {
             v-model="password"
             type="password"
             autocomplete="current-password"
-            class="h-10 w-full border border-[#3a3a3a] bg-[#1f1f1f] px-3 text-[13px] text-[#f3f3f3] focus:border-[#6a6a6a] focus:outline-none"
+            class="h-10 w-full border border-[#3e3e3e] bg-black/20 px-3 text-[13px] text-[#f3f3f3] focus:border-[#6a6a6a] focus:outline-none"
           >
         </div>
 
@@ -124,9 +145,10 @@ function handleSubmit(): void {
         <div class="pt-3 text-center">
           <button
             type="submit"
-            class="inline-flex min-w-[116px] items-center justify-center rounded-[2px] bg-[var(--color-brand-primary)] px-6 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-[var(--color-brand-primary-dark)]"
+            :disabled="submitting"
+            class="inline-flex min-w-[116px] items-center justify-center rounded-[2px] bg-[var(--color-brand-primary)] px-6 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-[var(--color-brand-primary-dark)] disabled:cursor-not-allowed disabled:opacity-60"
           >
-            Giriş Yap
+            {{ submitting ? 'Giriş Yapılıyor...' : 'Giriş Yap' }}
           </button>
         </div>
 

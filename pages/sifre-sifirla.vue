@@ -1,18 +1,22 @@
 <script setup lang="ts">
 import { ref } from 'vue'
+import { useAuthStore } from '~/stores/auth'
 
 useSeoMeta({
   title: 'Şifremi Unuttum | Balıkesirspor Store',
   description: 'Balıkesirspor Store şifre sıfırlama bağlantısı talep edin.'
 })
 
+const authStore = useAuthStore()
+
 const email = ref('')
 const errorMessage = ref('')
-const sent = ref(false)
+const successMessage = ref('')
+const submitting = ref(false)
 
-function handleSubmit(): void {
+async function handleSubmit(): Promise<void> {
   errorMessage.value = ''
-  sent.value = false
+  successMessage.value = ''
 
   const trimmed = email.value.trim()
   if (!trimmed || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed)) {
@@ -20,7 +24,17 @@ function handleSubmit(): void {
     return
   }
 
-  sent.value = true
+  submitting.value = true
+  try {
+    const result = await authStore.resetPassword(trimmed)
+    if (!result.ok) {
+      errorMessage.value = result.message
+      return
+    }
+    successMessage.value = result.message
+  } finally {
+    submitting.value = false
+  }
 }
 </script>
 
@@ -36,7 +50,7 @@ function handleSubmit(): void {
       <span class="text-[#cfcfcf]">Şifremi Unuttum</span>
     </nav>
 
-    <div class="w-full max-w-[440px] border border-[#333333] bg-[var(--color-surface-card)] px-6 py-7 sm:px-8 sm:py-8">
+    <div class="w-full max-w-[490px] border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] px-6 py-7 sm:px-8 sm:py-8">
       <h1 class="mb-3 text-[24px] font-medium text-[#d8d8d8]">
         Şifremi Unuttum
       </h1>
@@ -45,10 +59,10 @@ function handleSubmit(): void {
       </p>
 
       <div
-        v-if="sent"
+        v-if="successMessage"
         class="mb-5 border border-[#5f8d38] bg-[#4f772d] px-4 py-3 text-[12px] text-[#eef6e3]"
       >
-        Eğer <strong class="font-semibold">{{ email }}</strong> sistemde kayıtlıysa şifre sıfırlama bağlantısı gönderildi (demo simülasyon).
+        {{ successMessage }}
       </div>
 
       <form class="space-y-5" novalidate @submit.prevent="handleSubmit">
@@ -61,7 +75,7 @@ function handleSubmit(): void {
             v-model="email"
             type="email"
             autocomplete="email"
-            class="h-10 w-full border border-[#3a3a3a] bg-[#1f1f1f] px-3 text-[13px] text-[#f3f3f3] focus:border-[#6a6a6a] focus:outline-none"
+            class="h-10 w-full border border-[#3e3e3e] bg-black/20 px-3 text-[13px] text-[#f3f3f3] focus:border-[#6a6a6a] focus:outline-none"
           >
         </div>
 
@@ -72,9 +86,10 @@ function handleSubmit(): void {
         <div class="pt-2 text-center">
           <button
             type="submit"
-            class="inline-flex min-w-[116px] items-center justify-center rounded-[2px] bg-[var(--color-brand-primary)] px-6 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-[var(--color-brand-primary-dark)]"
+            :disabled="submitting"
+            class="inline-flex min-w-[116px] items-center justify-center rounded-[2px] bg-[var(--color-brand-primary)] px-6 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-[var(--color-brand-primary-dark)] disabled:cursor-not-allowed disabled:opacity-60"
           >
-            Gönder
+            {{ submitting ? 'Gönderiliyor...' : 'Gönder' }}
           </button>
         </div>
 
