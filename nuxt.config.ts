@@ -24,7 +24,35 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
-    // Faz 3'te SSR, SSG (prerender) ve CSR kurallarını buraya ekleyeceğiz
+    // SSR (sunucuda render): SEO ve sık değişen katalog sayfaları
+    '/': { ssr: true },
+    '/kategori/**': { ssr: true },
+    '/urun/**': { ssr: true },
+    '/arama': { ssr: true },
+    '/koleksiyon/**': { ssr: true },
+    '/kampanyalar': { ssr: true },
+    '/kampanyalar/**': { ssr: true },
+
+    // SSG (statik HTML / prerender): nadiren değişen kurumsal ve yasal sayfalar
+    '/hakkimizda': { prerender: true },
+    '/iletisim': { prerender: true },
+    '/gizlilik-politikasi': { prerender: true },
+    '/aydinlatma-metni': { prerender: true },
+    '/riza-metni': { prerender: true },
+    '/satis-sozlesmesi': { prerender: true },
+    '/teslimat-ve-iade': { prerender: true },
+    '/uyelik-sozlesmesi': { prerender: true },
+
+    // CSR (istemci tarafında render): kullanıcıya özel ve oturum gerektiren sayfalar
+    '/sepet': { ssr: false },
+    '/odeme': { ssr: false },
+    '/begendiklerim': { ssr: false },
+    '/giris': { ssr: false },
+    '/kayit': { ssr: false },
+    '/sifre-sifirla': { ssr: false },
+    '/siparis-onay/**': { ssr: false },
+    '/hesabim': { ssr: false },
+    '/hesabim/**': { ssr: false }
   },
 
   app: {
