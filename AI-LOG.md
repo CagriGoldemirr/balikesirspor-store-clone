@@ -12,3 +12,13 @@ Bu dosyada proje boyunca kullanılan yapay zeka araçları, önemli istemler, ç
 - **Kontrol / Not:** Şartnamedeki görsel telif maddesine dair öğretim üyesinin sözlü onayıyla öncelik orijinal site görsellerine verildi. Tek marka yapısına uygun olarak 8 seri/koleksiyon yapısı tanımlandı.
 
 
+
+## Kayıt 02 — Faz 1 Express REST API ve Katalog Verisi
+- **Tarih:** 2026-12-25
+- **Araç:** Gemini
+- **Amaç / İstem Özeti:** Merkezi katalog tipleri, deterministik 112 ürünlük JSON veri üreticisi, yerel SVG yer tutucular ve 14 GET uçlu Express sunucusunun yazılması.
+- **Üretilen Çıktı:** `types/catalog.ts`, `server-api/src/generate-data.ts`, `server-api/data/*.json`, `public/images/placeholders/*.svg`, `server-api/src/index.ts`.
+- **Kontrol / Düzeltme:**
+  - `npm run api:typecheck` sırasında TypeScript 6.0'ın `node:fs`, `node:path` ve `process` tiplerini bulamadığı (`TS2591`) yakalandı; `server-api/tsconfig.json` dosyasına `"types": ["node"]` eklenerek çözüldü.
+  - `server-api/src/index.ts` satır 374'te `if (typeRaw && !isValidFeaturedGroup(typeRaw))` sonrasında ternary içinde tip daraltma yapılmadığı için `TS2345` hatası alındı; koşul `if (typeRaw)` bloğuna ayrılıp `const group: ProductFeaturedGroup = typeRaw` ile güvenli daraltma yapıldı.
+  - Tüm 14 GET endpoint `curl` ile test edildi (geçersiz vitrin tipi/sıralama için `400`, olmayan ürün için `404`, diğerleri `200`).
