@@ -100,28 +100,28 @@ useSeoMeta({
 function handleAddToCart(): void {
   const p = product.value
   if (!p) return
-  cartStore.hydrate?.()
-  cartStore.addItem?.({
-    productId: p.id,
-    slug: p.slug,
-    name: p.name,
-    image: p.images?.[0] || '/images/logo-bs.svg',
-    price: p.price,
-    discountPrice: p.discountPrice,
-    size: selectedSize.value,
-    sku: activeVariant.value?.sku || p.sku || `BKS-${p.id}`,
-    quantity: Math.min(Math.max(1, quantity.value), Math.max(1, maxStock.value)),
-    maxStock: Math.max(1, maxStock.value),
-    inStock: p.inStock
-  })
+  cartStore.hydrate()
+  const qty = Math.min(Math.max(1, quantity.value), Math.max(1, maxStock.value))
+  const ok = cartStore.addItem(p, selectedSize.value, qty)
+  if (!ok) {
+    addedFeedback.value = 'Bu ürün şu anda stokta bulunmuyor.'
+    return
+  }
   addedFeedback.value = `${p.name} (${selectedSize.value}) sepete eklendi.`
-  uiStore.openCartDrawer?.()
+  uiStore.isMiniCartOpen = true
 }
 
 function handleToggleFavorite(): void {
   if (!product.value) return
-  favoritesStore.hydrate?.()
-  favoritesStore.toggle?.(product.value)
+  favoritesStore.hydrate()
+  favoritesStore.toggle(product.value)
+}
+
+function handleRelatedToggleFavorite(productId: number): void {
+  const target = relatedProducts.value.find((item) => item.id === productId)
+  if (!target) return
+  favoritesStore.hydrate()
+  favoritesStore.toggle(target)
 }
 </script>
 
@@ -281,7 +281,7 @@ function handleToggleFavorite(): void {
               <AtomsBaseIcon
                 name="heart"
                 :size="18"
-                :class="favoritesStore.isFavorite?.(product.id) ? 'text-[var(--color-brand-primary-text)]' : ''"
+                :class="favoritesStore.isFavorite(product.id) ? 'text-[var(--color-brand-primary-text)]' : ''"
               />
             </button>
           </div>
@@ -297,8 +297,8 @@ function handleToggleFavorite(): void {
         v-if="relatedProducts.length > 0"
         title="Benzer Ürünler"
         :products="relatedProducts"
-        @toggle-favorite="favoritesStore.toggle?.($event)"
-        @quick-view="uiStore.openQuickView?.($event)"
+        @toggle-favorite="handleRelatedToggleFavorite"
+        @quick-view="uiStore.openQuickView($event)"
       />
     </div>
   </div>
