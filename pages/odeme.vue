@@ -200,7 +200,7 @@ async function completeOrder(): Promise<void> {
 
       <aside class="h-fit space-y-3 border border-[var(--color-border-subtle)] bg-[#161616] p-5 lg:col-span-4">
         <h2 class="text-sm font-semibold uppercase text-white">Sipariş Özeti</h2>
-        <div class="flex justify-between text-xs text-[#cfcfcf]">
+        <div class="flex justify-between text-xs text-[#374151]">
           <span>Ara Toplam</span>
           <span class="tabular-nums">{{ formatPrice(subtotal) }}</span>
         </div>
@@ -208,7 +208,7 @@ async function completeOrder(): Promise<void> {
           <span>İndirim</span>
           <span class="tabular-nums">-{{ formatPrice(discountAmount) }}</span>
         </div>
-        <div class="flex justify-between text-xs text-[#cfcfcf]">
+        <div class="flex justify-between text-xs text-[#374151]">
           <span>Kargo</span>
           <span class="tabular-nums">{{ shippingFee === 0 ? 'Ücretsiz' : formatPrice(shippingFee) }}</span>
         </div>

@@ -53,7 +53,7 @@ onMounted(() => {
         </div>
 
         <div class="flex flex-wrap items-center gap-4">
-          <span class="border border-[#3a3a3a] bg-[#202020] px-2.5 py-1 text-[11px] font-medium text-[#e5e5e5]">
+          <span class="border border-[#3a3a3a] bg-[#202020] px-2.5 py-1 text-[11px] font-medium text-[#1f2937]">
             {{ statusLabels[order.status] }}
           </span>
           <span class="text-sm font-bold tabular-nums text-white">

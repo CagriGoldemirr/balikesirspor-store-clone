@@ -56,7 +56,7 @@ function goTo(page: number): void {
       type="button"
       :disabled="props.currentPage <= 1"
       aria-label="Önceki sayfa"
-      class="flex h-8 w-8 items-center justify-center rounded-[2px] border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] text-[var(--color-text-secondary)] hover:text-white hover:border-[#4a4a4a] disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+      class="flex h-8 w-8 items-center justify-center rounded-[2px] border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] text-[var(--color-text-secondary)] hover:text-[#111827] hover:border-[#4a4a4a] disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
       @click="goTo(props.currentPage - 1)"
     >
       <AtomsBaseIcon name="chevron-left" :size="15" />
@@ -77,7 +77,7 @@ function goTo(page: number): void {
           'flex h-8 min-w-[2rem] px-2 items-center justify-center rounded-[2px] border text-xs font-semibold transition-colors',
           token === props.currentPage
             ? 'border-[var(--color-brand-primary)] bg-[var(--color-brand-primary)] text-white'
-            : 'border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] text-[var(--color-text-secondary)] hover:text-white hover:border-[#4a4a4a]'
+            : 'border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] text-[var(--color-text-secondary)] hover:text-[#111827] hover:border-[#4a4a4a]'
         ]"
         @click="goTo(token)"
       >
@@ -89,7 +89,7 @@ function goTo(page: number): void {
       type="button"
       :disabled="props.currentPage >= props.totalPages"
       aria-label="Sonraki sayfa"
-      class="flex h-8 w-8 items-center justify-center rounded-[2px] border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] text-[var(--color-text-secondary)] hover:text-white hover:border-[#4a4a4a] disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+      class="flex h-8 w-8 items-center justify-center rounded-[2px] border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] text-[var(--color-text-secondary)] hover:text-[#111827] hover:border-[#4a4a4a] disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
       @click="goTo(props.currentPage + 1)"
     >
       <AtomsBaseIcon name="chevron-right" :size="15" />

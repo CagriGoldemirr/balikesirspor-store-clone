@@ -142,7 +142,7 @@ onBeforeUnmount(() => {
           <button
             type="button"
             aria-label="Kapat"
-            class="flex h-7 w-7 items-center justify-center text-[#bdbdbd] transition-colors hover:text-white"
+            class="flex h-7 w-7 items-center justify-center text-[#4b5563] transition-colors hover:text-[#111827]"
             @click="emit('close')"
           >
             <AtomsBaseIcon name="close" :size="18" />
@@ -193,7 +193,7 @@ onBeforeUnmount(() => {
 
             <!-- Beden / Varyant seçimi -->
             <div v-if="props.product.variants.length > 0" class="mt-4">
-              <p class="mb-2 text-[12px] font-medium text-[#d4d4d4]">Beden</p>
+              <p class="mb-2 text-[12px] font-medium text-[#374151]">Beden</p>
               <div class="flex flex-wrap gap-1.5">
                 <button
                   v-for="variant in props.product.variants"
@@ -203,7 +203,7 @@ onBeforeUnmount(() => {
                     'min-w-[40px] border px-2.5 py-1 text-[11px] font-medium transition-colors',
                     selectedSize === variant.size
                       ? 'border-[var(--color-brand-primary)] bg-[var(--color-brand-primary)] text-white'
-                      : 'border-[#444444] bg-[#2a2a2a] text-[#d4d4d4] hover:border-[#666]',
+                      : 'border-[#444444] bg-[#2a2a2a] text-[#374151] hover:border-[#666]',
                     variant.stock <= 0 ? 'opacity-45' : ''
                   ]"
                   @click="selectedSize = variant.size; quantity = 1"
@@ -219,7 +219,7 @@ onBeforeUnmount(() => {
                 <button
                   type="button"
                   aria-label="Adet azalt"
-                  class="flex h-full w-8 items-center justify-center text-[#d4d4d4] hover:text-white disabled:opacity-40"
+                  class="flex h-full w-8 items-center justify-center text-[#374151] hover:text-[#111827] disabled:opacity-40"
                   :disabled="quantity <= 1 || !canAddToCart"
                   @click="decreaseQty"
                 >
@@ -231,7 +231,7 @@ onBeforeUnmount(() => {
                 <button
                   type="button"
                   aria-label="Adet artır"
-                  class="flex h-full w-8 items-center justify-center text-[#d4d4d4] hover:text-white disabled:opacity-40"
+                  class="flex h-full w-8 items-center justify-center text-[#374151] hover:text-[#111827] disabled:opacity-40"
                   :disabled="quantity >= maxQuantity || !canAddToCart"
                   @click="increaseQty"
                 >
@@ -271,7 +271,7 @@ onBeforeUnmount(() => {
               <NuxtLink
                 v-if="!feedbackError && feedbackMessage.includes('sepet')"
                 to="/sepet"
-                class="underline hover:text-white"
+                class="underline hover:text-[#111827]"
                 @click="emit('close')"
               >
                 Sepete Git
@@ -281,7 +281,7 @@ onBeforeUnmount(() => {
             <div class="mt-auto pt-4">
               <NuxtLink
                 :to="`/urun/${props.product.slug}`"
-                class="text-[12px] text-[#bdbdbd] underline transition-colors hover:text-white"
+                class="text-[12px] text-[#4b5563] underline transition-colors hover:text-[#111827]"
                 @click="emit('close')"
               >
                 Ürün sayfasına git →

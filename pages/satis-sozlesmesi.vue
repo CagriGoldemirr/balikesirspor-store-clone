@@ -8,16 +8,16 @@ useSeoMeta({
 <template>
   <div class="site-container pb-14 pt-5">
     <nav aria-label="Sayfa konumu" class="mb-2 flex items-center gap-2 text-[12px] text-[#b5b5b5]">
-      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-white">
+      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-[#111827]">
         <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 3.172 3 11.2V20a1 1 0 0 0 1 1h5.5v-6h5v6H20a1 1 0 0 0 1-1v-8.8L12 3.172Z" />
         </svg>
       </NuxtLink>
       <span aria-hidden="true" class="text-[#7e7e7e]">&gt;</span>
-      <span class="text-[#cfcfcf]">Satış Sözleşmesi</span>
+      <span class="text-[#374151]">Satış Sözleşmesi</span>
     </nav>
 
-    <h1 class="mb-7 text-[22px] font-semibold text-[#f3f3f3]">
+    <h1 class="mb-7 text-[22px] font-semibold text-[#111827]">
       Satış Sözleşmesi
     </h1>
 

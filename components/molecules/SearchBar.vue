@@ -39,7 +39,7 @@ function handleSubmit(): void {
     <button
       type="submit"
       :aria-label="props.buttonAriaLabel"
-      class="absolute right-0 top-0 flex h-full w-10 items-center justify-center text-[var(--color-text-secondary)] hover:text-white transition-colors focus:outline-none"
+      class="absolute right-0 top-0 flex h-full w-10 items-center justify-center text-[var(--color-text-secondary)] hover:text-[#111827] transition-colors focus:outline-none"
     >
       <AtomsBaseIcon name="search" :size="18" />
     </button>

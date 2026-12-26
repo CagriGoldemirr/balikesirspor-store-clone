@@ -395,7 +395,7 @@ onBeforeUnmount(() => {
             <button
               type="button"
               aria-label="Kapat"
-              class="flex h-8 w-8 items-center justify-center text-[var(--color-text-secondary)] hover:text-white"
+              class="flex h-8 w-8 items-center justify-center text-[var(--color-text-secondary)] hover:text-[#111827]"
               @click="uiStore.closeMobileFilter()"
             >
               <AtomsBaseIcon name="close" :size="18" />

@@ -48,7 +48,7 @@ const hasDiscount = computed(
       <div>
         <NuxtLink
           :to="`/urun/${props.product.slug}`"
-          class="text-sm font-semibold uppercase tracking-wide text-[var(--color-text-primary)] hover:text-white transition-colors"
+          class="text-sm font-semibold uppercase tracking-wide text-[var(--color-text-primary)] hover:text-[#111827] transition-colors"
         >
           {{ props.product.name }}
         </NuxtLink>

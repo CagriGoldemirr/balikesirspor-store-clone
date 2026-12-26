@@ -23,7 +23,7 @@ const props = defineProps<Props>()
       <NuxtLink
         v-if="item.to && index < props.items.length - 1"
         :to="item.to"
-        class="hover:text-white transition-colors"
+        class="hover:text-[#111827] transition-colors"
       >
         {{ item.label }}
       </NuxtLink>

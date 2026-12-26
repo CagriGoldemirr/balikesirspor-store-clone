@@ -40,21 +40,21 @@ async function handleSubmit(): Promise<void> {
 
 <template>
   <div class="site-container pb-14 pt-5">
-    <nav aria-label="Sayfa konumu" class="mb-4 flex items-center gap-2 text-[12px] text-[#bdbdbd]">
-      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-white">
+    <nav aria-label="Sayfa konumu" class="mb-4 flex items-center gap-2 text-[12px] text-[#4b5563]">
+      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-[#111827]">
         <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 3.172 3 11.2V20a1 1 0 0 0 1 1h5.5v-6h5v6H20a1 1 0 0 0 1-1v-8.8L12 3.172Z" />
         </svg>
       </NuxtLink>
       <span aria-hidden="true" class="text-[var(--color-text-muted)]">&gt;</span>
-      <span class="text-[#cfcfcf]">Şifremi Unuttum</span>
+      <span class="text-[#374151]">Şifremi Unuttum</span>
     </nav>
 
     <div class="w-full max-w-[490px] border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] px-6 py-7 sm:px-8 sm:py-8">
-      <h1 class="mb-3 text-[24px] font-medium text-[#d8d8d8]">
+      <h1 class="mb-3 text-[24px] font-medium text-[#1f2937]">
         Şifremi Unuttum
       </h1>
-      <p class="mb-5 text-[13px] leading-relaxed text-[#bdbdbd]">
+      <p class="mb-5 text-[13px] leading-relaxed text-[#4b5563]">
         Kayıtlı e-posta adresinizi girin; şifre sıfırlama bağlantısı adresinize gönderilsin.
       </p>
 
@@ -67,7 +67,7 @@ async function handleSubmit(): Promise<void> {
 
       <form class="space-y-5" novalidate @submit.prevent="handleSubmit">
         <div>
-          <label for="reset-email" class="mb-1.5 block text-[13px] text-[#cfcfcf]">
+          <label for="reset-email" class="mb-1.5 block text-[13px] text-[#374151]">
             E-Posta Adresiniz
           </label>
           <input
@@ -75,7 +75,7 @@ async function handleSubmit(): Promise<void> {
             v-model="email"
             type="email"
             autocomplete="email"
-            class="h-10 w-full border border-[#3e3e3e] bg-black/20 px-3 text-[13px] text-[#f3f3f3] focus:border-[#6a6a6a] focus:outline-none"
+            class="h-10 w-full border border-[#3e3e3e] bg-black/20 px-3 text-[13px] text-[#111827] focus:border-[#6a6a6a] focus:outline-none"
           >
         </div>
 

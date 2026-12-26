@@ -40,17 +40,17 @@ function handleRemoveCoupon(): void {
 <template>
   <div class="site-container pb-10 pt-5">
     <!-- Breadcrumb: ev ikonu > Sepetim -->
-    <nav aria-label="Sayfa konumu" class="mb-1.5 flex items-center gap-2 text-[12px] text-[#bdbdbd]">
-      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-white">
+    <nav aria-label="Sayfa konumu" class="mb-1.5 flex items-center gap-2 text-[12px] text-[#4b5563]">
+      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-[#111827]">
         <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 3.172 3 11.2V20a1 1 0 0 0 1 1h5.5v-6h5v6H20a1 1 0 0 0 1-1v-8.8L12 3.172Z" />
         </svg>
       </NuxtLink>
       <span aria-hidden="true" class="text-[#7a7a7a]">&gt;</span>
-      <span class="text-[#cfcfcf]">Sepetim</span>
+      <span class="text-[#374151]">Sepetim</span>
     </nav>
 
-    <h1 class="mb-5 text-[22px] font-semibold text-[#f3f3f3]">
+    <h1 class="mb-5 text-[22px] font-semibold text-[#111827]">
       Sepetim
     </h1>
 
@@ -85,7 +85,7 @@ function handleRemoveCoupon(): void {
       <div class="overflow-x-auto border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)]">
         <table class="w-full min-w-[660px] border-collapse text-left">
           <thead>
-            <tr class="border-b border-[var(--color-border-subtle)] text-[12px] font-semibold text-[#e5e5e5]">
+            <tr class="border-b border-[var(--color-border-subtle)] text-[12px] font-semibold text-[#1f2937]">
               <th class="w-[100px] px-4 py-3.5">Görsel</th>
               <th class="px-4 py-3.5">Ürün</th>
               <th class="w-[120px] px-4 py-3.5 text-right">Fiyat</th>
@@ -115,15 +115,15 @@ function handleRemoveCoupon(): void {
               <td class="px-4 py-3.5">
                 <NuxtLink
                   :to="`/urun/${item.slug}`"
-                  class="text-[12px] font-medium uppercase text-[#e5e5e5] hover:text-white"
+                  class="text-[12px] font-medium uppercase text-[#1f2937] hover:text-[#111827]"
                 >
                   {{ item.name }}
                 </NuxtLink>
-                <p class="mt-1 text-[11px] text-[#bdbdbd]">
+                <p class="mt-1 text-[11px] text-[#4b5563]">
                   • Beden: {{ item.size }}
                 </p>
               </td>
-              <td class="px-4 py-3.5 text-right text-[12px] text-[#e5e5e5] tabular-nums">
+              <td class="px-4 py-3.5 text-right text-[12px] text-[#1f2937] tabular-nums">
                 {{ formatPrice(item.discountPrice ?? item.price) }}
               </td>
               <td class="px-4 py-3.5 text-center">
@@ -131,18 +131,18 @@ function handleRemoveCoupon(): void {
                   <button
                     type="button"
                     aria-label="Miktarı azalt"
-                    class="flex h-full w-8 items-center justify-center text-[13px] text-[#cfcfcf] transition-colors hover:text-white"
+                    class="flex h-full w-8 items-center justify-center text-[13px] text-[#374151] transition-colors hover:text-[#111827]"
                     @click="cartStore.updateQuantity(item.key, item.quantity - 1)"
                   >
                     −
                   </button>
-                  <span class="w-7 text-center text-[12px] text-[#f3f3f3] tabular-nums">
+                  <span class="w-7 text-center text-[12px] text-[#111827] tabular-nums">
                     {{ item.quantity }}
                   </span>
                   <button
                     type="button"
                     aria-label="Miktarı artır"
-                    class="flex h-full w-8 items-center justify-center text-[13px] text-[#cfcfcf] transition-colors hover:text-white disabled:opacity-40"
+                    class="flex h-full w-8 items-center justify-center text-[13px] text-[#374151] transition-colors hover:text-[#111827] disabled:opacity-40"
                     :disabled="item.quantity >= item.maxStock"
                     @click="cartStore.updateQuantity(item.key, item.quantity + 1)"
                   >
@@ -150,14 +150,14 @@ function handleRemoveCoupon(): void {
                   </button>
                 </div>
               </td>
-              <td class="px-4 py-3.5 text-right text-[12px] text-[#e5e5e5] tabular-nums">
+              <td class="px-4 py-3.5 text-right text-[12px] text-[#1f2937] tabular-nums">
                 {{ formatPrice((item.discountPrice ?? item.price) * item.quantity) }}
               </td>
               <td class="px-3 py-3.5 text-center">
                 <button
                   type="button"
                   aria-label="Ürünü sepetten çıkar"
-                  class="inline-flex h-7 w-7 items-center justify-center text-[#cfcfcf] transition-colors hover:text-white"
+                  class="inline-flex h-7 w-7 items-center justify-center text-[#374151] transition-colors hover:text-[#111827]"
                   @click="cartStore.removeItem(item.key)"
                 >
                   <AtomsBaseIcon name="close" :size="15" />
@@ -177,7 +177,7 @@ function handleRemoveCoupon(): void {
               type="text"
               placeholder="İndirim Kuponu Kodu"
               aria-label="İndirim Kuponu Kodu"
-              class="h-9 w-[260px] max-w-full border border-[#3d3d3d] bg-[var(--color-surface-input)] px-3 text-[12px] text-[#f3f3f3] placeholder-[#808080] focus:border-[var(--color-brand-primary)] focus:outline-none"
+              class="h-9 w-[260px] max-w-full border border-[#3d3d3d] bg-[var(--color-surface-input)] px-3 text-[12px] text-[#111827] placeholder-[#808080] focus:border-[var(--color-brand-primary)] focus:outline-none"
             >
             <button
               type="submit"
@@ -197,7 +197,7 @@ function handleRemoveCoupon(): void {
 
           <div
             v-if="cartStore.couponCode"
-            class="flex items-center gap-2 text-[11px] text-[#cfcfcf]"
+            class="flex items-center gap-2 text-[11px] text-[#374151]"
           >
             <span>Aktif kupon: <strong class="text-white">{{ cartStore.couponCode }}</strong></span>
             <button
@@ -212,7 +212,7 @@ function handleRemoveCoupon(): void {
 
         <NuxtLink
           to="/"
-          class="inline-flex h-9 items-center text-[12px] font-medium text-[#d4d4d4] transition-colors hover:text-white"
+          class="inline-flex h-9 items-center text-[12px] font-medium text-[#374151] transition-colors hover:text-[#111827]"
         >
           Alışverişe Devam Et
         </NuxtLink>
@@ -223,8 +223,8 @@ function handleRemoveCoupon(): void {
         <div class="w-full border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] sm:w-[320px]">
           <div class="divide-y divide-[var(--color-border-subtle)] text-[12px]">
             <div class="flex items-center justify-between px-4 py-3">
-              <span class="text-[#d4d4d4]">Ara Toplam</span>
-              <span class="text-[#f3f3f3] tabular-nums">{{ formatPrice(cartStore.subtotal) }}</span>
+              <span class="text-[#374151]">Ara Toplam</span>
+              <span class="text-[#111827] tabular-nums">{{ formatPrice(cartStore.subtotal) }}</span>
             </div>
 
             <div
@@ -238,8 +238,8 @@ function handleRemoveCoupon(): void {
             </div>
 
             <div class="flex items-center justify-between px-4 py-3">
-              <span class="text-[#d4d4d4]">Kargo</span>
-              <span class="text-[#f3f3f3] tabular-nums">
+              <span class="text-[#374151]">Kargo</span>
+              <span class="text-[#111827] tabular-nums">
                 {{ cartStore.shippingFee === 0 ? 'Ücretsiz' : formatPrice(cartStore.shippingFee) }}
               </span>
             </div>

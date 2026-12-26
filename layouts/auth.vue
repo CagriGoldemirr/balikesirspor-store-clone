@@ -12,7 +12,7 @@
         </NuxtLink>
         <NuxtLink
           to="/"
-          class="text-xs text-[var(--color-text-secondary)] transition-colors hover:text-white"
+          class="text-xs text-[var(--color-text-secondary)] transition-colors hover:text-[#111827]"
         >
           ← Mağazaya Dön
         </NuxtLink>

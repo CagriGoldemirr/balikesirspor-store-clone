@@ -61,7 +61,7 @@ const campaigns = computed(() => res.value?.data ?? [])
           <h2 class="pt-1 text-lg font-bold text-white transition-colors group-hover:text-[var(--color-brand-primary-text)]">
             {{ campaign.title }}
           </h2>
-          <p class="text-xs font-medium text-[#d4d4d4]">
+          <p class="text-xs font-medium text-[#374151]">
             {{ campaign.subtitle }}
           </p>
           <p class="text-xs leading-relaxed text-[var(--color-text-secondary)]">

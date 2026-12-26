@@ -52,18 +52,18 @@ onMounted(async () => {
       <div class="grid gap-4 text-xs sm:grid-cols-2">
         <div class="border border-[var(--color-border-subtle)] bg-black/20 p-4 space-y-1">
           <p class="font-semibold text-white">Sipariş Bilgileri</p>
-          <p class="text-[#d4d4d4]">No: <span class="tabular-nums">{{ order.orderNumber }}</span></p>
-          <p class="text-[#d4d4d4]">Tarih: {{ formatDate(order.createdAt) }}</p>
-          <p class="text-[#d4d4d4]">Durum: {{ statusLabels[order.status] }}</p>
-          <p class="text-[#d4d4d4]">Ödeme: {{ order.paymentMethod === 'havale' ? 'Havale / EFT' : 'Kredi Kartı (Demo)' }}</p>
+          <p class="text-[#374151]">No: <span class="tabular-nums">{{ order.orderNumber }}</span></p>
+          <p class="text-[#374151]">Tarih: {{ formatDate(order.createdAt) }}</p>
+          <p class="text-[#374151]">Durum: {{ statusLabels[order.status] }}</p>
+          <p class="text-[#374151]">Ödeme: {{ order.paymentMethod === 'havale' ? 'Havale / EFT' : 'Kredi Kartı (Demo)' }}</p>
         </div>
 
         <div class="border border-[var(--color-border-subtle)] bg-black/20 p-4 space-y-1">
           <p class="font-semibold text-white">Teslimat Adresi</p>
-          <p class="text-[#d4d4d4]">{{ order.shippingAddress.fullName }} ({{ order.shippingAddress.title }})</p>
-          <p class="text-[#d4d4d4]">{{ order.shippingAddress.addressLine }}</p>
-          <p class="text-[#d4d4d4]">{{ order.shippingAddress.district }} / {{ order.shippingAddress.city }} {{ order.shippingAddress.postalCode }}</p>
-          <p class="text-[#d4d4d4]">Tel: {{ order.shippingAddress.phone }}</p>
+          <p class="text-[#374151]">{{ order.shippingAddress.fullName }} ({{ order.shippingAddress.title }})</p>
+          <p class="text-[#374151]">{{ order.shippingAddress.addressLine }}</p>
+          <p class="text-[#374151]">{{ order.shippingAddress.district }} / {{ order.shippingAddress.city }} {{ order.shippingAddress.postalCode }}</p>
+          <p class="text-[#374151]">Tel: {{ order.shippingAddress.phone }}</p>
         </div>
       </div>
 

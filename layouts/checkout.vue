@@ -14,7 +14,7 @@
           <span class="hidden text-emerald-400 sm:inline">Güvenli Ödeme Simülasyonu</span>
           <NuxtLink
             to="/sepet"
-            class="border border-[#3a3a3a] bg-[#1f1f1f] px-3 py-1.5 text-[#d4d4d4] transition-colors hover:text-white"
+            class="border border-[#3a3a3a] bg-[#1f1f1f] px-3 py-1.5 text-[#374151] transition-colors hover:text-[#111827]"
           >
             Sepete Dön
           </NuxtLink>

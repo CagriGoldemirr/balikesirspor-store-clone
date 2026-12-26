@@ -200,7 +200,7 @@ function toggleSafeShopping(): void {
       </div>
 
       <div class="hidden shrink-0 text-right md:block">
-        <p class="text-[11px] text-[#cfcfcf]">Müşteri Temsilcisi</p>
+        <p class="text-[11px] text-[#374151]">Müşteri Temsilcisi</p>
         <a
           href="tel:02662431966"
           class="text-[15px] font-bold tabular-nums tracking-wide text-[#e11d24] transition-colors hover:text-[#f43f45]"
@@ -257,7 +257,7 @@ function toggleSafeShopping(): void {
         <nav aria-label="Ana menü" class="hidden h-full items-center gap-5 pl-4 md:flex lg:gap-6 lg:pl-5">
           <NuxtLink
             to="/"
-            class="whitespace-nowrap text-[12px] font-semibold uppercase tracking-wide text-white/95 transition-colors hover:text-white"
+            class="whitespace-nowrap text-[12px] font-semibold uppercase tracking-wide text-white/95 transition-colors hover:text-[#111827]"
           >
             ANASAYFA
           </NuxtLink>
@@ -265,7 +265,7 @@ function toggleSafeShopping(): void {
           <div class="relative flex h-full items-center">
             <button
               type="button"
-              class="flex items-center gap-1 whitespace-nowrap text-[12px] font-semibold uppercase tracking-wide text-white/95 transition-colors hover:text-white"
+              class="flex items-center gap-1 whitespace-nowrap text-[12px] font-semibold uppercase tracking-wide text-white/95 transition-colors hover:text-[#111827]"
               :aria-expanded="safeShoppingOpen"
               @click="toggleSafeShopping"
             >
@@ -281,7 +281,7 @@ function toggleSafeShopping(): void {
                 v-for="link in safeShoppingLinks"
                 :key="link.to"
                 :to="link.to"
-                class="block px-4 py-2 text-xs text-[var(--color-text-primary)] transition-colors hover:bg-[var(--color-brand-primary)] hover:text-white"
+                class="block px-4 py-2 text-xs text-[var(--color-text-primary)] transition-colors hover:bg-[var(--color-brand-primary)] hover:text-[#111827]"
                 @click="safeShoppingOpen = false"
               >
                 {{ link.label }}
@@ -291,7 +291,7 @@ function toggleSafeShopping(): void {
 
           <NuxtLink
             to="/iletisim"
-            class="whitespace-nowrap text-[12px] font-semibold uppercase tracking-wide text-white/95 transition-colors hover:text-white"
+            class="whitespace-nowrap text-[12px] font-semibold uppercase tracking-wide text-white/95 transition-colors hover:text-[#111827]"
           >
             İLETİŞİM
           </NuxtLink>
@@ -338,11 +338,11 @@ function toggleSafeShopping(): void {
             >
               <NuxtLink
                 to="/giris"
-                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#e5e5e5] transition-colors hover:bg-[#323232] hover:text-white"
+                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#1f2937] transition-colors hover:bg-[#323232] hover:text-[#111827]"
                 @click="userMenuOpen = false"
               >
                 <svg
-                  class="h-4 w-4 shrink-0 text-[#d4d4d4]"
+                  class="h-4 w-4 shrink-0 text-[#374151]"
                   viewBox="0 0 24 24"
                   fill="currentColor"
                   aria-hidden="true"
@@ -353,11 +353,11 @@ function toggleSafeShopping(): void {
               </NuxtLink>
               <NuxtLink
                 to="/kayit"
-                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#e5e5e5] transition-colors hover:bg-[#323232] hover:text-white"
+                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#1f2937] transition-colors hover:bg-[#323232] hover:text-[#111827]"
                 @click="userMenuOpen = false"
               >
                 <svg
-                  class="h-4 w-4 shrink-0 text-[#d4d4d4]"
+                  class="h-4 w-4 shrink-0 text-[#374151]"
                   viewBox="0 0 24 24"
                   fill="currentColor"
                   aria-hidden="true"

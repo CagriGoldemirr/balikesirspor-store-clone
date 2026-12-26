@@ -41,7 +41,7 @@ const emit = defineEmits<{
       <button
         type="button"
         :disabled="props.disabled"
-        class="ml-0.5 inline-flex items-center justify-center rounded-sm text-[var(--color-text-secondary)] hover:text-white focus:outline-none disabled:cursor-not-allowed"
+        class="ml-0.5 inline-flex items-center justify-center rounded-sm text-[var(--color-text-secondary)] hover:text-[#111827] focus:outline-none disabled:cursor-not-allowed"
         aria-label="Kaldır"
         @click.stop="emit('remove')"
       >

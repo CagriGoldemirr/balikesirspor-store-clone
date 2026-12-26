@@ -66,18 +66,18 @@ async function handleLogout(): Promise<void> {
 
 <template>
   <div class="site-container pb-14 pt-5">
-    <nav aria-label="Sayfa konumu" class="mb-4 flex items-center gap-2 text-[12px] text-[#bdbdbd]">
-      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-white">
+    <nav aria-label="Sayfa konumu" class="mb-4 flex items-center gap-2 text-[12px] text-[#4b5563]">
+      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-[#111827]">
         <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 3.172 3 11.2V20a1 1 0 0 0 1 1h5.5v-6h5v6H20a1 1 0 0 0 1-1v-8.8L12 3.172Z" />
         </svg>
       </NuxtLink>
       <span aria-hidden="true" class="text-[var(--color-text-muted)]">&gt;</span>
-      <span class="text-[#cfcfcf]">Üye Girişi</span>
+      <span class="text-[#374151]">Üye Girişi</span>
     </nav>
 
     <div class="w-full max-w-[490px] border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)] px-6 py-7 sm:px-8 sm:py-8">
-      <h1 class="mb-6 text-[24px] font-medium text-[#d8d8d8]">
+      <h1 class="mb-6 text-[24px] font-medium text-[#1f2937]">
         Üye Girişi
       </h1>
 
@@ -94,13 +94,13 @@ async function handleLogout(): Promise<void> {
           </NuxtLink>
           <NuxtLink
             to="/"
-            class="inline-flex items-center justify-center rounded-[2px] border border-[#4a4a4a] bg-[var(--color-surface-button-muted)] px-5 py-2.5 text-[13px] text-[#e5e5e5] transition-colors hover:border-[#6a6a6a] hover:text-white"
+            class="inline-flex items-center justify-center rounded-[2px] border border-[#4a4a4a] bg-[var(--color-surface-button-muted)] px-5 py-2.5 text-[13px] text-[#1f2937] transition-colors hover:border-[#6a6a6a] hover:text-[#111827]"
           >
             Alışverişe Dön
           </NuxtLink>
           <button
             type="button"
-            class="inline-flex items-center justify-center rounded-[2px] border border-[#4a4a4a] bg-[var(--color-surface-button-muted)] px-5 py-2.5 text-[13px] text-[#e5e5e5] transition-colors hover:border-[#6a6a6a] hover:text-white"
+            class="inline-flex items-center justify-center rounded-[2px] border border-[#4a4a4a] bg-[var(--color-surface-button-muted)] px-5 py-2.5 text-[13px] text-[#1f2937] transition-colors hover:border-[#6a6a6a] hover:text-[#111827]"
             @click="handleLogout"
           >
             Çıkış Yap
@@ -110,7 +110,7 @@ async function handleLogout(): Promise<void> {
 
       <form v-else class="space-y-5" novalidate @submit.prevent="handleSubmit">
         <div>
-          <label for="login-email" class="mb-1.5 block text-[13px] text-[#cfcfcf]">
+          <label for="login-email" class="mb-1.5 block text-[13px] text-[#374151]">
             E-Posta Adresiniz
           </label>
           <input
@@ -118,12 +118,12 @@ async function handleLogout(): Promise<void> {
             v-model="email"
             type="email"
             autocomplete="email"
-            class="h-10 w-full border border-[#3e3e3e] bg-black/20 px-3 text-[13px] text-[#f3f3f3] focus:border-[#6a6a6a] focus:outline-none"
+            class="h-10 w-full border border-[#3e3e3e] bg-black/20 px-3 text-[13px] text-[#111827] focus:border-[#6a6a6a] focus:outline-none"
           >
         </div>
 
         <div>
-          <label for="login-password" class="mb-1.5 block text-[13px] text-[#cfcfcf]">
+          <label for="login-password" class="mb-1.5 block text-[13px] text-[#374151]">
             Şifreniz
           </label>
           <input
@@ -131,7 +131,7 @@ async function handleLogout(): Promise<void> {
             v-model="password"
             type="password"
             autocomplete="current-password"
-            class="h-10 w-full border border-[#3e3e3e] bg-black/20 px-3 text-[13px] text-[#f3f3f3] focus:border-[#6a6a6a] focus:outline-none"
+            class="h-10 w-full border border-[#3e3e3e] bg-black/20 px-3 text-[13px] text-[#111827] focus:border-[#6a6a6a] focus:outline-none"
           >
         </div>
 

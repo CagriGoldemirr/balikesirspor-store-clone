@@ -80,7 +80,7 @@ const isLocal = computed(
     <div class="flex flex-1 flex-col items-center px-2.5 pb-3.5 pt-2.5 text-center">
       <NuxtLink
         :to="`/urun/${props.product.slug}`"
-        class="line-clamp-2 min-h-[2.1rem] text-[12px] font-medium uppercase leading-snug tracking-wide text-[#e2e2e2] hover:text-white transition-colors"
+        class="line-clamp-2 min-h-[2.1rem] text-[12px] font-medium uppercase leading-snug tracking-wide text-[#e2e2e2] hover:text-[#111827] transition-colors"
       >
         {{ props.product.name }}
       </NuxtLink>

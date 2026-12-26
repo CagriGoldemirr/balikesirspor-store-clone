@@ -51,7 +51,7 @@ async function handleConfirmDelete(id: string): Promise<void> {
           <span class="text-[var(--color-text-muted)]">{{ formatDate(review.createdAt) }}</span>
         </div>
 
-        <p class="mt-2 leading-relaxed text-[#d4d4d4]">{{ review.comment }}</p>
+        <p class="mt-2 leading-relaxed text-[#374151]">{{ review.comment }}</p>
 
         <div class="mt-3 flex items-center justify-between gap-2 border-t border-[var(--color-border-subtle)] pt-2">
           <span class="text-[var(--color-text-muted)]">Ürün ID: #{{ review.productId }}</span>
@@ -60,7 +60,7 @@ async function handleConfirmDelete(id: string): Promise<void> {
               <button type="button" class="font-semibold text-[#f87171] hover:underline" @click="handleConfirmDelete(review.id)">
                 Silmeyi Onayla
               </button>
-              <button type="button" class="text-[#d4d4d4] hover:text-white" @click="confirmingId = null">
+              <button type="button" class="text-[#374151] hover:text-[#111827]" @click="confirmingId = null">
                 Vazgeç
               </button>
             </template>

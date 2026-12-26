@@ -270,13 +270,13 @@ async function handleSubmitReview(): Promise<void> {
             </div>
           </div>
 
-          <p v-if="product.shortDescription || product.description" class="text-sm leading-relaxed text-[#d4d4d4]">
+          <p v-if="product.shortDescription || product.description" class="text-sm leading-relaxed text-[#374151]">
             {{ product.description || product.shortDescription }}
           </p>
 
           <!-- Beden / Varyant -->
           <div class="space-y-2">
-            <p class="text-xs font-semibold uppercase tracking-wide text-[#e5e5e5]">
+            <p class="text-xs font-semibold uppercase tracking-wide text-[#1f2937]">
               Beden / Seçenek: <span class="text-white">{{ selectedSize }}</span>
             </p>
             <div class="flex flex-wrap gap-2">
@@ -288,7 +288,7 @@ async function handleSubmitReview(): Promise<void> {
                 :class="
                   selectedSize === sz
                     ? 'border-[var(--color-brand-primary)] bg-[var(--color-brand-primary)] text-white'
-                    : 'border-[var(--color-border-subtle)] bg-[#1f1f1f] text-[#d4d4d4] hover:text-white'
+                    : 'border-[var(--color-border-subtle)] bg-[#1f1f1f] text-[#374151] hover:text-[#111827]'
                 "
                 @click="selectedSize = sz"
               >
@@ -379,7 +379,7 @@ async function handleSubmitReview(): Promise<void> {
             placeholder="Ürün hakkındaki düşüncelerinizi yazın..."
             class="w-full border border-[#3a3a3a] bg-[#1f1f1f] p-3 text-xs text-white placeholder-[#8f8f8f] focus:border-[var(--color-brand-primary)] focus:outline-none"
           />
-          <p v-if="!authStore.isAuthenticated" class="text-xs text-[#bdbdbd]">
+          <p v-if="!authStore.isAuthenticated" class="text-xs text-[#4b5563]">
             Yorum göndermek için <NuxtLink to="/giris" class="text-[var(--color-brand-primary-text)] underline">giriş yapın</NuxtLink>.
           </p>
           <p v-if="reviewError" class="text-xs text-[#f87171]" role="alert">{{ reviewError }}</p>
@@ -401,8 +401,8 @@ async function handleSubmitReview(): Promise<void> {
             <p class="mt-0.5 text-xs text-[#f59e0b]">
               {{ '★'.repeat(rev.rating) }}{{ '☆'.repeat(5 - rev.rating) }}
             </p>
-            <p v-if="rev.title" class="mt-1 text-xs font-semibold text-[#e5e5e5]">{{ rev.title }}</p>
-            <p class="mt-1 text-xs leading-relaxed text-[#cfcfcf]">{{ rev.comment }}</p>
+            <p v-if="rev.title" class="mt-1 text-xs font-semibold text-[#1f2937]">{{ rev.title }}</p>
+            <p class="mt-1 text-xs leading-relaxed text-[#374151]">{{ rev.comment }}</p>
           </li>
         </ul>
         <p v-else class="text-xs text-[#9e9e9e]">Bu ürün için henüz yorum yapılmamış.</p>

@@ -81,7 +81,7 @@ function next(): void {
 <template>
   <section class="site-container">
     <div class="mb-3 flex items-center gap-4">
-      <h2 class="shrink-0 text-[14px] font-semibold uppercase tracking-wide text-[#f0f0f0]">
+      <h2 class="shrink-0 text-[14px] font-semibold uppercase tracking-wide text-[#111827]">
         {{ props.title }}
       </h2>
       <span class="h-px flex-1 bg-[var(--color-border-subtle)]" aria-hidden="true" />
@@ -90,7 +90,7 @@ function next(): void {
           type="button"
           :disabled="!canSlide"
           aria-label="Önceki ürünler"
-          class="flex h-6 w-6 items-center justify-center rounded-[2px] border border-[#3a3a3a] bg-[#262626] text-[#cfcfcf] transition-colors hover:border-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+          class="flex h-6 w-6 items-center justify-center rounded-[2px] border border-[#3a3a3a] bg-[#262626] text-[#374151] transition-colors hover:border-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-[#111827] disabled:cursor-not-allowed disabled:opacity-40"
           @click="prev"
         >
           <AtomsBaseIcon name="chevron-left" :size="13" />
@@ -99,7 +99,7 @@ function next(): void {
           type="button"
           :disabled="!canSlide"
           aria-label="Sonraki ürünler"
-          class="flex h-6 w-6 items-center justify-center rounded-[2px] border border-[#3a3a3a] bg-[#262626] text-[#cfcfcf] transition-colors hover:border-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+          class="flex h-6 w-6 items-center justify-center rounded-[2px] border border-[#3a3a3a] bg-[#262626] text-[#374151] transition-colors hover:border-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-[#111827] disabled:cursor-not-allowed disabled:opacity-40"
           @click="next"
         >
           <AtomsBaseIcon name="chevron-right" :size="13" />

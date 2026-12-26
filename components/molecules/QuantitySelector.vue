@@ -35,7 +35,7 @@ function increase(): void {
       type="button"
       :disabled="props.disabled || props.modelValue <= props.min"
       aria-label="Adet azalt"
-      class="flex h-9 w-9 items-center justify-center text-[var(--color-text-secondary)] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+      class="flex h-9 w-9 items-center justify-center text-[var(--color-text-secondary)] hover:text-[#111827] disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
       @click="decrease"
     >
       <AtomsBaseIcon name="minus" :size="14" />
@@ -47,7 +47,7 @@ function increase(): void {
       type="button"
       :disabled="props.disabled || props.modelValue >= props.max"
       aria-label="Adet artır"
-      class="flex h-9 w-9 items-center justify-center text-[var(--color-text-secondary)] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+      class="flex h-9 w-9 items-center justify-center text-[var(--color-text-secondary)] hover:text-[#111827] disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
       @click="increase"
     >
       <AtomsBaseIcon name="plus" :size="14" />

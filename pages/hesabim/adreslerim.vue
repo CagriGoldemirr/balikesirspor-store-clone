@@ -140,7 +140,7 @@ async function handleSubmit(): Promise<void> {
           class="w-full border border-[#3e3e3e] bg-[#161616] p-3 text-xs text-white focus:outline-none"
         />
 
-        <label class="flex cursor-pointer items-center gap-2 text-xs text-[#d4d4d4]">
+        <label class="flex cursor-pointer items-center gap-2 text-xs text-[#374151]">
           <input v-model="form.isDefault" type="checkbox" class="accent-[var(--color-brand-primary)]">
           Varsayılan teslimat adresi yap
         </label>
@@ -157,7 +157,7 @@ async function handleSubmit(): Promise<void> {
           </button>
           <button
             type="button"
-            class="border border-[#4a4a4a] bg-[#222222] px-4 py-2 text-xs text-[#e5e5e5] hover:text-white"
+            class="border border-[#4a4a4a] bg-[#222222] px-4 py-2 text-xs text-[#1f2937] hover:text-[#111827]"
             @click="formOpen = false; resetForm()"
           >
             Vazgeç
@@ -183,13 +183,13 @@ async function handleSubmit(): Promise<void> {
                 Varsayılan
               </span>
             </div>
-            <p class="text-[#d4d4d4]">{{ address.fullName }} · {{ address.phone }}</p>
+            <p class="text-[#374151]">{{ address.fullName }} · {{ address.phone }}</p>
             <p class="text-[var(--color-text-secondary)]">{{ address.addressLine }}</p>
             <p class="text-[var(--color-text-secondary)]">{{ address.district }} / {{ address.city }} {{ address.postalCode }}</p>
           </div>
 
           <div class="mt-4 flex flex-wrap gap-3 border-t border-[var(--color-border-subtle)] pt-3">
-            <button type="button" class="text-[#e5e5e5] hover:text-white" @click="openEdit(address)">Düzenle</button>
+            <button type="button" class="text-[#1f2937] hover:text-[#111827]" @click="openEdit(address)">Düzenle</button>
             <button
               v-if="!address.isDefault"
               type="button"

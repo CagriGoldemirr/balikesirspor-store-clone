@@ -8,23 +8,23 @@ useSeoMeta({
 <template>
   <div class="site-container pb-14 pt-5">
     <nav aria-label="Sayfa konumu" class="mb-2 flex items-center gap-2 text-[12px] text-[#b5b5b5]">
-      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-white">
+      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-[#111827]">
         <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 3.172 3 11.2V20a1 1 0 0 0 1 1h5.5v-6h5v6H20a1 1 0 0 0 1-1v-8.8L12 3.172Z" />
         </svg>
       </NuxtLink>
       <span aria-hidden="true" class="text-[#7e7e7e]">&gt;</span>
-      <span class="text-[#cfcfcf]">Teslimat ve İade</span>
+      <span class="text-[#374151]">Teslimat ve İade</span>
     </nav>
 
-    <h1 class="mb-7 text-[22px] font-semibold text-[#f3f3f3]">
+    <h1 class="mb-7 text-[22px] font-semibold text-[#111827]">
       Teslimat ve İade
     </h1>
 
     <article class="space-y-6 text-[13.5px] leading-[1.7] text-[#b8b8b8]">
       <p class="rounded border border-[#4a3f1a] bg-[#2f2914] px-4 py-2.5 text-[12.5px] text-[#e6d598]">
         Not: Kaynak sitede bu başlık altında Mesafeli Satış Sözleşmesi metni yer almaktadır; sözleşmenin tam haline
-        <NuxtLink to="/satis-sozlesmesi" class="underline hover:text-white">Satış Sözleşmesi</NuxtLink>
+        <NuxtLink to="/satis-sozlesmesi" class="underline hover:text-[#111827]">Satış Sözleşmesi</NuxtLink>
         sayfasından da ulaşabilirsiniz.
       </p>
 

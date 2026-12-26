@@ -79,7 +79,7 @@ async function handleLogout(): Promise<void> {
         <h1 class="text-lg font-bold text-white">Profil Bilgilerim</h1>
         <button
           type="button"
-          class="border border-[#4a4a4a] bg-[#222222] px-3 py-1.5 text-xs text-[#e5e5e5] transition-colors hover:border-[var(--color-brand-primary)] hover:text-white"
+          class="border border-[#4a4a4a] bg-[#222222] px-3 py-1.5 text-xs text-[#1f2937] transition-colors hover:border-[var(--color-brand-primary)] hover:text-[#111827]"
           @click="handleLogout"
         >
           Çıkış Yap
@@ -88,7 +88,7 @@ async function handleLogout(): Promise<void> {
 
       <form class="max-w-md space-y-4" @submit.prevent="handleSave">
         <div>
-          <label for="profile-name" class="mb-1.5 block text-xs text-[#cfcfcf]">Ad Soyad</label>
+          <label for="profile-name" class="mb-1.5 block text-xs text-[#374151]">Ad Soyad</label>
           <input
             id="profile-name"
             v-model="fullName"
@@ -98,7 +98,7 @@ async function handleLogout(): Promise<void> {
         </div>
 
         <div>
-          <label class="mb-1.5 block text-xs text-[#cfcfcf]">E-Posta</label>
+          <label class="mb-1.5 block text-xs text-[#374151]">E-Posta</label>
           <input
             :value="authStore.user?.email"
             type="email"

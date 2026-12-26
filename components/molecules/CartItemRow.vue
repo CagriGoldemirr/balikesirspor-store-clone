@@ -50,7 +50,7 @@ function increase(): void {
         <div class="min-w-0">
           <NuxtLink
             :to="`/urun/${props.item.slug}`"
-            class="line-clamp-2 text-xs font-semibold uppercase text-[var(--color-text-primary)] hover:text-white transition-colors"
+            class="line-clamp-2 text-xs font-semibold uppercase text-[var(--color-text-primary)] hover:text-[#111827] transition-colors"
           >
             {{ props.item.name }}
           </NuxtLink>
@@ -74,7 +74,7 @@ function increase(): void {
             type="button"
             :disabled="props.item.quantity <= 1"
             aria-label="Adet azalt"
-            class="flex h-7 w-7 items-center justify-center text-[var(--color-text-secondary)] hover:text-white disabled:opacity-40"
+            class="flex h-7 w-7 items-center justify-center text-[var(--color-text-secondary)] hover:text-[#111827] disabled:opacity-40"
             @click="decrease"
           >
             <AtomsBaseIcon name="minus" :size="12" />
@@ -86,7 +86,7 @@ function increase(): void {
             type="button"
             :disabled="props.item.quantity >= props.item.maxStock"
             aria-label="Adet artır"
-            class="flex h-7 w-7 items-center justify-center text-[var(--color-text-secondary)] hover:text-white disabled:opacity-40"
+            class="flex h-7 w-7 items-center justify-center text-[var(--color-text-secondary)] hover:text-[#111827] disabled:opacity-40"
             @click="increase"
           >
             <AtomsBaseIcon name="plus" :size="12" />

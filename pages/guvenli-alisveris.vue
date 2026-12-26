@@ -14,7 +14,7 @@ useSeoMeta({
       <p class="text-sm leading-relaxed text-[var(--color-text-secondary)]">
         Bu proje eğitim amaçlı geliştirilmiş bir e-ticaret klonudur. Gerçek kredi kartı numarası girilmemeli ve hiçbir finansal işlem gerçekleştirilmemektedir.
       </p>
-      <ul class="list-inside list-disc space-y-2 text-sm text-[#d4d4d4]">
+      <ul class="list-inside list-disc space-y-2 text-sm text-[#374151]">
         <li>Kimlik doğrulama ve veri erişimi Firebase Authentication &amp; Firestore güvenlik kurallarıyla korunur.</li>
         <li>Her kullanıcı yalnızca kendi sepet, favori, adres ve sipariş kayıtlarına erişebilir.</li>
         <li>Ödeme adımı yalnızca kullanıcı deneyimini göstermek amacıyla simüle edilir.</li>

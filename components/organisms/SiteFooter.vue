@@ -15,7 +15,7 @@ const footerLinks = [
   <footer class="mt-10 w-full border-t border-[var(--color-border-subtle)] bg-[var(--color-surface-header)]">
     <div class="site-container py-9">
       <div class="mb-7 flex flex-col items-center gap-2.5 text-center">
-        <p class="text-[20px] font-medium tracking-tight text-[#d8d8d8]">
+        <p class="text-[20px] font-medium tracking-tight text-[#1f2937]">
           Bizi Takip Edin
         </p>
         <a
@@ -34,7 +34,7 @@ const footerLinks = [
           v-for="link in footerLinks"
           :key="link.to"
           :to="link.to"
-          class="flex items-center justify-center border border-[#3a3a3a] bg-[#2a2a2a] px-3 py-2 text-center text-[11px] font-medium text-[#d4d4d4] transition-colors hover:border-[var(--color-brand-primary)] hover:text-white"
+          class="flex items-center justify-center border border-[#3a3a3a] bg-[#2a2a2a] px-3 py-2 text-center text-[11px] font-medium text-[#374151] transition-colors hover:border-[var(--color-brand-primary)] hover:text-[#111827]"
         >
           {{ link.label }}
         </NuxtLink>

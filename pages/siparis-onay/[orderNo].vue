@@ -46,7 +46,7 @@ onMounted(async () => {
       </div>
 
       <div v-if="order" class="space-y-4 border-t border-[var(--color-border-subtle)] pt-5 text-xs">
-        <div class="flex flex-wrap justify-between gap-2 text-[#d4d4d4]">
+        <div class="flex flex-wrap justify-between gap-2 text-[#374151]">
           <span>Sipariş Tarihi: <strong>{{ formatDate(order.createdAt) }}</strong></span>
           <span>Ödeme: <strong>{{ order.paymentMethod === 'havale' ? 'Havale / EFT' : 'Kredi Kartı (Demo)' }}</strong></span>
         </div>
@@ -82,7 +82,7 @@ onMounted(async () => {
         </NuxtLink>
         <NuxtLink
           to="/"
-          class="border border-[#4a4a4a] bg-[#222222] px-5 py-2.5 text-xs font-semibold uppercase tracking-wide text-[#e5e5e5] hover:text-white"
+          class="border border-[#4a4a4a] bg-[#222222] px-5 py-2.5 text-xs font-semibold uppercase tracking-wide text-[#1f2937] hover:text-[#111827]"
         >
           Alışverişe Devam Et
         </NuxtLink>

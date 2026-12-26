@@ -70,7 +70,7 @@ function handleLimitChange(value: string): void {
             'flex h-8 w-8 items-center justify-center transition-colors',
             props.viewMode === 'grid'
               ? 'bg-[var(--color-brand-primary)] text-white'
-              : 'bg-[var(--color-surface-card)] text-[var(--color-text-secondary)] hover:text-white'
+              : 'bg-[var(--color-surface-card)] text-[var(--color-text-secondary)] hover:text-[#111827]'
           ]"
           @click="emit('update:viewMode', 'grid')"
         >
@@ -83,7 +83,7 @@ function handleLimitChange(value: string): void {
             'flex h-8 w-8 items-center justify-center border-l border-[var(--color-border-subtle)] transition-colors',
             props.viewMode === 'list'
               ? 'bg-[var(--color-brand-primary)] text-white'
-              : 'bg-[var(--color-surface-card)] text-[var(--color-text-secondary)] hover:text-white'
+              : 'bg-[var(--color-surface-card)] text-[var(--color-text-secondary)] hover:text-[#111827]'
           ]"
           @click="emit('update:viewMode', 'list')"
         >

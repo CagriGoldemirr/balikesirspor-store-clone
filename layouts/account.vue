@@ -32,7 +32,7 @@ const menuItems = [
                   :class="
                     route.path === item.to
                       ? 'bg-[var(--color-brand-primary)] font-semibold text-white'
-                      : 'text-[#d4d4d4] hover:bg-[#222222] hover:text-white'
+                      : 'text-[#374151] hover:bg-[#222222] hover:text-[#111827]'
                   "
                 >
                   {{ item.label }}

@@ -22,17 +22,17 @@ onMounted(() => {
 <template>
   <div class="site-container pb-10 pt-5">
     <!-- Breadcrumb: ev ikonu > Beğendiklerim -->
-    <nav aria-label="Sayfa konumu" class="mb-1.5 flex items-center gap-2 text-[12px] text-[#bdbdbd]">
-      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-white">
+    <nav aria-label="Sayfa konumu" class="mb-1.5 flex items-center gap-2 text-[12px] text-[#4b5563]">
+      <NuxtLink to="/" aria-label="Anasayfa" class="transition-colors hover:text-[#111827]">
         <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 3.172 3 11.2V20a1 1 0 0 0 1 1h5.5v-6h5v6H20a1 1 0 0 0 1-1v-8.8L12 3.172Z" />
         </svg>
       </NuxtLink>
       <span aria-hidden="true" class="text-[#7a7a7a]">&gt;</span>
-      <span class="text-[#cfcfcf]">Beğendiklerim</span>
+      <span class="text-[#374151]">Beğendiklerim</span>
     </nav>
 
-    <h1 class="mb-5 text-[22px] font-semibold text-[#f3f3f3]">
+    <h1 class="mb-5 text-[22px] font-semibold text-[#111827]">
       Beğendiklerim
     </h1>
 
@@ -59,7 +59,7 @@ onMounted(() => {
     >
       <table class="w-full min-w-[600px] border-collapse text-left">
         <thead>
-          <tr class="border-b border-[var(--color-border-subtle)] text-[12px] font-semibold text-[#e5e5e5]">
+          <tr class="border-b border-[var(--color-border-subtle)] text-[12px] font-semibold text-[#1f2937]">
             <th class="w-[100px] px-4 py-3.5">Görsel</th>
             <th class="px-4 py-3.5">Ürün</th>
             <th class="w-[130px] px-4 py-3.5 text-right">Fiyat</th>
@@ -85,22 +85,22 @@ onMounted(() => {
                 >
               </NuxtLink>
             </td>
-            <td class="px-4 py-3.5 text-[12px] font-medium uppercase text-[#e5e5e5]">
-              <NuxtLink :to="`/urun/${product.slug}`" class="hover:text-white">
+            <td class="px-4 py-3.5 text-[12px] font-medium uppercase text-[#1f2937]">
+              <NuxtLink :to="`/urun/${product.slug}`" class="hover:text-[#111827]">
                 {{ product.name }}
               </NuxtLink>
             </td>
-            <td class="px-4 py-3.5 text-right text-[12px] text-[#e5e5e5] tabular-nums">
+            <td class="px-4 py-3.5 text-right text-[12px] text-[#1f2937] tabular-nums">
               {{ formatPrice(product.discountPrice ?? product.price) }}
             </td>
-            <td class="px-4 py-3.5 text-[12px] text-[#e5e5e5]">
+            <td class="px-4 py-3.5 text-[12px] text-[#1f2937]">
               {{ product.inStock ? 'Stokta Var' : 'Tükendi' }}
             </td>
             <td class="px-3 py-3.5 text-center">
               <button
                 type="button"
                 aria-label="Beğenilerden kaldır"
-                class="inline-flex h-7 w-7 items-center justify-center text-[#cfcfcf] transition-colors hover:text-white"
+                class="inline-flex h-7 w-7 items-center justify-center text-[#374151] transition-colors hover:text-[#111827]"
                 @click="favoritesStore.remove(product.id)"
               >
                 <AtomsBaseIcon name="close" :size="15" />

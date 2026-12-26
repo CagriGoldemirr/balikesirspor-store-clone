@@ -179,7 +179,7 @@ function handleClear(): void {
 <template>
   <aside class="w-full border border-[var(--color-border-subtle)] bg-[var(--color-surface-card)]">
     <div class="border-b border-[var(--color-border-subtle)] px-4 py-3">
-      <h2 class="text-[15px] font-semibold text-[#f3f3f3]">Filtre</h2>
+      <h2 class="text-[15px] font-semibold text-[#111827]">Filtre</h2>
     </div>
 
     <div>
@@ -193,7 +193,7 @@ function handleClear(): void {
           <NuxtLink
             v-if="props.parentCategory"
             :to="`/kategori/${props.parentCategory.slug}`"
-            class="flex items-center gap-1 text-[#d4d4d4] transition-colors hover:text-white"
+            class="flex items-center gap-1 text-[#374151] transition-colors hover:text-[#111827]"
           >
             <AtomsBaseIcon name="chevron-left" :size="12" />
             <span>{{ props.parentCategory.name }}</span>
@@ -207,7 +207,7 @@ function handleClear(): void {
             <li v-for="child in props.childCategories" :key="child.slug">
               <NuxtLink
                 :to="`/kategori/${child.slug}`"
-                class="block text-[#cfcfcf] transition-colors hover:text-white"
+                class="block text-[#374151] transition-colors hover:text-[#111827]"
               >
                 {{ child.name }}
               </NuxtLink>
@@ -225,7 +225,7 @@ function handleClear(): void {
           <li v-for="cat in otherCategories" :key="cat.slug">
             <NuxtLink
               :to="`/kategori/${cat.slug}`"
-              class="block text-[#cfcfcf] transition-colors hover:text-white"
+              class="block text-[#374151] transition-colors hover:text-[#111827]"
             >
               {{ cat.name }}
             </NuxtLink>
