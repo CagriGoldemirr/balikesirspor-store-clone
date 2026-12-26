@@ -1,12 +1,8 @@
 <script setup lang="ts">
-const { showNavBar: showScrollNavBar } = useScrollNav()
-watch(showScrollNavBar, (visible) => {
-  if (visible) return
-  if (typeof userMenuOpen !== 'undefined') userMenuOpen.value = false
-})
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { API_BASE_URL } from '~/composables/useApi'
 import { useCartStore } from '~/stores/cart'
+import { useAuthStore } from '~/stores/auth'
 import { useFavoritesStore } from '~/stores/favorites'
 import type { ApiResponse, CategoryTreeNode, SearchSuggestion } from '~/types/catalog'
 import { formatPrice } from '~/utils/format'
@@ -14,6 +10,7 @@ import { formatPrice } from '~/utils/format'
 const route = useRoute()
 const router = useRouter()
 const cartStore = useCartStore()
+const authStore = useAuthStore()
 const favoritesStore = useFavoritesStore()
 
 const { data: categoriesResponse } = await useFetch<ApiResponse<CategoryTreeNode[]>>(
@@ -93,11 +90,14 @@ watch(
 )
 
 onMounted(() => {
+  document.addEventListener('click', handleDocumentClick)
   cartStore.hydrate()
   favoritesStore.hydrate()
+  authStore.hydrate()
 })
 
 onBeforeUnmount(() => {
+  document.removeEventListener('click', handleDocumentClick)
   if (searchTimer) {
     clearTimeout(searchTimer)
   }
@@ -124,6 +124,22 @@ function toggleCategoriesMenu(): void {
   userMenuOpen.value = false
 }
 
+async function handleLogout(): Promise<void> {
+  await authStore.logout()
+  userMenuOpen.value = false
+  await navigateTo('/giris')
+}
+
+
+const userMenuContainerRef = ref<HTMLElement | null>(null)
+
+function handleDocumentClick(event: MouseEvent): void {
+  const target = event.target as Node | null
+  if (!target) return
+  if (userMenuContainerRef.value?.contains(target)) return
+  userMenuOpen.value = false
+}
+
 function toggleUserMenu(): void {
   userMenuOpen.value = !userMenuOpen.value
   safeShoppingOpen.value = false
@@ -136,9 +152,9 @@ function toggleSafeShopping(): void {
 </script>
 
 <template>
-  <header class="w-full bg-[var(--color-surface-header)]">
+  <header class="relative z-40 w-full bg-[var(--color-surface-header)]">
     <!-- Üst satır: Logo / Arama / Müşteri Temsilcisi -->
-    <div class="site-container flex h-[76px] items-center justify-between gap-4">
+    <div class="site-container relative z-10 flex h-[76px] items-center justify-between gap-4">
       <div class="flex h-full shrink-0 items-center justify-start sm:w-[195px] sm:justify-center md:w-[210px] lg:w-[220px]">
         <NuxtLink
           to="/"
@@ -211,7 +227,7 @@ function toggleSafeShopping(): void {
     </div>
 
     <!-- Kırmızı navigasyon barı -->
-    <div class="sticky top-0 z-40 w-full bg-[var(--color-brand-primary)] transition-transform duration-150 ease-out will-change-transform" :style="{ transform: showScrollNavBar ? 'translateY(0)' : 'translateY(-100%)' }">
+    <div class=" z-40 w-full bg-[var(--color-brand-primary)] transition-transform duration-150 ease-out will-change-transform">
       <div class="site-container relative flex h-11 items-center">
         <!-- Kategoriler başlığı: Ana sayfada sürekli açık ve sabit, alt sayfalarda açılır-kapanır -->
         <div class="relative h-full shrink-0 sm:w-[195px] md:w-[210px] lg:w-[220px]">
@@ -275,7 +291,7 @@ function toggleSafeShopping(): void {
 
             <div
               v-if="safeShoppingOpen"
-              class="absolute left-0 top-full z-50 min-w-[220px] border border-[var(--color-border-subtle)] bg-[#262626] py-1 shadow-xl"
+              class="absolute left-0 top-full z-50 min-w-[220px] border border-[#e5e7eb] bg-white py-1 shadow-xl"
             >
               <NuxtLink
                 v-for="link in safeShoppingLinks"
@@ -320,7 +336,7 @@ function toggleSafeShopping(): void {
             </span>
           </NuxtLink>
 
-          <div class="relative">
+          <div ref="userMenuContainerRef" class="relative z-50">
             <button
               type="button"
               aria-label="Hesabım"
@@ -334,38 +350,101 @@ function toggleSafeShopping(): void {
 
             <div
               v-if="userMenuOpen"
-              class="absolute right-0 top-full z-50 mt-0.5 w-44 border border-[var(--color-border-subtle)] bg-[#262626] py-1.5 shadow-2xl"
+              @click.stop
+              class="absolute right-0 top-full z-50 mt-1 w-72 border border-[#e5e7eb] bg-white text-[#1f2937] shadow-2xl"
             >
-              <NuxtLink
-                to="/giris"
-                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#1f2937] transition-colors hover:bg-[#323232] hover:text-[#111827]"
-                @click="userMenuOpen = false"
-              >
-                <svg
-                  class="h-4 w-4 shrink-0 text-[#374151]"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                  aria-hidden="true"
-                >
-                  <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z" />
-                </svg>
-                <span>Giriş Yap</span>
-              </NuxtLink>
-              <NuxtLink
-                to="/kayit"
-                class="flex items-center gap-2.5 px-4 py-2 text-[13px] text-[#1f2937] transition-colors hover:bg-[#323232] hover:text-[#111827]"
-                @click="userMenuOpen = false"
-              >
-                <svg
-                  class="h-4 w-4 shrink-0 text-[#374151]"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                  aria-hidden="true"
-                >
-                  <path d="M9.5 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-3.87 0-7 2.02-7 4.5V20h14v-1.5c0-2.48-3.13-4.5-7-4.5Zm9.5-4V7h-2v3h-3v2h3v3h2v-3h3v-2Z" />
-                </svg>
-                <span>Üye Ol</span>
-              </NuxtLink>
+              <template v-if="authStore.isAuthenticated && authStore.user">
+                <div class="flex items-center gap-3.5 border-b border-[#e5e7eb] px-4 py-4">
+                  <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#111827] text-white">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2.25c-4.14 0-7.5 2.24-7.5 5v.75h15v-.75c0-2.76-3.36-5-7.5-5Z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="truncate text-[14px] font-semibold leading-tight text-[#111827]">
+                      {{ authStore.user.fullName }}
+                    </p>
+                    <p class="mt-0.5 truncate text-[12px] text-[#6b7280]">
+                      {{ authStore.user.email }}
+                    </p>
+                  </div>
+                </div>
+
+                <div class="divide-y divide-[#f3f4f6] py-1">
+                  <NuxtLink
+                    to="/hesabim"
+                    class="flex items-center gap-3 px-4 py-2.5 text-[13px] font-medium text-[#374151] transition-colors hover:bg-[#f3f4f6] hover:text-[#111827]"
+                    @click="userMenuOpen = false"
+                  >
+                    <svg class="h-4 w-4 shrink-0 text-[#111827]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-3.87 0-7 2.01-7 4.5V20h14v-1.5c0-2.49-3.13-4.5-7-4.5Z" />
+                    </svg>
+                    <span>Profil Bilgilerim</span>
+                  </NuxtLink>
+
+                  <NuxtLink
+                    to="/begendiklerim"
+                    class="flex items-center gap-3 px-4 py-2.5 text-[13px] font-medium text-[#374151] transition-colors hover:bg-[#f3f4f6] hover:text-[#111827]"
+                    @click="userMenuOpen = false"
+                  >
+                    <svg class="h-4 w-4 shrink-0 text-[#111827]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="m12 21.35-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35Z" />
+                    </svg>
+                    <span>Beğendiklerim</span>
+                  </NuxtLink>
+
+                  <NuxtLink
+                    to="/hesabim/siparislerim"
+                    class="flex items-center gap-3 px-4 py-2.5 text-[13px] font-medium text-[#374151] transition-colors hover:bg-[#f3f4f6] hover:text-[#111827]"
+                    @click="userMenuOpen = false"
+                  >
+                    <svg class="h-4 w-4 shrink-0 text-[#111827]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M7 18a2 2 0 1 0 2 2 2 2 0 0 0-2-2Zm10 0a2 2 0 1 0 2 2 2 2 0 0 0-2-2ZM6.2 6l.94 2H20a1 1 0 0 1 .96 1.28l-1.8 6A1 1 0 0 1 18.2 16H8.53a1 1 0 0 1-.96-.72L5.1 6.5 4.2 4H2V2h3.5a1 1 0 0 1 .95.68L6.2 6Z" />
+                    </svg>
+                    <span>Siparişlerim</span>
+                  </NuxtLink>
+
+                  <NuxtLink
+                    to="/hesabim/parapuan"
+                    class="flex items-center gap-3 px-4 py-2.5 text-[13px] font-medium text-[#374151] transition-colors hover:bg-[#f3f4f6] hover:text-[#111827]"
+                    @click="userMenuOpen = false"
+                  >
+                    <svg class="h-4 w-4 shrink-0 text-[#111827]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4H4V6h16v2ZM4 18v-7h16v7H4Z" />
+                    </svg>
+                    <span>Parapuan İşlemlerim</span>
+                  </NuxtLink>
+                </div>
+
+                <div class="border-t border-[#e5e7eb] py-1">
+                  <button
+                    type="button"
+                    class="flex w-full items-center gap-3 px-4 py-2.5 text-left text-[13px] font-medium text-[#374151] transition-colors hover:bg-[#f3f4f6] hover:text-[#111827]"
+                    @click="handleLogout"
+                  >
+                    <span>Çıkış Yap</span>
+                  </button>
+                </div>
+              </template>
+
+              <template v-else>
+                <div class="py-1">
+                  <NuxtLink
+                    to="/giris"
+                    class="flex items-center gap-3 px-4 py-2.5 text-[13px] font-medium text-[#374151] transition-colors hover:bg-[#f3f4f6] hover:text-[#111827]"
+                    @click="userMenuOpen = false"
+                  >
+                    <span>Giriş Yap</span>
+                  </NuxtLink>
+                  <NuxtLink
+                    to="/kayit"
+                    class="flex items-center gap-3 px-4 py-2.5 text-[13px] font-medium text-[#374151] transition-colors hover:bg-[#f3f4f6] hover:text-[#111827]"
+                    @click="userMenuOpen = false"
+                  >
+                    <span>Üye Ol</span>
+                  </NuxtLink>
+                </div>
+              </template>
             </div>
           </div>
         </div>
@@ -373,3 +452,25 @@ function toggleSafeShopping(): void {
     </div>
   </header>
 </template>
+
+<!-- bks-header-menus-light -->
+<style scoped>
+:deep(.safe-shopping-dropdown),
+:deep(.user-menu-dropdown) {
+  background-color: #ffffff !important;
+  color: #374151 !important;
+  border-color: #e5e7eb !important;
+}
+:deep(.safe-shopping-dropdown a),
+:deep(.user-menu-dropdown a),
+:deep(.user-menu-dropdown button) {
+  color: #374151 !important;
+}
+:deep(.safe-shopping-dropdown a:hover),
+:deep(.user-menu-dropdown a:hover),
+:deep(.user-menu-dropdown button:hover) {
+  background-color: #f3f4f6 !important;
+  color: #111827 !important;
+}
+</style>
+<!-- /bks-header-menus-light -->
