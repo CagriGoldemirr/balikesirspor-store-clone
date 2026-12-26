@@ -7,16 +7,16 @@
   --color-brand-primary-dark: #9e0d14;
   --color-brand-primary-text: #ef2b33;
 
-  --color-surface-page: #202020;
-  --color-surface-header: #202020;
-  --color-surface-card: #202020;
-  --color-surface-input: #262626;
-  --color-surface-button-muted: #2e2e2e;
-  --color-border-subtle: #383838;
+  --color-surface-page: #ffffff;
+  --color-surface-header: #ffffff;
+  --color-surface-card: #ffffff;
+  --color-surface-input: #f3f4f6;
+  --color-surface-button-muted: #e5e7eb;
+  --color-border-subtle: #d1d5db;
 
-  --color-text-primary: #f3f3f3;
+  --color-text-primary: #181818;
   --color-text-secondary: #a3a3a3;
-  --color-text-muted: #8f8f8f;
+  --color-text-muted: #6b7280;
 
   --color-alert-empty-bg: #4d4516;
   --color-alert-empty-border: #6e6320;
@@ -43,14 +43,14 @@ body {
 input[type="text"],
 input[type="email"],
 input[type="password"] {
-  background-color: #1f1f1f;
-  color: #f3f3f3;
+  background-color: #ffffff;
+  color: #181818;
 }
 
 input:-webkit-autofill,
 input:-webkit-autofill:hover,
 input:-webkit-autofill:focus {
-  -webkit-box-shadow: 0 0 0 1000px #1f1f1f inset;
-  -webkit-text-fill-color: #f3f3f3;
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset;
+  -webkit-text-fill-color: #181818;
   transition: background-color 5000s ease-in-out 0s;
 }
